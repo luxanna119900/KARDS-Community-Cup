@@ -1,0 +1,772 @@
+{
+  "schemaVersion": "1.1",
+  "isPlaceholder": true,
+  "placeholderNotice": "卡组统计尚未提供：以下 12 套卡组为结构占位，卡牌名称、卡牌图片与卡组代码待真实资料替换。",
+  "decks": [
+    {
+      "id": "deck-001",
+      "playerId": "player-01",
+      "name": "瓦尔基里",
+      "mainFaction": "germany",
+      "allyFaction": "japan",
+      "description": "德意志与     帝国最锋利的剑",
+      "deckCode": "%%13|2L2Z3f3N3O3Y5zE1E7gUianOnwqDu0wJ;4e7aEajijLjOnIoPtsvh;4p;",
+      "overviewImage": "images/decks/deck-001-poster.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%13|2L2Z3f3N3O3Y5zE1E7gUianOnwqDu0wJ;4e7aEajijLjOnIoPtsvh;4p;",
+        "fetchedAt": "2026-12-15T13:32:23.466Z",
+        "importedAt": "2026-12-15T13:32:52.900Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "km_admiral_hipper",
+          "quantity": 1
+        },
+        {
+          "cardId": "enigma",
+          "quantity": 1
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 1
+        },
+        {
+          "cardId": "158_nachschub",
+          "quantity": 1
+        },
+        {
+          "cardId": "15_cm_autokanone",
+          "quantity": 1
+        },
+        {
+          "cardId": "komet",
+          "quantity": 1
+        },
+        {
+          "cardId": "burst_of_fire",
+          "quantity": 1
+        },
+        {
+          "cardId": "panther_a_zimmerit",
+          "quantity": 1
+        },
+        {
+          "cardId": "ferocious_assault",
+          "quantity": 1
+        },
+        {
+          "cardId": "fw_190_jagdbomber",
+          "quantity": 1
+        },
+        {
+          "cardId": "heinkel_he_115",
+          "quantity": 1
+        },
+        {
+          "cardId": "out_of_the_mist",
+          "quantity": 1
+        },
+        {
+          "cardId": "20_panzergrenadier",
+          "quantity": 1
+        },
+        {
+          "cardId": "77th_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "km_tirpitz",
+          "quantity": 1
+        },
+        {
+          "cardId": "40_panzergrenadier",
+          "quantity": 1
+        },
+        {
+          "cardId": "marder_iii_h",
+          "quantity": 2
+        },
+        {
+          "cardId": "shibata_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "j2m_raiden",
+          "quantity": 2
+        },
+        {
+          "cardId": "gebirgspionier_95",
+          "quantity": 2
+        },
+        {
+          "cardId": "bf_110_c_zerstrer",
+          "quantity": 2
+        },
+        {
+          "cardId": "southern_plan",
+          "quantity": 2
+        },
+        {
+          "cardId": "type_94_tk_early",
+          "quantity": 2
+        },
+        {
+          "cardId": "blitz_doctrine",
+          "quantity": 2
+        },
+        {
+          "cardId": "957_volksgrenadier",
+          "quantity": 2
+        },
+        {
+          "cardId": "henschel_hs_129",
+          "quantity": 2
+        },
+        {
+          "cardId": "panzer_35t",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "deck-002",
+      "playerId": "player-01",
+      "name": "背水一战",
+      "mainFaction": "soviet",
+      "allyFaction": "usa",
+      "description": "苏美亡机工厂才是王道你那银虎战斗工厂根本没技巧",
+      "deckCode": "%%45|iW;mD;7S7Wczg5jVmEthtj;o4pEu4",
+      "overviewImage": "images/decks/deck-002-poster.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%45|iW;mD;7S7Wczg5jVmEthtj;o4pEu4",
+        "fetchedAt": "2026-12-15T13:34:37.736Z",
+        "importedAt": "2026-12-15T13:34:59.741Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "272nd_guards",
+          "quantity": 1
+        },
+        {
+          "cardId": "manpower",
+          "quantity": 2
+        },
+        {
+          "cardId": "mobile_defense",
+          "quantity": 3
+        },
+        {
+          "cardId": "no_retreat",
+          "quantity": 3
+        },
+        {
+          "cardId": "332nd_engineer_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "lesser_of_two_evils",
+          "quantity": 3
+        },
+        {
+          "cardId": "machines_of_war",
+          "quantity": 3
+        },
+        {
+          "cardId": "fortunes_of_war",
+          "quantity": 3
+        },
+        {
+          "cardId": "extended_barrage",
+          "quantity": 3
+        },
+        {
+          "cardId": "honorifics",
+          "quantity": 3
+        },
+        {
+          "cardId": "special_reinforcements",
+          "quantity": 4
+        },
+        {
+          "cardId": "america_at_war",
+          "quantity": 4
+        },
+        {
+          "cardId": "surveil",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "deck-003",
+      "playerId": "player-02",
+      "name": "占位卡组 03",
+      "mainFaction": "britain",
+      "allyFaction": "poland",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-003",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-003-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-003-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-004",
+      "playerId": "player-02",
+      "name": "占位卡组 04",
+      "mainFaction": "britain",
+      "allyFaction": "france",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-004",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-004-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-004-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-005",
+      "playerId": "player-03",
+      "name": "占位卡组 05",
+      "mainFaction": "soviet",
+      "allyFaction": "poland",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-005",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-005-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-005-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-006",
+      "playerId": "player-04",
+      "name": "占位卡组 06",
+      "mainFaction": "usa",
+      "allyFaction": "britain",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-006",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-006-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-006-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-007",
+      "playerId": "player-05",
+      "name": "占位卡组 07",
+      "mainFaction": "japan",
+      "allyFaction": "germany",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-007",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-007-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-007-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-008",
+      "playerId": "player-06",
+      "name": "占位卡组 08",
+      "mainFaction": "usa",
+      "allyFaction": "france",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-008",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-008-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-008-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-009",
+      "playerId": "player-07",
+      "name": "占位卡组 09",
+      "mainFaction": "germany",
+      "allyFaction": "finland",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-009",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-009-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-009-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-010",
+      "playerId": "player-08",
+      "name": "占位卡组 10",
+      "mainFaction": "britain",
+      "allyFaction": "italy",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-010",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-010-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-010-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-011",
+      "playerId": "player-09",
+      "name": "占位卡组 11",
+      "mainFaction": "soviet",
+      "allyFaction": "poland",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-011",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-011-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-011-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-012",
+      "playerId": "player-10",
+      "name": "占位卡组 12",
+      "mainFaction": "japan",
+      "allyFaction": "italy",
+      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
+      "deckCode": "PLACEHOLDER-DECK-CODE-012",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [
+        {
+          "cardId": "PLACEHOLDER-CARD-012-01",
+          "quantity": 1
+        },
+        {
+          "cardId": "PLACEHOLDER-CARD-012-02",
+          "quantity": 1
+        }
+      ],
+      "overviewImage": "assets/img/deck-placeholder.svg"
+    },
+    {
+      "id": "deck-013",
+      "playerId": "player-01",
+      "name": "朝不保夕",
+      "mainFaction": "usa",
+      "allyFaction": "france",
+      "description": "百年之争，终为自由！",
+      "deckCode": "%%56|2ibCbEDBdkEpEufGgJoaocpCpDr8rTsytYv6vYyv;2lj1ofq6r6;bKlgo7;",
+      "overviewImage": "images/decks/deck-013-poster.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%56|2ibCbEDBdkEpEufGgJoaocpCpDr8rTsytYv6vYyv;2lj1ofq6r6;bKlgo7;",
+        "fetchedAt": "2026-12-15T13:35:02.095Z",
+        "importedAt": "2026-12-15T13:35:40.742Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "call_to_the_colonies",
+          "quantity": 1
+        },
+        {
+          "cardId": "seaborne_invasion",
+          "quantity": 1
+        },
+        {
+          "cardId": "strategic_bombing",
+          "quantity": 1
+        },
+        {
+          "cardId": "fifth_ohio",
+          "quantity": 1
+        },
+        {
+          "cardId": "593rd_jasco",
+          "quantity": 1
+        },
+        {
+          "cardId": "napalm",
+          "quantity": 1
+        },
+        {
+          "cardId": "aztec_eagles",
+          "quantity": 1
+        },
+        {
+          "cardId": "us_military_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 1
+        },
+        {
+          "cardId": "13th_engineers_battalion",
+          "quantity": 1
+        },
+        {
+          "cardId": "victory_march",
+          "quantity": 1
+        },
+        {
+          "cardId": "firebomb",
+          "quantity": 1
+        },
+        {
+          "cardId": "bomber_mafia",
+          "quantity": 1
+        },
+        {
+          "cardId": "m6",
+          "quantity": 1
+        },
+        {
+          "cardId": "5e_cuirassiers",
+          "quantity": 1
+        },
+        {
+          "cardId": "the_american_guard",
+          "quantity": 1
+        },
+        {
+          "cardId": "uss_missouri",
+          "quantity": 1
+        },
+        {
+          "cardId": "tigercat",
+          "quantity": 1
+        },
+        {
+          "cardId": "thunderbolt",
+          "quantity": 1
+        },
+        {
+          "cardId": "naval_battle",
+          "quantity": 1
+        },
+        {
+          "cardId": "liberation",
+          "quantity": 2
+        },
+        {
+          "cardId": "in_hour_of_need",
+          "quantity": 2
+        },
+        {
+          "cardId": "production_order",
+          "quantity": 2
+        },
+        {
+          "cardId": "8e_marocains",
+          "quantity": 2
+        },
+        {
+          "cardId": "2nd_michigan",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_war_machine",
+          "quantity": 3
+        },
+        {
+          "cardId": "5th_rangers",
+          "quantity": 3
+        },
+        {
+          "cardId": "les_terribles",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "deck-014",
+      "playerId": "player-01",
+      "name": "国危思良将",
+      "mainFaction": "japan",
+      "allyFaction": "france",
+      "description": "哟 撒西不理 再次见到我你们很震惊吗",
+      "deckCode": "%%36|2h5C5x7b7xlfnNnOnPp4x3;2l5OE7gJjO;2BtK;2p7ag3",
+      "overviewImage": "images/decks/deck-014-poster.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%36|2h5C5x7b7xlfnNnOnPp4x3;2l5OE7gJjO;2BtK;2p7ag3",
+        "fetchedAt": "2026-12-15T13:35:42.774Z",
+        "importedAt": "2026-12-15T13:35:58.622Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "arming_the_resistance",
+          "quantity": 1
+        },
+        {
+          "cardId": "desperate_measures",
+          "quantity": 1
+        },
+        {
+          "cardId": "bombing_raid",
+          "quantity": 1
+        },
+        {
+          "cardId": "n1kj_shiden",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki83",
+          "quantity": 1
+        },
+        {
+          "cardId": "audacity",
+          "quantity": 1
+        },
+        {
+          "cardId": "take_liberty",
+          "quantity": 1
+        },
+        {
+          "cardId": "out_of_the_mist",
+          "quantity": 1
+        },
+        {
+          "cardId": "on_the_ascent",
+          "quantity": 1
+        },
+        {
+          "cardId": "commit_the_reserves",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki61itei",
+          "quantity": 1
+        },
+        {
+          "cardId": "liberation",
+          "quantity": 2
+        },
+        {
+          "cardId": "honorable_death",
+          "quantity": 2
+        },
+        {
+          "cardId": "ferocious_assault",
+          "quantity": 2
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 2
+        },
+        {
+          "cardId": "southern_plan",
+          "quantity": 2
+        },
+        {
+          "cardId": "expeditionary_corps",
+          "quantity": 3
+        },
+        {
+          "cardId": "yokosuka_e14y",
+          "quantity": 3
+        },
+        {
+          "cardId": "vive_la_resistance",
+          "quantity": 4
+        },
+        {
+          "cardId": "shibata_regiment",
+          "quantity": 4
+        },
+        {
+          "cardId": "utsunomiya_regiment",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "deck-015",
+      "playerId": "player-01",
+      "name": "伦敦の雨",
+      "mainFaction": "britain",
+      "allyFaction": "usa",
+      "description": "雨停之后我就会死",
+      "deckCode": "%%25|0B0h0k0m0w19DSgvlrpOyJ;0n0obDn3oh;0jsC;0dgglo",
+      "overviewImage": "images/decks/deck-015-poster.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%25|0B0h0k0m0w19DSgvlrpOyJ;0n0obDn3oh;0jsC;0dgglo",
+        "fetchedAt": "2026-12-15T13:36:01.604Z",
+        "importedAt": "2026-12-15T13:36:27.211Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "ultra",
+          "quantity": 1
+        },
+        {
+          "cardId": "hms_illustrious",
+          "quantity": 1
+        },
+        {
+          "cardId": "the_merchant_navy",
+          "quantity": 1
+        },
+        {
+          "cardId": "monty",
+          "quantity": 1
+        },
+        {
+          "cardId": "shelling",
+          "quantity": 1
+        },
+        {
+          "cardId": "85_pioneer_company",
+          "quantity": 1
+        },
+        {
+          "cardId": "the_rock_of_gibraltar",
+          "quantity": 1
+        },
+        {
+          "cardId": "royal_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "sincerely_yours",
+          "quantity": 1
+        },
+        {
+          "cardId": "desert_dust",
+          "quantity": 1
+        },
+        {
+          "cardId": "meteor",
+          "quantity": 1
+        },
+        {
+          "cardId": "national_fire_service",
+          "quantity": 2
+        },
+        {
+          "cardId": "naval_power",
+          "quantity": 2
+        },
+        {
+          "cardId": "strafing",
+          "quantity": 2
+        },
+        {
+          "cardId": "enemy_contact",
+          "quantity": 2
+        },
+        {
+          "cardId": "duress",
+          "quantity": 2
+        },
+        {
+          "cardId": "lend_lease",
+          "quantity": 3
+        },
+        {
+          "cardId": "dilemma",
+          "quantity": 3
+        },
+        {
+          "cardId": "fortification",
+          "quantity": 4
+        },
+        {
+          "cardId": "overcast",
+          "quantity": 4
+        },
+        {
+          "cardId": "firewall",
+          "quantity": 4
+        }
+      ]
+    }
+  ]
+}

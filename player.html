@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KARDS Community Cup 选手个人档案：昵称、参赛编号、个人介绍与全部参赛卡组。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080b09">
+  <title>选手档案 · KARDS Community Cup</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/home-v2.css">
+  <link rel="stylesheet" href="assets/css/archive-v2.css">
+</head>
+<body class="v2-body" data-page="player">
+  <a class="v2-skip-link" href="#main">跳到主要内容</a>
+  <noscript><div class="v2-noscript">本网站需要启用 JavaScript 才能读取赛事 JSON 数据并展示选手档案。</div></noscript>
+
+  <div class="v2-frame">
+    <div class="v2-utility">
+      <div class="v2-container v2-utility__inner">
+        <p><span class="v2-signal" aria-hidden="true"></span> KCC ARCHIVE NETWORK <span class="v2-slash">/</span> <span id="utility-edition">VOL. 01</span></p>
+        <p class="v2-utility__meta">COMMUNITY OPERATIONS <span class="v2-slash">/</span> <span id="utility-status">正在读取档案…</span></p>
+      </div>
+    </div>
+
+    <header class="v2-header">
+      <div class="v2-container v2-nav">
+        <a class="v2-brand" href="index.html" aria-label="KARDS Community Cup 首页">
+          <img src="assets/img/brand-mark.svg" alt="" width="46" height="46">
+          <span class="v2-brand__text"><strong>KARDS COMMUNITY CUP</strong><small>社区赛事 · 卡组档案</small></span>
+        </a>
+
+        <nav class="v2-nav__links" aria-label="主导航">
+          <a href="index.html#overview">赛事概览</a>
+          <a href="index.html#roster" class="is-active">十人名录</a>
+          <a href="index.html#about">档案说明</a>
+        </nav>
+
+        <div class="v2-nav__actions">
+          <span class="v2-data-chip"><span class="v2-signal" aria-hidden="true"></span><span id="nav-data-chip-text">占位数据</span></span>
+          <a class="v2-btn v2-btn--primary v2-btn--small v2-nav__cta" href="index.html#roster">查看名录 <span aria-hidden="true">→</span></a>
+          <button class="nav-toggle v2-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="v2-nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>菜单</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="v2-mobile-nav" id="mobile-nav" aria-label="移动端导航" hidden>
+        <a href="index.html#overview">赛事概览 <span aria-hidden="true">01</span></a>
+        <a href="index.html#roster">十人名录 <span aria-hidden="true">02</span></a>
+        <a href="index.html#about">档案说明 <span aria-hidden="true">03</span></a>
+        <p><span class="v2-signal" aria-hidden="true"></span> 昵称已确认；头像、介绍与卡组为占位资料。</p>
+      </nav>
+    </header>
+
+    <div class="v2-container">
+      <div class="v2-alert" id="data-alert" role="alert" hidden>
+        <strong>档案读取失败</strong>
+        <p id="data-alert-text">请通过本地静态服务器访问网站，并检查 data/*.json 是否可读取。</p>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="archive-page archive-page--player" aria-label="选手个人档案">
+        <div class="v2-container">
+          <nav class="archive-breadcrumbs" aria-label="面包屑">
+            <a href="index.html">首页</a><span aria-hidden="true">/</span>
+            <a href="index.html#roster">十人名录</a><span aria-hidden="true">/</span>
+            <span id="breadcrumb-current" aria-current="page">选手档案</span>
+          </nav>
+          <div id="player-profile" class="archive-profile" aria-live="polite">
+            <div class="archive-empty"><p class="v2-eyebrow">LOADING ARCHIVE</p><h1>正在读取选手档案……</h1></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="archive-section" id="player-decks" aria-labelledby="player-decks-title">
+        <div class="v2-container">
+          <header class="v2-section-head">
+            <span class="v2-section-head__index" aria-hidden="true">01</span>
+            <div class="v2-section-head__title">
+              <p class="v2-eyebrow">DECK FILES / 参赛卡组</p>
+              <h2 id="player-decks-title">参赛卡组</h2>
+            </div>
+            <p class="v2-section-head__note" id="player-decks-note">正在读取卡组档案……</p>
+          </header>
+          <div class="deck-tile-grid" id="player-deck-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="archive-back-band">
+        <div class="v2-container archive-back">
+          <div>
+            <p class="v2-eyebrow">ARCHIVE NAVIGATION</p>
+            <h2>继续翻阅其他选手档案</h2>
+          </div>
+          <a class="v2-btn v2-btn--ghost" href="index.html#roster"><span aria-hidden="true">←</span> 返回十人名录</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="v2-footer">
+      <div class="v2-container v2-footer__main">
+        <div class="v2-footer__brand">
+          <a class="v2-brand" href="index.html" aria-label="返回首页">
+            <img src="assets/img/brand-mark.svg" alt="" width="42" height="42">
+            <span class="v2-brand__text"><strong>KARDS COMMUNITY CUP</strong><small>社区赛事 · 卡组档案</small></span>
+          </a>
+          <p>把选手与卡组整理成一份可以被翻阅、讨论和记住的社区档案。</p>
+        </div>
+        <div class="v2-footer__col">
+          <h3>档案导航</h3>
+          <a href="index.html#overview">赛事概览</a>
+          <a href="index.html#roster">十人名录</a>
+          <a href="index.html#about">档案说明</a>
+        </div>
+        <div class="v2-footer__col">
+          <h3>当前阶段</h3>
+          <p class="v2-footer__status"><span class="v2-signal" aria-hidden="true"></span> 2.1 正式网站 · 选手档案</p>
+          <p class="v2-footer__small">昵称已确认；头像、个人介绍与卡组统计待补全，当前卡组为结构占位。</p>
+        </div>
+      </div>
+      <div class="v2-container v2-footer__bottom">
+        <p>© 2026 KARDS Community Cup · 非官方社区项目</p>
+        <p>与 KARDS 官方及 1939 Games 无隶属关系 · 官方美术版权归原权利人所有</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/archive-core.js" defer></script>
+  <script src="assets/js/player.js" defer></script>
+</body>
+</html>

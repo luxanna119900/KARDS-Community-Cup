@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" role="img" aria-label="选手01 占位头像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2a20"/>
+      <stop offset=".55" stop-color="#0e1510"/>
+      <stop offset="1" stop-color="#080c09"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="36%" r="58%">
+      <stop offset="0" stop-color="#8c9b78" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#8c9b78" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#e7dfcd" stroke-opacity=".045" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="560" fill="url(#bg)"/>
+  <rect width="480" height="560" fill="url(#hatch)"/>
+  <circle cx="240" cy="205" r="150" fill="url(#glow)"/>
+  <path d="M18 440 462 330v212H18Z" fill="#0a0f0b" opacity=".7"/>
+  <path d="M18 42h444M18 518h444" stroke="#c39a55" stroke-opacity=".34"/>
+  <text x="36" y="62" font-family="Arial, sans-serif" font-size="11" letter-spacing="3" fill="#c39a55">KCC / PLAYER FILE</text>
+  <text x="444" y="62" text-anchor="end" font-family="Arial, sans-serif" font-size="11" letter-spacing="2" fill="#aeb6a6">PLACEHOLDER</text>
+  <circle cx="240" cy="190" r="66" fill="#0b100c" stroke="#c39a55" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M194 190c0-41 18-69 46-69s46 28 46 69c0 12-2 22-6 30h-80c-4-8-6-18-6-30Z" fill="#8c9b78" fill-opacity=".5" stroke="#8c9b78" stroke-opacity=".7"/>
+  <path d="M166 221c12-9 27-13 43-10l10 38-25 19-28-47Zm148 0c-12-9-27-13-43-10l-10 38 25 19 28-47Z" fill="#8c9b78" fill-opacity=".36"/>
+  <path d="M105 455c15-97 62-145 135-145s120 48 135 145Z" fill="#8c9b78" fill-opacity=".42"/>
+  <path d="M105 455c15-97 62-145 135-145s120 48 135 145" fill="none" stroke="#c39a55" stroke-opacity=".36" stroke-width="2"/>
+  <path d="M240 310v145" stroke="#e7dfcd" stroke-opacity=".12"/>
+  <text x="36" y="478" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#8c9b78">MAIN NATION / GERMANY</text>
+  <text x="442" y="496" text-anchor="end" font-family="Arial, sans-serif" font-size="88" font-weight="700" fill="#e7dfcd" fill-opacity=".1">NO.01</text>
+  <text x="36" y="510" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#7f897d">ORIGINAL PLACEHOLDER PORTRAIT · NOT OFFICIAL ART</text>
+</svg>

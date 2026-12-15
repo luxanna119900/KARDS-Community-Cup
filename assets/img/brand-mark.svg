@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="KARDS Community Cup">
+  <path d="M36 4 64 14v24c0 15-10 24-28 31C18 62 8 53 8 38V14L36 4Z" fill="#111812" stroke="#c39a55" stroke-width="2"/>
+  <path d="M36 10 59 18v20c0 12-8 19-23 25-15-6-23-13-23-25V18l23-8Z" fill="none" stroke="#c39a55" stroke-opacity=".45"/>
+  <path d="M24 21h6v30h-6zM41.8 21H49L36.8 35.7 50 51h-7.4L32.5 38.4V51h-2.5V21h6v14.2L41.8 21Z" fill="#e1c58e"/>
+  <path d="M18 57h36" stroke="#c39a55" stroke-width="2"/>
+  <path d="M25 12.5 36 9l11 3.5" fill="none" stroke="#e1c58e" stroke-opacity=".55"/>
+</svg>

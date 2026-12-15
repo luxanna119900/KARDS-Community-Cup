@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="卡组概览占位图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b281d"/>
+      <stop offset=".55" stop-color="#0e1510"/>
+      <stop offset="1" stop-color="#070a08"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#c7a35f" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="72%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#c7a35f" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#c7a35f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="870" cy="310" r="310" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="619" fill="none" stroke="#c7a35f" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="40" y="40" width="1120" height="595" fill="none" stroke="#c7a35f" stroke-opacity=".15"/>
+  <path d="M40 170h1120" stroke="#c7a35f" stroke-opacity=".25"/>
+  <text x="68" y="94" font-family="Arial, sans-serif" font-size="22" letter-spacing="6" fill="#e8ca92">DECK FILE / KCC ARCHIVE</text>
+  <text x="1132" y="94" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#b5bfae">PLACEHOLDER</text>
+  <text x="68" y="270" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="4" fill="#f0eadc">DECK OVERVIEW</text>
+  <text x="68" y="336" font-family="Arial, sans-serif" font-size="30" letter-spacing="8" fill="#c7a35f">卡组概览图待补全</text>
+  <text x="68" y="390" font-family="Arial, sans-serif" font-size="22" letter-spacing="2" fill="#b5bfae">当前卡组为结构占位，真实卡组与卡图统计后替换。</text>
+  <g transform="translate(820 170) rotate(-10 110 155)">
+    <rect width="220" height="310" rx="4" fill="#0b100c" stroke="#c7a35f" stroke-opacity=".55" stroke-width="3"/>
+    <rect x="14" y="14" width="192" height="282" fill="none" stroke="#c7a35f" stroke-opacity=".22"/>
+    <path d="M110 62 148 74v42c0 30-16 50-38 63-22-13-38-33-38-63V74l38-12Z" fill="#18241a" stroke="#c7a35f" stroke-opacity=".6" stroke-width="2"/>
+    <text x="110" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" fill="#e8ca92">PLACEHOLDER</text>
+    <text x="110" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#8f9b89">CARD IMAGE PENDING</text>
+  </g>
+  <g transform="translate(1000 290) rotate(13 80 112)">
+    <rect width="160" height="225" rx="4" fill="#0b100c" stroke="#c7a35f" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="12" y="12" width="136" height="201" fill="none" stroke="#c7a35f" stroke-opacity=".14"/>
+  </g>
+  <g transform="translate(690 360) rotate(-18 85 120)">
+    <rect width="170" height="240" rx="4" fill="#0a0f0b" stroke="#c7a35f" stroke-opacity=".3" stroke-width="2"/>
+    <rect x="12" y="12" width="146" height="216" fill="none" stroke="#c7a35f" stroke-opacity=".12"/>
+  </g>
+  <text x="68" y="614" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" fill="#7f897b">ORIGINAL PLACEHOLDER ART · NOT OFFICIAL KARDS ART</text>
+</svg>

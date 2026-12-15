@@ -1,0 +1,759 @@
+{
+  "generatedAt": "2026-12-15T14:20:03.304Z",
+  "builder": "tools/admin/lib/release.js",
+  "whitelist": [
+    "index.html",
+    "player.html",
+    "deck.html",
+    "assets",
+    "data",
+    "images"
+  ],
+  "files": [
+    {
+      "path": ".kcc-release",
+      "bytes": 79,
+      "sha256": "945914d945006abfeed5fee819c2c6a9ecf7fe2d2da4b9f06d4ca7677b950ecc"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/css/archive-v2.css",
+      "bytes": 19917,
+      "sha256": "b8944de5838ce18bbf436290be4844b7cf1fc9803f3773c004c17ce8b639a910"
+    },
+    {
+      "path": "assets/css/home-v2.css",
+      "bytes": 30215,
+      "sha256": "c208c470950c819c655add2f733391bb3e9f102f269b21fdb92e24c80dd3c6f3"
+    },
+    {
+      "path": "assets/css/pages.css",
+      "bytes": 8822,
+      "sha256": "ceada4fa1f88eed30cc1f9bc1cf9fee9352e1bf797cda6dcf85110420d568e6b"
+    },
+    {
+      "path": "assets/css/styles.css",
+      "bytes": 48560,
+      "sha256": "9cc73eb2985acecc1e387378f268975df675a9662ec0356ff6ede7c9e2dca533"
+    },
+    {
+      "path": "assets/img/brand-mark.svg",
+      "bytes": 611,
+      "sha256": "cf4967275dff4fc35290e3f90d55a4f984e2eeebd55ee14cbea8ad10d78500f6"
+    },
+    {
+      "path": "assets/img/card-placeholder.svg",
+      "bytes": 1871,
+      "sha256": "23b3e0f21b3a0792c9078e918b7318b18fd76ac91b6fef1d6518b0e207aa37e7"
+    },
+    {
+      "path": "assets/img/deck-placeholder.svg",
+      "bytes": 3362,
+      "sha256": "e5632fdcc56b272a98e01a3e1f7cee19f7f348ddcdb60bd5b13eea20599b4cf1"
+    },
+    {
+      "path": "assets/img/favicon.svg",
+      "bytes": 349,
+      "sha256": "43a2fda478ce64899cad51005bfcba3fb6293df2c8db9a3fe07632180474e7c8"
+    },
+    {
+      "path": "assets/img/kards/cards/13th_engineers_battalion.avif",
+      "bytes": 41096,
+      "sha256": "e34a3cd3d85f73e9cdba9efc4991b21f47b3b524566b5b575010c9c7c3f3f1a3"
+    },
+    {
+      "path": "assets/img/kards/cards/158_nachschub.avif",
+      "bytes": 43178,
+      "sha256": "687d575f00e2a6321ad37e19879af56a64f3dea67a86a00793a81935eeeef18c"
+    },
+    {
+      "path": "assets/img/kards/cards/15_cm_autokanone.avif",
+      "bytes": 38773,
+      "sha256": "c0a302c552bb309c028e4f38cfe6e99cacd8ba7925e6b45f49a30258b5041708"
+    },
+    {
+      "path": "assets/img/kards/cards/20_panzergrenadier.avif",
+      "bytes": 38461,
+      "sha256": "b7c72719acb43b60e3df41e2cdc8a90ed32e47e840d232994e115cd92521ad50"
+    },
+    {
+      "path": "assets/img/kards/cards/272nd_guards.avif",
+      "bytes": 27703,
+      "sha256": "b7e4864d4ae63e53dbdcc3c70f49afd0a56dd5a138ea8ad4ba08fce5fee16e78"
+    },
+    {
+      "path": "assets/img/kards/cards/2nd_michigan.avif",
+      "bytes": 49122,
+      "sha256": "7efccf99c99c8560e9ac73a010756b577a2ea560d7757d1c9043103b171a2c58"
+    },
+    {
+      "path": "assets/img/kards/cards/332nd_engineer_regiment.avif",
+      "bytes": 31574,
+      "sha256": "8f5522b8752e797f32085ae943efb9ad8a98f4b8f55a1210722d81530bd3e648"
+    },
+    {
+      "path": "assets/img/kards/cards/40_panzergrenadier.avif",
+      "bytes": 37956,
+      "sha256": "c189ed0e986e32c16aed2fd0379c9f9a90e5749063824b18fe85c1bd95d928cb"
+    },
+    {
+      "path": "assets/img/kards/cards/593rd_jasco.avif",
+      "bytes": 29245,
+      "sha256": "0e309abb1dd365ab005b58221fd4fa113289747dcf0e93777ff329c995a09a07"
+    },
+    {
+      "path": "assets/img/kards/cards/5e_cuirassiers.avif",
+      "bytes": 32180,
+      "sha256": "e7f647cd4ea19484e06865eec0b09ea72c82ce467f14cc3a788cb4b892619df3"
+    },
+    {
+      "path": "assets/img/kards/cards/5th_rangers.avif",
+      "bytes": 34397,
+      "sha256": "2080d1afbe0f13fec639225c270e1443b6a17523096eb372c09c63bee6b83a08"
+    },
+    {
+      "path": "assets/img/kards/cards/77th_regiment.avif",
+      "bytes": 40742,
+      "sha256": "6da3e8a27bde4555b2429770c38c43384cf623d871094c41c565eb9ba8f71e91"
+    },
+    {
+      "path": "assets/img/kards/cards/85_pioneer_company.avif",
+      "bytes": 52667,
+      "sha256": "6176f46f2e50c658b2b40f02c33bd042f4463bc92bb7d9ce088564685c615e8b"
+    },
+    {
+      "path": "assets/img/kards/cards/8e_marocains.avif",
+      "bytes": 47353,
+      "sha256": "b8e5b5b6f16bad7bbdc9cecf62929a0140cdd2ac1a54b5c51700613ca7f4c13e"
+    },
+    {
+      "path": "assets/img/kards/cards/957_volksgrenadier.avif",
+      "bytes": 44226,
+      "sha256": "6ccee470afe777037a41f74ebd527de0f46f3b23c0452742a6be08f5fb796c91"
+    },
+    {
+      "path": "assets/img/kards/cards/america_at_war.avif",
+      "bytes": 39057,
+      "sha256": "d1eeae367c928cd21ea83e81ef7a76185c2db4a815e1c86e1df1e99951d0a5bb"
+    },
+    {
+      "path": "assets/img/kards/cards/arming_the_resistance.avif",
+      "bytes": 21791,
+      "sha256": "9c8c6131fc113d9d994f91806987988f9f8f0e29e43fdb2b9431271ded3e895b"
+    },
+    {
+      "path": "assets/img/kards/cards/audacity.avif",
+      "bytes": 40444,
+      "sha256": "dec274431835c509fd484488b2d4ba13c3d0c7f487b36e7f01e29b343055836e"
+    },
+    {
+      "path": "assets/img/kards/cards/aztec_eagles.avif",
+      "bytes": 24113,
+      "sha256": "deba483b60cdf99fd365bef602e39cbcf33858fb7ed8caa2e0321e455b14ccc9"
+    },
+    {
+      "path": "assets/img/kards/cards/bf_110_c_zerstrer.avif",
+      "bytes": 23228,
+      "sha256": "fee85d860c23496ab22dd477c95ea0ed7163b4e567b14c13dfabc198f318c8c0"
+    },
+    {
+      "path": "assets/img/kards/cards/blitz_doctrine.avif",
+      "bytes": 37372,
+      "sha256": "18e56fe5f20858154d8dbafa9b4f4c905e8f030658c1b8cba78b97a40ebc7c45"
+    },
+    {
+      "path": "assets/img/kards/cards/bomber_mafia.avif",
+      "bytes": 33691,
+      "sha256": "b95802fabbca2d3d7b634a80c50d76da463118b50d77eaf7b6f5d61b561509b9"
+    },
+    {
+      "path": "assets/img/kards/cards/bombing_raid.avif",
+      "bytes": 12919,
+      "sha256": "662dfb2ee00ea69c6f6c6a3ac98ff9edc6e6cabfa19e1db415603f4511151534"
+    },
+    {
+      "path": "assets/img/kards/cards/burst_of_fire.avif",
+      "bytes": 37127,
+      "sha256": "f11c0eecc2978077b17a37be193ce0ccd886af603f2ca55faafdee11e7f0d27c"
+    },
+    {
+      "path": "assets/img/kards/cards/call_to_the_colonies.avif",
+      "bytes": 17720,
+      "sha256": "41ef1d942b978794cd3e3540ecd2d3c7c640e20656044ba48698df01d260d678"
+    },
+    {
+      "path": "assets/img/kards/cards/commit_the_reserves.avif",
+      "bytes": 50471,
+      "sha256": "154c100a7cdf4de9022ed70e0e9c3661ad270ba9d979519ba3d68eecdb1c45c2"
+    },
+    {
+      "path": "assets/img/kards/cards/cyclone_division.avif",
+      "bytes": 32829,
+      "sha256": "e1c71c1b34830356e1c0b175309de7bd01e4854eaecf089cf9dec43bbc78d263"
+    },
+    {
+      "path": "assets/img/kards/cards/desert_dust.avif",
+      "bytes": 33495,
+      "sha256": "6073df0954be6f70efc680c970f52b69316de58f6ab3021fb4efb1cb45095ff0"
+    },
+    {
+      "path": "assets/img/kards/cards/desperate_measures.avif",
+      "bytes": 32481,
+      "sha256": "4967c6eeac5660ad1ba404a76771f37a1a267f789f33a5303232c19bb0e26378"
+    },
+    {
+      "path": "assets/img/kards/cards/dilemma.avif",
+      "bytes": 42531,
+      "sha256": "619b0a2e68ce81f6aa11ae50c7b3ef605a2f3b1a82e61f784e38923016e80837"
+    },
+    {
+      "path": "assets/img/kards/cards/duress.avif",
+      "bytes": 20221,
+      "sha256": "40c3bf9f1fc5e375f9465cecbe6fef8cb47bea634efc6e44b7b4899b42bc291e"
+    },
+    {
+      "path": "assets/img/kards/cards/enemy_contact.avif",
+      "bytes": 31094,
+      "sha256": "038d019a7f7d8d9af0d36e28eabbd0c323c740b6eac089ca8cbf10f154eb0cf6"
+    },
+    {
+      "path": "assets/img/kards/cards/enigma.avif",
+      "bytes": 24208,
+      "sha256": "eec6ee8d0a69b81f4b34f8ceef156c7c456d0985ad9cd549c718f60c97efaea1"
+    },
+    {
+      "path": "assets/img/kards/cards/expeditionary_corps.avif",
+      "bytes": 27946,
+      "sha256": "195320ebfbbcb24369bc9e1662af82731204a7c297d6bd25f36ccaa4026124ae"
+    },
+    {
+      "path": "assets/img/kards/cards/extended_barrage.avif",
+      "bytes": 28440,
+      "sha256": "a15db9a4f1e9d4af74a518f83bd7418ff835ece1c7ceb49acdafd0b4663ca7e0"
+    },
+    {
+      "path": "assets/img/kards/cards/ferocious_assault.avif",
+      "bytes": 34786,
+      "sha256": "97583d579bc35fd88f84d8008a2c2c82cdcc01b9bf8f425d5b6bf82b5cfa1f20"
+    },
+    {
+      "path": "assets/img/kards/cards/fifth_ohio.avif",
+      "bytes": 33816,
+      "sha256": "989b4a34abedaf1ef3466134081c3a1b024b3ea9b70d084e05613897856a2a82"
+    },
+    {
+      "path": "assets/img/kards/cards/firebomb.avif",
+      "bytes": 36088,
+      "sha256": "ec3fb8470a29804a6c8eb800e7e2d0f9b959cfee82b2cb6540bf1a76635f5b45"
+    },
+    {
+      "path": "assets/img/kards/cards/firewall.avif",
+      "bytes": 31572,
+      "sha256": "60ad02b69829ca458dc5b9be221f074c37e39a2c0bc0b65f12084605fc259a31"
+    },
+    {
+      "path": "assets/img/kards/cards/fortification.avif",
+      "bytes": 13596,
+      "sha256": "b8ac1b7cbbf8e8b33ca2273b56098f7ee47c22692084cdc5112e7dcbb27029d3"
+    },
+    {
+      "path": "assets/img/kards/cards/fortunes_of_war.avif",
+      "bytes": 26596,
+      "sha256": "9f6e4f6add32768d8c04ab059a92ec3c79a9945e5b481592be224979afe460ea"
+    },
+    {
+      "path": "assets/img/kards/cards/fw_190_jagdbomber.avif",
+      "bytes": 25222,
+      "sha256": "9a2ec52bdc36b203468775bec6a04508ad54e37fcb01fc953da315e31b745771"
+    },
+    {
+      "path": "assets/img/kards/cards/gebirgspionier_95.avif",
+      "bytes": 28055,
+      "sha256": "76dae3f67d0f08a19c19da62a9dd2228c0f286fd61edea42006d9bd24955ef81"
+    },
+    {
+      "path": "assets/img/kards/cards/heinkel_he_115.avif",
+      "bytes": 23569,
+      "sha256": "cfec6721eef657e26b91f5ca3e82a56a38c2c3c5ca66e469234c3ed8b7d53056"
+    },
+    {
+      "path": "assets/img/kards/cards/henschel_hs_129.avif",
+      "bytes": 33141,
+      "sha256": "c9a031e92fc8eb0a3ec1a7b5449e1439e5c7f2eace26b8e9b23847902bbc1cdc"
+    },
+    {
+      "path": "assets/img/kards/cards/hms_illustrious.avif",
+      "bytes": 36462,
+      "sha256": "8adca29a2376777da8afd88a8b9d84bfbff638112c666f5fce281e3905c6cb38"
+    },
+    {
+      "path": "assets/img/kards/cards/honorable_death.avif",
+      "bytes": 31715,
+      "sha256": "f32a52fb2cb01efe2cf00e3874d5ed5fd4148d016dd5ab87ec169bfcf9ce06ca"
+    },
+    {
+      "path": "assets/img/kards/cards/honorifics.avif",
+      "bytes": 33173,
+      "sha256": "ec53bc16481710706f068730facb1fe7c11f66e1af8dabb778a5b4323884176d"
+    },
+    {
+      "path": "assets/img/kards/cards/ijn_akagi.avif",
+      "bytes": 31572,
+      "sha256": "fe34ae7c36dc969ecf5acd102f2bbb5dbb67d4cffa3c297dce24e8d8e6769ad6"
+    },
+    {
+      "path": "assets/img/kards/cards/in_hour_of_need.avif",
+      "bytes": 19642,
+      "sha256": "0982d035606fb45616522363aa960374dae3c6dcb52a6203914eb97ca5320f12"
+    },
+    {
+      "path": "assets/img/kards/cards/j2m_raiden.avif",
+      "bytes": 21185,
+      "sha256": "eb038e7781bca5935ef75f15b84adfb489d115402c5d12f71d842790fd53f661"
+    },
+    {
+      "path": "assets/img/kards/cards/ki61itei.avif",
+      "bytes": 22751,
+      "sha256": "440e1bcc69ad78dd3dd78647ca55562701cd61888035acf6eeb2104b6d0aafe9"
+    },
+    {
+      "path": "assets/img/kards/cards/ki83.avif",
+      "bytes": 17938,
+      "sha256": "8537cc34e8657492749a3f2d411db1d6e352706f3581e6f13301b5219ee7b6d0"
+    },
+    {
+      "path": "assets/img/kards/cards/km_admiral_hipper.avif",
+      "bytes": 29659,
+      "sha256": "bf90f4a998d8f0b9fb224d31865b237d8699ccc55fdb00569c4432f835229a6a"
+    },
+    {
+      "path": "assets/img/kards/cards/km_tirpitz.avif",
+      "bytes": 27168,
+      "sha256": "c6a586ae9ef80789782f8ac6213b41030eb9e6330e2a9fafa1edf2e6b1018790"
+    },
+    {
+      "path": "assets/img/kards/cards/komet.avif",
+      "bytes": 26167,
+      "sha256": "8ce0a72229deb210aad5610b2485bf3dd0b1ce9d33296f743019ff85350a6308"
+    },
+    {
+      "path": "assets/img/kards/cards/lend_lease.avif",
+      "bytes": 40172,
+      "sha256": "46ad9513d81a5b9977d4ee33b750659f64ed364aaf7b4bdcb18348b3c0bad2e1"
+    },
+    {
+      "path": "assets/img/kards/cards/les_terribles.avif",
+      "bytes": 48233,
+      "sha256": "4f2aac959b912417e5ae1b37660f8c1e27921d4030f79e0c691a527297895c62"
+    },
+    {
+      "path": "assets/img/kards/cards/lesser_of_two_evils.avif",
+      "bytes": 27299,
+      "sha256": "5b779e5c3c2ff78a2bc9f0505ac9f91dc7acad8b9060f3b15c52372d6ad6326f"
+    },
+    {
+      "path": "assets/img/kards/cards/liberation.avif",
+      "bytes": 25194,
+      "sha256": "7a0480fe109e741d4eff77360919e07ca852dc51e67dd04e248a5f298911f1fd"
+    },
+    {
+      "path": "assets/img/kards/cards/m6.avif",
+      "bytes": 24734,
+      "sha256": "c8a3da8f7bc947911e2be8c41879f1d51a4971c7eaaaed55f83e78382bdc216d"
+    },
+    {
+      "path": "assets/img/kards/cards/machines_of_war.avif",
+      "bytes": 24593,
+      "sha256": "d4cac2cb4d4ea0c60ce9f6736559dd78427045042ad661ea482260a5bf828a9e"
+    },
+    {
+      "path": "assets/img/kards/cards/manpower.avif",
+      "bytes": 42484,
+      "sha256": "be89e40946bdf2373a44bb0102c772d39d04b4c9e0980d3b75e8f9c8a813cb65"
+    },
+    {
+      "path": "assets/img/kards/cards/marder_iii_h.avif",
+      "bytes": 26142,
+      "sha256": "0fe826faf3a7727ac61041bf0c6a455a6e1c8b7acdf325be1c296497259eb5cb"
+    },
+    {
+      "path": "assets/img/kards/cards/meteor.avif",
+      "bytes": 21520,
+      "sha256": "cc5b3706bff1e14b5d5d90e0785dd4dfb22617e0d03d4000a70b3de0041065bf"
+    },
+    {
+      "path": "assets/img/kards/cards/mobile_defense.avif",
+      "bytes": 35695,
+      "sha256": "77f11d843c2285795ee3290c0f0141fe314a17a0c761288cf222a8b73d73c3e8"
+    },
+    {
+      "path": "assets/img/kards/cards/monty.avif",
+      "bytes": 34874,
+      "sha256": "f00b1d5058c9539346443f50cfd5c6b47ca80cc6c98a7c234c722dab894911d7"
+    },
+    {
+      "path": "assets/img/kards/cards/n1kj_shiden.avif",
+      "bytes": 21841,
+      "sha256": "4186260f3c42ed415ccd3a9dde8958fd72d50527c2651e677f9131fdad586ef6"
+    },
+    {
+      "path": "assets/img/kards/cards/napalm.avif",
+      "bytes": 34037,
+      "sha256": "ce77bfe6cfeb69f23b036393cab5507f342a2994d69e0e0be127679ccee52647"
+    },
+    {
+      "path": "assets/img/kards/cards/national_fire_service.avif",
+      "bytes": 26853,
+      "sha256": "9b6f368f1c0f389505b12592cf272d78c6678ea330b4ffe6d63a2f7633d50c8f"
+    },
+    {
+      "path": "assets/img/kards/cards/naval_battle.avif",
+      "bytes": 26477,
+      "sha256": "55d206e400ba61f05615cfdfd3924c7da463162d2e5784dc8133be359fb5e49e"
+    },
+    {
+      "path": "assets/img/kards/cards/naval_power.avif",
+      "bytes": 16911,
+      "sha256": "7eb2fa8101bd3ccf29272c337f01304d34bb98247ab18baf2350a6b698573812"
+    },
+    {
+      "path": "assets/img/kards/cards/no_retreat.avif",
+      "bytes": 29510,
+      "sha256": "daa20098f9620c77f93f47b61e170de9790e3a6f9e218cb1eada7ad4ac351f12"
+    },
+    {
+      "path": "assets/img/kards/cards/on_the_ascent.avif",
+      "bytes": 25386,
+      "sha256": "a86872a4927e5ac4ff7bdff3773e4b511406d70a5a557629d45101f0c2e9b793"
+    },
+    {
+      "path": "assets/img/kards/cards/out_of_the_mist.avif",
+      "bytes": 33689,
+      "sha256": "2c913764e7bc4c4c08332c41f056a04027c2b0dae13047807ebe9e741084b1c9"
+    },
+    {
+      "path": "assets/img/kards/cards/overcast.avif",
+      "bytes": 27770,
+      "sha256": "78db1514411a898fcff1d76cad8b15d336143a6b2ad06874c692ada5629c92d8"
+    },
+    {
+      "path": "assets/img/kards/cards/panfilovs_division.avif",
+      "bytes": 29196,
+      "sha256": "cd1abad8a051d3c05abda67a8a1bd23112b12d0b9a142e909a81d2790db39f91"
+    },
+    {
+      "path": "assets/img/kards/cards/panther_a_zimmerit.avif",
+      "bytes": 36225,
+      "sha256": "d0ad4c4e5c1aaf9cf203f815afda44e0f9dee9db18eb2749b7b3e1839de3de64"
+    },
+    {
+      "path": "assets/img/kards/cards/panzer_35t.avif",
+      "bytes": 36927,
+      "sha256": "d9d57e537c14045d7612d23c363779951ed3b1ca8103f6ed531deca7474f0d5e"
+    },
+    {
+      "path": "assets/img/kards/cards/phoney_war.avif",
+      "bytes": 24279,
+      "sha256": "c716df23c93e7046a1bfa565f9f2d7ad1e39146a1b14c7cfad49f888de4e0425"
+    },
+    {
+      "path": "assets/img/kards/cards/production_order.avif",
+      "bytes": 28771,
+      "sha256": "7fb2542d4c23ad4973cad153a96daebf01355604818c68fb01e9302291c9eec3"
+    },
+    {
+      "path": "assets/img/kards/cards/royal_research.avif",
+      "bytes": 42359,
+      "sha256": "828c18c94b6a94ae48e9e88f6f6102a9ff6825f2a184104ca3e015813ef20c15"
+    },
+    {
+      "path": "assets/img/kards/cards/seaborne_invasion.avif",
+      "bytes": 36758,
+      "sha256": "abe3759334bbff95d40685dae424b204170552dc6b5a6e3195366ea478c13c47"
+    },
+    {
+      "path": "assets/img/kards/cards/shelling.avif",
+      "bytes": 38060,
+      "sha256": "263369188361379ca6f678822ea7f0d4099d28c89fb455617050684c477ba597"
+    },
+    {
+      "path": "assets/img/kards/cards/shibata_regiment.avif",
+      "bytes": 41064,
+      "sha256": "53da7c82aa1344ab2adca2d394c7118294aa7fc3c3257813aea6e799adc58b6c"
+    },
+    {
+      "path": "assets/img/kards/cards/sincerely_yours.avif",
+      "bytes": 39390,
+      "sha256": "f822edddab774a16120111f507792aa51e74004cb33ef404f3daff246d191420"
+    },
+    {
+      "path": "assets/img/kards/cards/southern_plan.avif",
+      "bytes": 29771,
+      "sha256": "8c565d8b466f406778f858b1f08bba777b2f4ee2f85728536da230f97d1ca60b"
+    },
+    {
+      "path": "assets/img/kards/cards/special_reinforcements.avif",
+      "bytes": 32688,
+      "sha256": "670eae5d0f55bacc8794c11fecbac03677b01f1102bbbc4279b4b23e8ae59257"
+    },
+    {
+      "path": "assets/img/kards/cards/spitfire_mk_ia.avif",
+      "bytes": 26062,
+      "sha256": "14840ca8827dbe74626d9cf499d3fc89c36894a468771e11fa17ce7fe3e55f58"
+    },
+    {
+      "path": "assets/img/kards/cards/strafing.avif",
+      "bytes": 23021,
+      "sha256": "20817a7967b0ce8e52c77809f5764565ac8b1a078265f9cc52e6697f1cdb3e72"
+    },
+    {
+      "path": "assets/img/kards/cards/strategic_bombing.avif",
+      "bytes": 32594,
+      "sha256": "8101ba43c22f1fd63c075b2772ebdeaf5089ccb37c4a566b965ac4ab82c1f4cd"
+    },
+    {
+      "path": "assets/img/kards/cards/suppression.avif",
+      "bytes": 30902,
+      "sha256": "ad9487fb8264a9aff237630f99ea04168dec0795853f541055b9b8e49a0bcc0a"
+    },
+    {
+      "path": "assets/img/kards/cards/surveil.avif",
+      "bytes": 22118,
+      "sha256": "dcddf9f78d77d257a5995ead4b39bfbf276039024717a7db1b1e9aa2821f7fbe"
+    },
+    {
+      "path": "assets/img/kards/cards/take_liberty.avif",
+      "bytes": 27755,
+      "sha256": "cb5150626939a4fe0c324e014647e2f11c755ebc446892aa6e746afd660b1281"
+    },
+    {
+      "path": "assets/img/kards/cards/the_american_guard.avif",
+      "bytes": 50051,
+      "sha256": "aeb40e4ee9105cc5b12fe7a82d186340e8f7fd6500fb625baecba4bd2ad650c9"
+    },
+    {
+      "path": "assets/img/kards/cards/the_merchant_navy.avif",
+      "bytes": 24456,
+      "sha256": "565bbab5aba92fa790977ac7a6f104ce315c219dc80af24126a077362537e43e"
+    },
+    {
+      "path": "assets/img/kards/cards/the_rock_of_gibraltar.avif",
+      "bytes": 29163,
+      "sha256": "b9c097a36b285d44f2fe0e5a261cd176383a94b942fcc268d7171262a8c22f30"
+    },
+    {
+      "path": "assets/img/kards/cards/the_war_machine.avif",
+      "bytes": 21106,
+      "sha256": "7a69f78147a0680f1d306df066724cfe7f9a566524b4440eb4366c30566ebe56"
+    },
+    {
+      "path": "assets/img/kards/cards/thunderbolt.avif",
+      "bytes": 29824,
+      "sha256": "248f8f65fe3ee81f4b5e1d770a13d54642230f04032f8504641011846cb0c1fb"
+    },
+    {
+      "path": "assets/img/kards/cards/tiger_ie.avif",
+      "bytes": 25970,
+      "sha256": "9bb162726b55ddcfc7822379cb1daf093a4985020814657c052c3efd5333ea44"
+    },
+    {
+      "path": "assets/img/kards/cards/tigercat.avif",
+      "bytes": 31019,
+      "sha256": "bfc6de0728d7982897409de06fbf43a00877d4cdfad6f0e3e7a2bce7aa4528c6"
+    },
+    {
+      "path": "assets/img/kards/cards/type_94_tk_early.avif",
+      "bytes": 41814,
+      "sha256": "28e558449c2f06dd5a45ef5c2f97eea2c6e41b6c0cb34752d24e99c7bdf8e13d"
+    },
+    {
+      "path": "assets/img/kards/cards/ultra.avif",
+      "bytes": 17602,
+      "sha256": "8c999bb940709d857b6f289dc12cbbf55ccfe04b385b97d32168bff776b37944"
+    },
+    {
+      "path": "assets/img/kards/cards/us_military_research.avif",
+      "bytes": 34026,
+      "sha256": "59c37600646f8d6d12864efa97bb51bfc1cf689403e7ed216188c45b82d2afb4"
+    },
+    {
+      "path": "assets/img/kards/cards/uss_missouri.avif",
+      "bytes": 36951,
+      "sha256": "8983eb5d2a9e3df4bb0616db2e54cbc6414fe0ca288ceaa4bed2d18eb0bfcaa3"
+    },
+    {
+      "path": "assets/img/kards/cards/utsunomiya_regiment.avif",
+      "bytes": 30924,
+      "sha256": "422c9f1d00fe3a4aaefcc0d5dd1941c791e749c2417f0d621c2b1c83a2b98c60"
+    },
+    {
+      "path": "assets/img/kards/cards/victory_march.avif",
+      "bytes": 46839,
+      "sha256": "60f76e9ed0d4eb5ac85d260e23579e1a0d6248a08af36d74013b4414dbcfdab4"
+    },
+    {
+      "path": "assets/img/kards/cards/vive_la_resistance.avif",
+      "bytes": 30566,
+      "sha256": "da0e45ce9a61624c08cea890bb7fcf1110f324906b2f7dd7e60cf0303ee23cb4"
+    },
+    {
+      "path": "assets/img/kards/cards/yokosuka_e14y.avif",
+      "bytes": 22196,
+      "sha256": "1976e38d704981793184f2b6c470abcb7f05b74ca080f6fbd292f41d6877d677"
+    },
+    {
+      "path": "assets/img/players/avatar-player-01-1797343913134-1071f5.jpg",
+      "bytes": 177820,
+      "sha256": "77d399b788ccf755eb2ab8acb8b7e552e358a01e33fbd55be378242fdf1cb103"
+    },
+    {
+      "path": "assets/img/players/player-01.svg",
+      "bytes": 2486,
+      "sha256": "2e3aecfebd74d9dd76d290239be0018bf707d42ef906d5c178afaccbcb30cc18"
+    },
+    {
+      "path": "assets/img/players/player-02.svg",
+      "bytes": 2486,
+      "sha256": "7f41eff6db5b480e6dd00cb51ed805468b9fb10cdb2d779c25e1f760d4ffcac8"
+    },
+    {
+      "path": "assets/img/players/player-03.svg",
+      "bytes": 2485,
+      "sha256": "a0a64f725178770163206e9fc6c07b0e575c3371d0d895d33ae62acee4f8235a"
+    },
+    {
+      "path": "assets/img/players/player-04.svg",
+      "bytes": 2482,
+      "sha256": "a108f804aebc6dbf237f00cc8015f7434f0158d692a43bec4950c0bdc6522839"
+    },
+    {
+      "path": "assets/img/players/player-05.svg",
+      "bytes": 2484,
+      "sha256": "1d1f7f9bb7afcc2b1242cbdd9aafb9dd62b8a2a0da63d9ddd41562ab03e73e1a"
+    },
+    {
+      "path": "assets/img/players/player-06.svg",
+      "bytes": 2482,
+      "sha256": "43ea961872760024229649eb8526c169c7c9222da4df1ade78d94175cc763ca4"
+    },
+    {
+      "path": "assets/img/players/player-07.svg",
+      "bytes": 2486,
+      "sha256": "df07687c3db4218841b859c5b9f4532e17974c724e0d4bbb91078e135cc66454"
+    },
+    {
+      "path": "assets/img/players/player-08.svg",
+      "bytes": 2486,
+      "sha256": "508389168b1ddbd6194642c9647be2f53810f337ef9e6709d3dc136bfd66a39a"
+    },
+    {
+      "path": "assets/img/players/player-09.svg",
+      "bytes": 2485,
+      "sha256": "87477019351aad86f823d3ebd7243bfb7543c4099016ec68b1b07a906ab7332b"
+    },
+    {
+      "path": "assets/img/players/player-10.svg",
+      "bytes": 2484,
+      "sha256": "05da5122a94cd0c5391a384d1f1bb8a896ad19dfd78c455f2c2a058b2fd9ebbf"
+    },
+    {
+      "path": "assets/img/v2/map-contours.svg",
+      "bytes": 1858,
+      "sha256": "f20df6a572e708bea1ea0c1158983567f0d44a0dc0cf3f8ef2a89377e91b11ae"
+    },
+    {
+      "path": "assets/js/archive-core.js",
+      "bytes": 10379,
+      "sha256": "0b8cf1986c29d0ca681b13acbb78c18d41290e09be15ee5d8f776fa38fc7ea42"
+    },
+    {
+      "path": "assets/js/deck.js",
+      "bytes": 13559,
+      "sha256": "c92867df54315f89466081029b3b20369f02b1d7fa4468f0e7d79d9deb57c752"
+    },
+    {
+      "path": "assets/js/home-v2.js",
+      "bytes": 6741,
+      "sha256": "d4e3b00afc5f61e25aaa9741a610bd2a081bfad39f2097b7d6f15503d84102a9"
+    },
+    {
+      "path": "assets/js/main.js",
+      "bytes": 21477,
+      "sha256": "010630eb6fe3306c13fb4c1d9b5a989c5790ab4478cce5a2f0c386731cc27048"
+    },
+    {
+      "path": "assets/js/player.js",
+      "bytes": 10183,
+      "sha256": "b3b4ae793274eae188d55bd15905209c7acd428cf004629bc6992d53d32da082"
+    },
+    {
+      "path": "data/cards.json",
+      "bytes": 1203637,
+      "sha256": "555cfcc87b42bf65bf823754a12ff2c7a8e8d8bbb0afa457734c5b0f398a1d10"
+    },
+    {
+      "path": "data/decks.json",
+      "bytes": 19286,
+      "sha256": "e717391375868d2c0037f40ecc5cb54a59e698cc8c6ebafeed4314f603d82418"
+    },
+    {
+      "path": "data/players.json",
+      "bytes": 3205,
+      "sha256": "5fe45ac4cb9d382a7732e5283c7000d617318fd87058ba9a0776c968e9a8bef1"
+    },
+    {
+      "path": "data/tournament.json",
+      "bytes": 780,
+      "sha256": "38ba10153ae55fb129a75d582b7fa04d0b6e99122fcd10b97c044aea2161518d"
+    },
+    {
+      "path": "deck.html",
+      "bytes": 6834,
+      "sha256": "f68072fb432447852a3aca07650006dda83638ffb40f30a65c0e4b5e93cd4089"
+    },
+    {
+      "path": "images/decks/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "images/decks/deck-001-poster.png",
+      "bytes": 646762,
+      "sha256": "da55038a575d37bd684947b04373d1b1f740471e1eec1215991c9556a2004d6e"
+    },
+    {
+      "path": "images/decks/deck-002-poster.png",
+      "bytes": 484526,
+      "sha256": "34b6c821956bba248006dc6dbb01968ef9cfa8e811e4925a1ce9b9c71fc57c6a"
+    },
+    {
+      "path": "images/decks/deck-013-poster.png",
+      "bytes": 658593,
+      "sha256": "11d1a5e583a46f600a2b4f62c6ac541c473994f283884cdf903999d6a895cb76"
+    },
+    {
+      "path": "images/decks/deck-014-poster.png",
+      "bytes": 570932,
+      "sha256": "585f46a63570ccea7f462da988fa2740c22533edfc6b458ec7de6d7524b9d864"
+    },
+    {
+      "path": "images/decks/deck-015-poster.png",
+      "bytes": 569411,
+      "sha256": "261fd6b265d268d5049d493cd8ab5a8d148178314c317cf0426649dea3fcca1c"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10350,
+      "sha256": "d254746022d011ab863f8adf608c846cd28a2090b21d07046d3a716b92f11937"
+    },
+    {
+      "path": "player.html",
+      "bytes": 6725,
+      "sha256": "3cd93aa0204224914f2d51e1adf795d337dfd54de1177bbc4394b29c74b6a96d"
+    }
+  ]
+}
