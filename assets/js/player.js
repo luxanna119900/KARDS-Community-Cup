@@ -9,6 +9,10 @@
   const params = new URLSearchParams(window.location.search);
   const playerId = (params.get("playerId") || "").trim();
 
+  function posterVariant(src) {
+    return /^images\/decks\/[^/]+\.png$/i.test(src) ? src.replace(/\.png$/i, ".webp") : src;
+  }
+
   function factionBadges(mainCode, allyCode) {
     const main = KCC.factionMeta(mainCode);
     const ally = KCC.factionMeta(allyCode);
@@ -117,7 +121,7 @@
       return (
         '<a class="deck-tile" href="' + KCC.esc(href) + '" data-faction="' + KCC.esc(KCC.factionKey(deck.mainFaction)) + '" aria-label="查看卡组 ' + KCC.esc(deck.name || '未命名卡组') + ' 详情">' +
           '<span class="deck-tile__cover">' +
-            '<img src="' + KCC.esc(cover) + '" alt="' + KCC.esc((deck.name || '卡组') + ' 概览图') + '" loading="lazy" width="1200" height="675">' +
+            '<img src="' + KCC.esc(posterVariant(cover)) + '" data-fallback="' + KCC.esc(cover) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-fallback\')" alt="' + KCC.esc((deck.name || '卡组') + ' 概览图') + '" loading="lazy" decoding="async" width="1200" height="675">' +
             '<span class="deck-tile__badge">' + (isPlaceholder ? '占位卡组' : '参赛卡组') + '</span>' +
             '<span class="deck-tile__total">' + totalCards + ' 张卡牌</span>' +
           '</span>' +

@@ -10,6 +10,15 @@
   const params = new URLSearchParams(window.location.search);
   const deckId = (params.get("deckId") || "").trim();
 
+  function posterVariant(src) {
+    return /^images\/decks\/[^/]+\.png$/i.test(src) ? src.replace(/\.png$/i, ".webp") : src;
+  }
+
+  function thumbVariant(src) {
+    if (!/^assets\/img\/kards\/cards\/[^/]+\.(?:avif|png|jpe?g|webp)$/i.test(src)) return src;
+    return src.replace(/^assets\/img\/kards\/cards\//, "assets/img/kards/cards/thumbs/").replace(/\.(?:avif|png|jpe?g|webp)$/i, ".webp");
+  }
+
   function factionBadges(mainCode, allyCode) {
     const main = KCC.factionMeta(mainCode);
     const ally = KCC.factionMeta(allyCode);
@@ -105,7 +114,7 @@
     root.innerHTML =
       '<article class="deck-detail">' +
         '<div class="deck-detail__poster">' +
-          '<img src="' + KCC.esc(overview) + '" alt="' + KCC.esc(name + ' 的卡组概览图') + '" width="1200" height="675">' +
+          '<img src="' + KCC.esc(posterVariant(overview)) + '" data-fallback="' + KCC.esc(overview) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-fallback\')" alt="' + KCC.esc(name + ' 的卡组概览图') + '" width="1200" height="675">' +
           '<span class="deck-detail__poster-tag">' + (isPlaceholder ? 'DECK OVERVIEW · 占位' : 'DECK OVERVIEW') + '</span>' +
         '</div>' +
         '<div class="deck-detail__summary">' +
@@ -185,10 +194,11 @@
       const card = item.catalogCard;
       const meta = KCC.factionMeta(card.faction);
       const quantityText = item.quantity > 0 ? "× " + item.quantity : "数量待补";
+      const originalImage = card.image || "assets/img/card-placeholder.svg";
       return (
         '<article class="deck-card-row" data-faction="' + KCC.esc(KCC.factionKey(card.faction)) + '">' +
           '<div class="deck-card-row__image">' +
-            '<img src="' + KCC.esc(card.image || 'assets/img/card-placeholder.svg') + '" alt="' + KCC.esc(card.name || '卡牌') + '" loading="lazy" width="300" height="420">' +
+            '<img src="' + KCC.esc(thumbVariant(originalImage)) + '" data-fallback="' + KCC.esc(originalImage) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-fallback\')" alt="' + KCC.esc(card.name || '卡牌') + '" loading="lazy" decoding="async" width="300" height="420">' +
           '</div>' +
           '<div class="deck-card-row__info">' +
             '<div class="deck-card-row__top"><span class="deck-card-row__id">' + KCC.esc(item.cardId || '未知 ID') + '</span><span class="deck-card-row__qty">' + KCC.esc(quantityText) + '</span></div>' +
@@ -236,7 +246,7 @@
     KCC.hideAlert();
 
     try {
-      const data = await KCC.loadArchive();
+      const data = await KCC.loadArchive({ withCards: false });
       KCC.setHeaderData(data.tournament);
 
       if (!deckId) {
@@ -253,8 +263,9 @@
       }
 
       const player = data.players.find((item) => item.id === deck.playerId) || null;
-      renderDeckHeader(deck, player, data.cardsById);
-      renderCards(deck, data.cardsById);
+      const catalog = await KCC.loadDeckCardCatalog(deck.id);
+      renderDeckHeader(deck, player, catalog.cardsById);
+      renderCards(deck, catalog.cardsById);
 
       document.documentElement.dataset.kccReady = "true";
       document.dispatchEvent(new CustomEvent("kcc:ready", {

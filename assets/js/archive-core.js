@@ -84,7 +84,11 @@
         const bust = (url.indexOf("?") === -1 ? "?" : "&") + "t=" + Date.now() + "-" + attempt;
         const response = await fetch(url + bust, { cache: "no-store", signal: controller.signal });
         clearTimeout(timer);
-        if (!response.ok) throw new Error(url + " 返回 HTTP " + response.status);
+        if (!response.ok) {
+          const httpError = new Error(url + " 返回 HTTP " + response.status);
+          httpError.status = response.status;
+          throw httpError;
+        }
         try {
           return await response.json();
         } catch (error) {
@@ -92,6 +96,7 @@
         }
       } catch (error) {
         clearTimeout(timer);
+        if (error && error.status && error.status < 500 && error.status !== 429) throw error;
         lastError = error && error.name === "AbortError" ? new Error(url + " 请求超时") : error;
         if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 600 * (attempt + 1)));
       }
@@ -191,6 +196,29 @@
     };
   }
 
+  async function loadDeckCardCatalog(deckId) {
+    if (window.KCC_RELEASE === true) {
+      try {
+        const bundle = await loadJson("data/deck-cards/" + encodeURIComponent(deckId) + ".json");
+        if (!bundle || !Array.isArray(bundle.cards)) throw new Error("deck bundle invalid");
+        return {
+          cards: bundle.cards,
+          cardsById: new Map(bundle.cards.map((card) => [card.cardId, card])),
+          source: "bundle"
+        };
+      } catch (error) {
+        // Fall back to the full catalog if a bundle is missing.
+      }
+    }
+    const cardFile = await loadJson(DATA_URLS.cards);
+    if (!cardFile || !Array.isArray(cardFile.cards)) throw new Error("cards.json 缺少 cards 数组");
+    return {
+      cards: cardFile.cards,
+      cardsById: new Map(cardFile.cards.map((card) => [card.cardId, card])),
+      source: "full"
+    };
+  }
+
   function setHeaderData(tournament) {
     if (!tournament) return;
     const values = {
@@ -260,6 +288,7 @@
     loadJson,
     validateData,
     loadArchive,
+    loadDeckCardCatalog,
     setHeaderData,
     deckFileNumber,
     deckCardCount,
