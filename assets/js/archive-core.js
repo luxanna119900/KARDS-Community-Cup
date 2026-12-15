@@ -81,7 +81,8 @@
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 15000);
       try {
-        const response = await fetch(url, { cache: "no-store", signal: controller.signal });
+        const bust = (url.indexOf("?") === -1 ? "?" : "&") + "t=" + Date.now() + "-" + attempt;
+        const response = await fetch(url + bust, { cache: "no-store", signal: controller.signal });
         clearTimeout(timer);
         if (!response.ok) throw new Error(url + " 返回 HTTP " + response.status);
         try {
