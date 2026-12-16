@@ -821,6 +821,19 @@
       "isPlaceholder": true,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-021-vertical-1797408539731.png"
+    },
+    {
+      "id": "deck-022",
+      "playerId": "player-04",
+      "name": "日直",
+      "mainFaction": "japan",
+      "allyFaction": "germany",
+      "description": "",
+      "deckCode": "%%31|2Z5C6LmgoNp4p5rktCtOuEzs;2O5P627anIp9;q8;395Rmb",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": true,
+      "cards": []
     }
   ]
 }
