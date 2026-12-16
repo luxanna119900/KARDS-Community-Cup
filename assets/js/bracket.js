@@ -81,7 +81,7 @@
     }
 
     function firstMatchFor(playerId) {
-      const rounds = (bracket.rounds && bracket.rounds.winners) || [];
+      const rounds = (bracket.rounds && (bracket.rounds.firstRound || bracket.rounds.winners)) || [];
       for (const round of rounds) {
         for (const matchId of round.matches || []) {
           const match = matchesById.get(matchId);
@@ -264,9 +264,8 @@
       const rounds = bracket.rounds || {};
       renderOpponents(model, playerFile.players, bracket);
       renderSwiss(model, bracket);
-      renderSection("bracket-winners", rounds.winners, model);
-      renderSection("bracket-losers", rounds.losers, model);
-      renderSection("bracket-finals", rounds.finals, model);
+      renderSection("bracket-first-round", rounds.firstRound, model);
+      renderSection("bracket-championship", rounds.championship, model);
 
       const note = document.getElementById("bracket-seeding-note");
       if (note && bracket.seedingNote) note.textContent = bracket.seedingNote;
