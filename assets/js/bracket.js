@@ -174,9 +174,11 @@
                 '</article>'
               );
             }).join("");
+            const noteHtml = round.note ? '<p class="bracket-round__note">' + KCC.esc(round.note) + '</p>' : '';
             return (
               '<div class="bracket-round">' +
                 '<h3 class="bracket-round__title">' + KCC.esc(round.label) + '</h3>' +
+                noteHtml +
                 '<div class="bracket-round__matches">' + cards + '</div>' +
               '</div>'
             );

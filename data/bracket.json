@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "format": "double_elimination",
   "formatName": "双败淘汰赛",
-  "bracketSize": 16,
-  "updatedAt": "2026-12-16T16:18:43+08:00",
-  "seedingNote": "按参赛编号 KCC-01 至 KCC-10 排位；前 6 号种子首轮轮空，7 对 10、8 对 9 进行首轮比赛。",
+  "bracketSize": 10,
+  "updatedAt": "2026-12-16T16:24:22+08:00",
+  "seedingNote": "第一轮 10 人全部出战，按种子两两配对；从第二轮的 5 人签位开始出现轮空。",
   "resetNote": "总决赛中败者组冠军获胜时，进行一场加赛（GF-2）。",
   "seedPlayerIds": {
     "1": "player-01",
@@ -22,31 +22,28 @@
     "winners": [
       {
         "round": 1,
-        "label": "胜者组 第一轮",
+        "label": "第一轮 · 胜者组",
+        "note": "10 人全部出战：1 对 10、2 对 9、3 对 8、4 对 7、5 对 6",
         "matches": [
           "W1-1",
           "W1-2",
           "W1-3",
           "W1-4",
-          "W1-5",
-          "W1-6",
-          "W1-7",
-          "W1-8"
+          "W1-5"
         ]
       },
       {
         "round": 2,
         "label": "胜者组 第二轮",
+        "note": "5 名胜者：1 场比赛 + 3 人轮空进入半决赛",
         "matches": [
-          "W2-1",
-          "W2-2",
-          "W2-3",
-          "W2-4"
+          "W2-1"
         ]
       },
       {
         "round": 3,
         "label": "胜者组 半决赛",
+        "note": "4 人参赛，2 场",
         "matches": [
           "W3-1",
           "W3-2"
@@ -55,6 +52,7 @@
       {
         "round": 4,
         "label": "胜者组 决赛",
+        "note": "胜者进入总决赛，败者掉入败者组第四轮",
         "matches": [
           "W4-1"
         ]
@@ -64,26 +62,23 @@
       {
         "round": 1,
         "label": "败者组 第一轮",
+        "note": "首轮败者：1 场比赛 + 3 人轮空",
         "matches": [
-          "L1-1",
-          "L1-2",
-          "L1-3",
-          "L1-4"
+          "L1-1"
         ]
       },
       {
         "round": 2,
         "label": "败者组 第二轮",
+        "note": "5 人：1 场比赛 + 3 人轮空",
         "matches": [
-          "L2-1",
-          "L2-2",
-          "L2-3",
-          "L2-4"
+          "L2-1"
         ]
       },
       {
         "round": 3,
         "label": "败者组 第三轮",
+        "note": "6 人：2 场比赛 + 2 人轮空",
         "matches": [
           "L3-1",
           "L3-2"
@@ -92,21 +87,24 @@
       {
         "round": 4,
         "label": "败者组 第四轮",
+        "note": "5 人：1 场比赛 + 3 人轮空",
         "matches": [
-          "L4-1",
-          "L4-2"
+          "L4-1"
         ]
       },
       {
         "round": 5,
         "label": "败者组 半决赛",
+        "note": "4 人：2 场比赛",
         "matches": [
-          "L5-1"
+          "L5-1",
+          "L5-2"
         ]
       },
       {
         "round": 6,
         "label": "败者组 决赛",
+        "note": "胜者进入总决赛",
         "matches": [
           "L6-1"
         ]
@@ -116,6 +114,7 @@
       {
         "round": 1,
         "label": "总决赛",
+        "note": "胜者组冠军 vs 败者组冠军",
         "matches": [
           "GF-1"
         ]
@@ -123,6 +122,7 @@
       {
         "round": 2,
         "label": "总决赛加赛",
+        "note": "败者组冠军若赢下首场总决赛则加赛一场（GF-2）",
         "matches": [
           "GF-2"
         ]
@@ -139,12 +139,13 @@
         "seed": 1
       },
       "b": {
-        "kind": "bye"
+        "kind": "seed",
+        "seed": 10
       },
-      "winner": "a",
+      "winner": null,
       "scoreA": null,
       "scoreB": null,
-      "status": "bye"
+      "status": "pending"
     },
     {
       "id": "W1-2",
@@ -152,7 +153,7 @@
       "round": 1,
       "a": {
         "kind": "seed",
-        "seed": 8
+        "seed": 2
       },
       "b": {
         "kind": "seed",
@@ -169,15 +170,16 @@
       "round": 1,
       "a": {
         "kind": "seed",
-        "seed": 5
+        "seed": 3
       },
       "b": {
-        "kind": "bye"
+        "kind": "seed",
+        "seed": 8
       },
-      "winner": "a",
+      "winner": null,
       "scoreA": null,
       "scoreB": null,
-      "status": "bye"
+      "status": "pending"
     },
     {
       "id": "W1-4",
@@ -188,56 +190,8 @@
         "seed": 4
       },
       "b": {
-        "kind": "bye"
-      },
-      "winner": "a",
-      "scoreA": null,
-      "scoreB": null,
-      "status": "bye"
-    },
-    {
-      "id": "W1-5",
-      "bracket": "winners",
-      "round": 1,
-      "a": {
-        "kind": "seed",
-        "seed": 3
-      },
-      "b": {
-        "kind": "bye"
-      },
-      "winner": "a",
-      "scoreA": null,
-      "scoreB": null,
-      "status": "bye"
-    },
-    {
-      "id": "W1-6",
-      "bracket": "winners",
-      "round": 1,
-      "a": {
-        "kind": "seed",
-        "seed": 6
-      },
-      "b": {
-        "kind": "bye"
-      },
-      "winner": "a",
-      "scoreA": null,
-      "scoreB": null,
-      "status": "bye"
-    },
-    {
-      "id": "W1-7",
-      "bracket": "winners",
-      "round": 1,
-      "a": {
         "kind": "seed",
         "seed": 7
-      },
-      "b": {
-        "kind": "seed",
-        "seed": 10
       },
       "winner": null,
       "scoreA": null,
@@ -245,20 +199,21 @@
       "status": "pending"
     },
     {
-      "id": "W1-8",
+      "id": "W1-5",
       "bracket": "winners",
       "round": 1,
       "a": {
         "kind": "seed",
-        "seed": 2
+        "seed": 5
       },
       "b": {
-        "kind": "bye"
+        "kind": "seed",
+        "seed": 6
       },
-      "winner": "a",
+      "winner": null,
       "scoreA": null,
       "scoreB": null,
-      "status": "bye"
+      "status": "pending"
     },
     {
       "id": "W2-1",
@@ -280,63 +235,6 @@
       "status": "pending"
     },
     {
-      "id": "W2-2",
-      "bracket": "winners",
-      "round": 2,
-      "a": {
-        "kind": "source",
-        "matchId": "W1-3",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W1-4",
-        "outcome": "winner"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "W2-3",
-      "bracket": "winners",
-      "round": 2,
-      "a": {
-        "kind": "source",
-        "matchId": "W1-5",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W1-6",
-        "outcome": "winner"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "W2-4",
-      "bracket": "winners",
-      "round": 2,
-      "a": {
-        "kind": "source",
-        "matchId": "W1-7",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W1-8",
-        "outcome": "winner"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
       "id": "W3-1",
       "bracket": "winners",
       "round": 3,
@@ -347,7 +245,7 @@
       },
       "b": {
         "kind": "source",
-        "matchId": "W2-2",
+        "matchId": "W1-3",
         "outcome": "winner"
       },
       "winner": null,
@@ -361,12 +259,12 @@
       "round": 3,
       "a": {
         "kind": "source",
-        "matchId": "W2-3",
+        "matchId": "W1-4",
         "outcome": "winner"
       },
       "b": {
         "kind": "source",
-        "matchId": "W2-4",
+        "matchId": "W1-5",
         "outcome": "winner"
       },
       "winner": null,
@@ -413,131 +311,17 @@
       "status": "pending"
     },
     {
-      "id": "L1-2",
-      "bracket": "losers",
-      "round": 1,
-      "a": {
-        "kind": "source",
-        "matchId": "W1-3",
-        "outcome": "loser"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W1-4",
-        "outcome": "loser"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "L1-3",
-      "bracket": "losers",
-      "round": 1,
-      "a": {
-        "kind": "source",
-        "matchId": "W1-5",
-        "outcome": "loser"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W1-6",
-        "outcome": "loser"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "L1-4",
-      "bracket": "losers",
-      "round": 1,
-      "a": {
-        "kind": "source",
-        "matchId": "W1-7",
-        "outcome": "loser"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W1-8",
-        "outcome": "loser"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
       "id": "L2-1",
       "bracket": "losers",
       "round": 2,
       "a": {
         "kind": "source",
-        "matchId": "L1-1",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
         "matchId": "W2-1",
         "outcome": "loser"
       },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "L2-2",
-      "bracket": "losers",
-      "round": 2,
-      "a": {
-        "kind": "source",
-        "matchId": "L1-2",
-        "outcome": "winner"
-      },
       "b": {
         "kind": "source",
-        "matchId": "W2-2",
-        "outcome": "loser"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "L2-3",
-      "bracket": "losers",
-      "round": 2,
-      "a": {
-        "kind": "source",
-        "matchId": "L1-3",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W2-3",
-        "outcome": "loser"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "L2-4",
-      "bracket": "losers",
-      "round": 2,
-      "a": {
-        "kind": "source",
-        "matchId": "L1-4",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
-        "matchId": "W2-4",
+        "matchId": "W1-3",
         "outcome": "loser"
       },
       "winner": null,
@@ -556,8 +340,8 @@
       },
       "b": {
         "kind": "source",
-        "matchId": "L2-2",
-        "outcome": "winner"
+        "matchId": "W1-4",
+        "outcome": "loser"
       },
       "winner": null,
       "scoreA": null,
@@ -570,13 +354,13 @@
       "round": 3,
       "a": {
         "kind": "source",
-        "matchId": "L2-3",
+        "matchId": "L1-1",
         "outcome": "winner"
       },
       "b": {
         "kind": "source",
-        "matchId": "L2-4",
-        "outcome": "winner"
+        "matchId": "W1-5",
+        "outcome": "loser"
       },
       "winner": null,
       "scoreA": null,
@@ -589,27 +373,8 @@
       "round": 4,
       "a": {
         "kind": "source",
-        "matchId": "L3-1",
-        "outcome": "winner"
-      },
-      "b": {
-        "kind": "source",
         "matchId": "W3-1",
         "outcome": "loser"
-      },
-      "winner": null,
-      "scoreA": null,
-      "scoreB": null,
-      "status": "pending"
-    },
-    {
-      "id": "L4-2",
-      "bracket": "losers",
-      "round": 4,
-      "a": {
-        "kind": "source",
-        "matchId": "L3-2",
-        "outcome": "winner"
       },
       "b": {
         "kind": "source",
@@ -632,8 +397,27 @@
       },
       "b": {
         "kind": "source",
-        "matchId": "L4-2",
+        "matchId": "L3-1",
         "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L5-2",
+      "bracket": "losers",
+      "round": 5,
+      "a": {
+        "kind": "source",
+        "matchId": "L3-2",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W4-1",
+        "outcome": "loser"
       },
       "winner": null,
       "scoreA": null,
@@ -651,8 +435,8 @@
       },
       "b": {
         "kind": "source",
-        "matchId": "W4-1",
-        "outcome": "loser"
+        "matchId": "L5-2",
+        "outcome": "winner"
       },
       "winner": null,
       "scoreA": null,

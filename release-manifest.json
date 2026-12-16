@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:19:42.675Z",
+  "generatedAt": "2026-12-16T08:24:40.858Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -28,8 +28,8 @@
     },
     {
       "path": "assets/css/bracket.css",
-      "bytes": 4903,
-      "sha256": "a437152220231353936b79c9ab78ee9cfe22d2343a3c94ebdb1dd0b5a999b603"
+      "bytes": 5009,
+      "sha256": "e1d3cedf66c6a4adce11c02e7668e0409bdd8380e6e5ea7ae3dde463fa8315ff"
     },
     {
       "path": "assets/css/home-v2.css",
@@ -1403,8 +1403,8 @@
     },
     {
       "path": "assets/js/bracket.js",
-      "bytes": 10159,
-      "sha256": "76e148ef534fe2133f0d777344fe1ad4fbb28b1b6d61bc2a765a524a5a5f347a"
+      "bytes": 10299,
+      "sha256": "1a9db35ddcb629e5b4b29cad238b4b1458418717a6436da0b676b0f22ed03d77"
     },
     {
       "path": "assets/js/deck.js",
@@ -1428,13 +1428,13 @@
     },
     {
       "path": "bracket.html",
-      "bytes": 8651,
-      "sha256": "7d3b0acfecb3f208a2c9c1b7a0e701d35be517d8f609e8593b1db4061ce883bb"
+      "bytes": 8801,
+      "sha256": "badec4ee561365357431b8ddab1f7e69c0ffed4174238b5190992c1553f7ce1c"
     },
     {
       "path": "data/bracket.json",
-      "bytes": 13440,
-      "sha256": "d4e6d1a604f96c7da8ed087794fbe829f63dc626b46134ad4b30f1878f89b6e6"
+      "bytes": 9802,
+      "sha256": "ac9552135296a05707ab41c9b02573bf832047a33bd77f3befc3bf5fcca25d2e"
     },
     {
       "path": "data/cards.json",
@@ -1574,7 +1574,7 @@
     {
       "path": "deck.html",
       "bytes": 7131,
-      "sha256": "51f631794ce24c518422b41cd07ff490a59546909f194c07942a504d5e7fca7f"
+      "sha256": "8579a8f3841779180e6f85a933c3e26b37a3b9decb9893493d04de5645d9caac"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -1674,12 +1674,12 @@
     {
       "path": "index.html",
       "bytes": 10702,
-      "sha256": "1ea52793e26343e561b2c2c2894da2b7bddb530b6af40866c637c6e6f66ec5bc"
+      "sha256": "49dc22c2ffacd929976ff5805111a9ae9ab741a40986ae8ec346f809069a8d97"
     },
     {
       "path": "player.html",
       "bytes": 7022,
-      "sha256": "058d05332c9d511d0d41a94436759c16aa4f028f578be24345d5159ceace007b"
+      "sha256": "fd225e689f32a5fb5f1fdb69d15fea2f0cf06957d539112317cd06f59ba20c60"
     }
   ]
 }
