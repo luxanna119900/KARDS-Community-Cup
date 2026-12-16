@@ -18,7 +18,7 @@
       "seat": 2,
       "participantNo": "02",
       "displayName": "卡皮巴拉",
-      "avatar": "assets/img/players/player-02.svg",
+      "avatar": "assets/img/players/avatar-player-02-1797345744804-359a46.jpg",
       "status": "待录入",
       "bio": "卡皮巴拉 的个人介绍待补充。",
       "isPlaceholder": true
@@ -28,7 +28,7 @@
       "seat": 3,
       "participantNo": "03",
       "displayName": "摆烂难",
-      "avatar": "assets/img/players/player-03.svg",
+      "avatar": "assets/img/players/avatar-player-03-1797345716722-515adf.jpg",
       "status": "待录入",
       "bio": "摆烂难 的个人介绍待补充。",
       "isPlaceholder": true
@@ -37,8 +37,8 @@
       "id": "player-04",
       "seat": 4,
       "participantNo": "04",
-      "displayName": "迷糊桃",
-      "avatar": "assets/img/players/player-04.svg",
+      "displayName": "迷糊桃伯爵",
+      "avatar": "assets/img/players/avatar-player-04-1797345698562-9aa35b.jpg",
       "status": "待录入",
       "bio": "迷糊桃 的个人介绍待补充。",
       "isPlaceholder": true
@@ -48,7 +48,7 @@
       "seat": 5,
       "participantNo": "05",
       "displayName": "nikaido",
-      "avatar": "assets/img/players/player-05.svg",
+      "avatar": "assets/img/players/avatar-player-05-1797345752573-5a89db.jpg",
       "status": "待录入",
       "bio": "nikaido 的个人介绍待补充。",
       "isPlaceholder": true
@@ -58,7 +58,7 @@
       "seat": 6,
       "participantNo": "06",
       "displayName": "72414",
-      "avatar": "assets/img/players/player-06.svg",
+      "avatar": "assets/img/players/avatar-player-06-1797345760427-c23ea5.jpg",
       "status": "待录入",
       "bio": "72414 的个人介绍待补充。",
       "isPlaceholder": true
@@ -68,7 +68,7 @@
       "seat": 7,
       "participantNo": "07",
       "displayName": "白纸衫",
-      "avatar": "assets/img/players/player-07.svg",
+      "avatar": "assets/img/players/avatar-player-07-1797345768285-250109.jpg",
       "status": "待录入",
       "bio": "白纸衫 的个人介绍待补充。",
       "isPlaceholder": true
@@ -78,7 +78,7 @@
       "seat": 8,
       "participantNo": "08",
       "displayName": "阿巴怪",
-      "avatar": "assets/img/players/player-08.svg",
+      "avatar": "assets/img/players/avatar-player-08-1797345784545-889cbc.jpg",
       "status": "待录入",
       "bio": "阿巴怪 的个人介绍待补充。",
       "isPlaceholder": true
@@ -88,7 +88,7 @@
       "seat": 9,
       "participantNo": "09",
       "displayName": "只玩日芬",
-      "avatar": "assets/img/players/player-09.svg",
+      "avatar": "assets/img/players/avatar-player-09-1797345791411-f10738.jpg",
       "status": "待录入",
       "bio": "只玩日芬 的个人介绍待补充。",
       "isPlaceholder": true
@@ -98,7 +98,7 @@
       "seat": 10,
       "participantNo": "10",
       "displayName": "可惜没有花",
-      "avatar": "assets/img/players/player-10.svg",
+      "avatar": "assets/img/players/avatar-player-10-1797345801985-f5034d.jpg",
       "status": "待录入",
       "bio": "可惜没有花 的个人介绍待补充。",
       "isPlaceholder": true

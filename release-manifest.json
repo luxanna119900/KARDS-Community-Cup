@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:26:06.614Z",
+  "generatedAt": "2026-12-16T07:19:24.004Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -1156,6 +1156,61 @@
       "sha256": "77d399b788ccf755eb2ab8acb8b7e552e358a01e33fbd55be378242fdf1cb103"
     },
     {
+      "path": "assets/img/players/avatar-player-02-1797345676859-8d8a70.jpg",
+      "bytes": 44695,
+      "sha256": "668cd89cfaba7a76d805ec864097c39d9d9c4dc8b7378c58924dc11d3d308640"
+    },
+    {
+      "path": "assets/img/players/avatar-player-02-1797345744804-359a46.jpg",
+      "bytes": 44695,
+      "sha256": "668cd89cfaba7a76d805ec864097c39d9d9c4dc8b7378c58924dc11d3d308640"
+    },
+    {
+      "path": "assets/img/players/avatar-player-03-1797345685100-607072.jpg",
+      "bytes": 108208,
+      "sha256": "0167d2c772fca71e8effa425dabc3e0679a1d302adbac68bc36b00ce4bee114e"
+    },
+    {
+      "path": "assets/img/players/avatar-player-03-1797345716722-515adf.jpg",
+      "bytes": 108208,
+      "sha256": "0167d2c772fca71e8effa425dabc3e0679a1d302adbac68bc36b00ce4bee114e"
+    },
+    {
+      "path": "assets/img/players/avatar-player-04-1797345698562-9aa35b.jpg",
+      "bytes": 19240,
+      "sha256": "d79e6091a36561e7900d8cf7fd4c791d994743469d4ae5ff78618ec1475c86ee"
+    },
+    {
+      "path": "assets/img/players/avatar-player-05-1797345752573-5a89db.jpg",
+      "bytes": 278603,
+      "sha256": "031b140203f7648013dd942bd48f79fe27b02a5f6732889b650078d5a9d7e1d2"
+    },
+    {
+      "path": "assets/img/players/avatar-player-06-1797345760427-c23ea5.jpg",
+      "bytes": 47357,
+      "sha256": "9a8431a5f6504ea31458ab34bc2de0a14e0cca17f50259d11061fc5e74fea762"
+    },
+    {
+      "path": "assets/img/players/avatar-player-07-1797345768285-250109.jpg",
+      "bytes": 312538,
+      "sha256": "f7b635a67825b284dd47505d2d8c8345c6e69a4f842a50e248d5d37db4dbcfba"
+    },
+    {
+      "path": "assets/img/players/avatar-player-08-1797345784545-889cbc.jpg",
+      "bytes": 89439,
+      "sha256": "e58a28fff5f007b31882352a6965a1dc747b01b87874abd41bea403940986333"
+    },
+    {
+      "path": "assets/img/players/avatar-player-09-1797345791411-f10738.jpg",
+      "bytes": 32003,
+      "sha256": "7c02ffa3e94ec6a43a7362edc9c1a24bb5877edcfb3101809c7e1f0d78f0a49d"
+    },
+    {
+      "path": "assets/img/players/avatar-player-10-1797345801985-f5034d.jpg",
+      "bytes": 49710,
+      "sha256": "0f8e3930886ae84d1f4a7a8e7b92cd95f58dc1d5107940efadd57df4d4bfa647"
+    },
+    {
       "path": "assets/img/players/player-01.svg",
       "bytes": 2486,
       "sha256": "2e3aecfebd74d9dd76d290239be0018bf707d42ef906d5c178afaccbcb30cc18"
@@ -1217,8 +1272,8 @@
     },
     {
       "path": "assets/js/deck.js",
-      "bytes": 14372,
-      "sha256": "377d06485a5a44c4981d3ba3d41f7c29c8603e7bfc8ae0279764199ba71afd8e"
+      "bytes": 14392,
+      "sha256": "6e08fc58129f94badb110395a3c8b6076d766a1674950b4199b29ec92ea1b1f1"
     },
     {
       "path": "assets/js/home-v2.js",
@@ -1232,8 +1287,8 @@
     },
     {
       "path": "assets/js/player.js",
-      "bytes": 10458,
-      "sha256": "255e182039fb0f4408356c2c22f4f0ade21b49355bbab1aa3672fc2ebb3eb50b"
+      "bytes": 10478,
+      "sha256": "f4cd5c5b4aad90fe9fd3c9c1b3a33ea61424f0735d629235297e3e1d3ae7a011"
     },
     {
       "path": "data/cards.json",
@@ -1291,11 +1346,6 @@
       "sha256": "0a279d95093b9a5856a19fd62f0af0f93c0df4c5fd447b06b76c177681f0d9ce"
     },
     {
-      "path": "data/deck-cards/deck-011.json",
-      "bytes": 398,
-      "sha256": "8be11d3b122aa756de92be3fbff85bfe08830a84ed03c0809b18816dd07befe9"
-    },
-    {
       "path": "data/deck-cards/deck-012.json",
       "bytes": 398,
       "sha256": "55a7efc5ca5ab61cb708e69101dc3bbea32fdd8657e7feb46340cb226040f99b"
@@ -1316,14 +1366,39 @@
       "sha256": "44e04954df5266d0d820c52a3d2395d3562097a93b4e4a4bfdf302184795a105"
     },
     {
+      "path": "data/deck-cards/deck-016.json",
+      "bytes": 33,
+      "sha256": "997fa09e6006b77fb8c4acb698ee3b06f298798e4ced48d93d9f8615605cec98"
+    },
+    {
+      "path": "data/deck-cards/deck-017.json",
+      "bytes": 33,
+      "sha256": "c52f612e685d46a117d887271488b9d03d051131846ed8a5c29d60dda1c1d6c2"
+    },
+    {
+      "path": "data/deck-cards/deck-018.json",
+      "bytes": 33,
+      "sha256": "b2503732e38389a36d34f8761a042a55bd40c3c0b56457baa78ed8beccf60778"
+    },
+    {
+      "path": "data/deck-cards/deck-019.json",
+      "bytes": 33,
+      "sha256": "c27044597f3f3617f5df037d7c7770e49f9174161648e111f0e94fb00e552902"
+    },
+    {
+      "path": "data/deck-cards/deck-020.json",
+      "bytes": 33,
+      "sha256": "b1ba1ed6d1e3eb8c40748d5bc812c304e9a3fb2f933ff32a8a3c744b85cd08aa"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 19286,
-      "sha256": "e717391375868d2c0037f40ecc5cb54a59e698cc8c6ebafeed4314f603d82418"
+      "bytes": 21115,
+      "sha256": "a290c04683e69262f9628f3e346ec2ba3f9de74cf55907581636153cde975924"
     },
     {
       "path": "data/players.json",
-      "bytes": 3205,
-      "sha256": "5fe45ac4cb9d382a7732e5283c7000d617318fd87058ba9a0776c968e9a8bef1"
+      "bytes": 3463,
+      "sha256": "c7239fd0803920fe53b8d629bda4cdfdc3be640293be0bc25e215d15c516b1d6"
     },
     {
       "path": "data/tournament.json",
@@ -1333,7 +1408,7 @@
     {
       "path": "deck.html",
       "bytes": 6957,
-      "sha256": "1cf3a7fd603a920794cc48e4205e3c5fe43ea958e2668f6f32f715e7140d92f5"
+      "sha256": "ad2305c541ac604bc2bc7d4d2f88507fc2cbdc732dedb56aaf9cce4a6e828970"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -1341,19 +1416,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "images/decks/deck-001-poster.png",
-      "bytes": 646762,
-      "sha256": "da55038a575d37bd684947b04373d1b1f740471e1eec1215991c9556a2004d6e"
-    },
-    {
       "path": "images/decks/deck-001-poster.webp",
       "bytes": 42356,
       "sha256": "40fb5c559ceb603ab7096f996f9a9193d1b345b0f4e593ab5904ccad597bcf69"
-    },
-    {
-      "path": "images/decks/deck-002-poster.png",
-      "bytes": 484526,
-      "sha256": "34b6c821956bba248006dc6dbb01968ef9cfa8e811e4925a1ce9b9c71fc57c6a"
     },
     {
       "path": "images/decks/deck-002-poster.webp",
@@ -1361,19 +1426,9 @@
       "sha256": "deaa2984b5b16697770991a9c318c80b7558d132a0b8e5bb293238a88b9e6455"
     },
     {
-      "path": "images/decks/deck-013-poster.png",
-      "bytes": 658593,
-      "sha256": "11d1a5e583a46f600a2b4f62c6ac541c473994f283884cdf903999d6a895cb76"
-    },
-    {
       "path": "images/decks/deck-013-poster.webp",
       "bytes": 43560,
       "sha256": "647f4942891230f98581db1cc7ca646260772cc005b7afc6cdd4a22c1c5383eb"
-    },
-    {
-      "path": "images/decks/deck-014-poster.png",
-      "bytes": 570932,
-      "sha256": "585f46a63570ccea7f462da988fa2740c22533edfc6b458ec7de6d7524b9d864"
     },
     {
       "path": "images/decks/deck-014-poster.webp",
@@ -1381,24 +1436,49 @@
       "sha256": "56c37d31aecf8973fb0ef9d3b9dac296fb325b72e21c13c1a14f592e3affb2f8"
     },
     {
-      "path": "images/decks/deck-015-poster.png",
-      "bytes": 569411,
-      "sha256": "261fd6b265d268d5049d493cd8ab5a8d148178314c317cf0426649dea3fcca1c"
-    },
-    {
       "path": "images/decks/deck-015-poster.webp",
       "bytes": 33568,
       "sha256": "a782cbcfa328300387dd9744d8a286bd21474f2a2343c0cb4a3098e839e697c9"
     },
     {
+      "path": "images/decks/deck-016-vertical-1797346425379.webp",
+      "bytes": 58270,
+      "sha256": "2584a9a41fa0add6820aa32e59498e9254e2c8fbec1197c01f8986efdf913e81"
+    },
+    {
+      "path": "images/decks/deck-017-vertical-1797346755591.webp",
+      "bytes": 36588,
+      "sha256": "06ef68ac2a097e237b16dcbc07f1390a7cfb7c92ab62c1eb9b1ae05d7044154f"
+    },
+    {
+      "path": "images/decks/deck-018-vertical-1797346636243.webp",
+      "bytes": 63288,
+      "sha256": "c6d1b858742e2467b2e9433f6e3e711075ff64dda32ba11e168515ff125a6fd9"
+    },
+    {
+      "path": "images/decks/deck-019-vertical-1797346898918.webp",
+      "bytes": 55828,
+      "sha256": "0341b16ce4018b8965f8e287789920e456d85a36e7d989a64af41c0983983bdc"
+    },
+    {
+      "path": "images/decks/deck-020-vertical-1797346634090.webp",
+      "bytes": 61658,
+      "sha256": "1bf305f4a151efd41a7f7af7015aac5439a40ec8cf7cc09941d687913659bcf2"
+    },
+    {
+      "path": "images/decks/deck-020-vertical-1797346965167.webp",
+      "bytes": 61658,
+      "sha256": "1bf305f4a151efd41a7f7af7015aac5439a40ec8cf7cc09941d687913659bcf2"
+    },
+    {
       "path": "index.html",
       "bytes": 10528,
-      "sha256": "95143cf655e8915e99748490f744dfd4935f5e2d46e4e8e5c1ada930635d51a2"
+      "sha256": "e744cca48da01be5e8a6b12f2459271f4efe24732fa140e4e081a7378c5dd6b2"
     },
     {
       "path": "player.html",
       "bytes": 6848,
-      "sha256": "afdde2073288af3a029ba8427bbe1f57ef8106de628044d1a71449a6f720f9fa"
+      "sha256": "3e869ce961f9b4ac6a43653ee53ba638626dc52a0f9ab13db3ce4584e28388e1"
     }
   ]
 }

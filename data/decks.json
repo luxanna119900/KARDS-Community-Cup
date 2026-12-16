@@ -382,28 +382,6 @@
       "overviewImage": "assets/img/deck-placeholder.svg"
     },
     {
-      "id": "deck-011",
-      "playerId": "player-09",
-      "name": "占位卡组 11",
-      "mainFaction": "soviet",
-      "allyFaction": "poland",
-      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
-      "deckCode": "PLACEHOLDER-DECK-CODE-011",
-      "cardListComplete": false,
-      "isPlaceholder": true,
-      "cards": [
-        {
-          "cardId": "PLACEHOLDER-CARD-011-01",
-          "quantity": 1
-        },
-        {
-          "cardId": "PLACEHOLDER-CARD-011-02",
-          "quantity": 1
-        }
-      ],
-      "overviewImage": "assets/img/deck-placeholder.svg"
-    },
-    {
       "id": "deck-012",
       "playerId": "player-10",
       "name": "占位卡组 12",
@@ -767,6 +745,76 @@
           "quantity": 4
         }
       ]
+    },
+    {
+      "id": "deck-016",
+      "playerId": "player-09",
+      "name": "英澳",
+      "mainFaction": "britain",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%2a|0d0meFoopOq0qYsCsQsRw7yJyM;0l1Vw8xYy7ycyO;wby9ydyH;",
+      "overviewImage": "images/decks/deck-016-vertical-1797346425379.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-016-vertical-1797346425379.png"
+    },
+    {
+      "id": "deck-017",
+      "playerId": "player-09",
+      "name": "自残",
+      "mainFaction": "soviet",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%45|8Cfxpp;o6tl;7HiQnUz0;8I9mgbmorg",
+      "overviewImage": "images/decks/deck-017-vertical-1797346755591.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-017-vertical-1797346755591.png"
+    },
+    {
+      "id": "deck-018",
+      "playerId": "player-09",
+      "name": "德英控制",
+      "mainFaction": "germany",
+      "allyFaction": "britain",
+      "description": "",
+      "deckCode": "%%12|2Q31343b3n3N3O3X3Y4zeFeYhDialKoPtgu0vgxr;0d0l1V3fmUnwvhwb;oX;",
+      "overviewImage": "images/decks/deck-018-vertical-1797346636243.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-018-vertical-1797346636243.png"
+    },
+    {
+      "id": "deck-019",
+      "playerId": "player-09",
+      "name": "日意爆",
+      "mainFaction": "japan",
+      "allyFaction": "italy",
+      "description": "",
+      "deckCode": "%%37|5C5U5x636BE7fVicjjlfm0mTnPp5qtzn;59jOoYp6p9x3;m4;54ma",
+      "overviewImage": "images/decks/deck-019-vertical-1797346898918.png",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-019-vertical-1797346898918.png"
+    },
+    {
+      "id": "deck-020",
+      "playerId": "player-09",
+      "name": "美法高邮",
+      "mainFaction": "usa",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%56|2hbCbEcPDBfGgJgQmPoaocpDrTtYv6vYyv;2i2llgofq6r6;j1o7;bK",
+      "overviewImage": "images/decks/deck-020-vertical-1797346965167.png",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-020-vertical-1797346965167.png"
     }
   ]
 }

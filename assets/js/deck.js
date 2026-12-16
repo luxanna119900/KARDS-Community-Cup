@@ -11,7 +11,7 @@
   const deckId = (params.get("deckId") || "").trim();
 
   function posterVariant(src) {
-    return /^images\/decks\/[^/]+\.png$/i.test(src) ? src.replace(/\.png$/i, ".webp") : src;
+    return /^images\/decks\/[^/]+\.(?:png|jpe?g)$/i.test(src) ? src.replace(/\.(?:png|jpe?g)$/i, ".webp") : src;
   }
 
   function thumbVariant(src) {
