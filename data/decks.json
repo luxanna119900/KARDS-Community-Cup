@@ -835,6 +835,83 @@
       "isPlaceholder": true,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-022-vertical-1797408758842.png"
+    },
+    {
+      "id": "deck-023",
+      "playerId": "player-04",
+      "name": "小车",
+      "mainFaction": "usa",
+      "allyFaction": "britain",
+      "description": "",
+      "deckCode": "%%52|gsqWqZr1;bq;0ydloh;1nbIbObrbupZ",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%52|gsqWqZr1;bq;0ydloh;1nbIbObrbupZ",
+        "fetchedAt": "2026-12-16T08:12:31.263Z",
+        "importedAt": "2026-12-16T08:13:02.050Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "evasive_action",
+          "quantity": 1
+        },
+        {
+          "cardId": "pontoon_bridge",
+          "quantity": 1
+        },
+        {
+          "cardId": "bocage_warfare",
+          "quantity": 1
+        },
+        {
+          "cardId": "air_corps_ferrying",
+          "quantity": 1
+        },
+        {
+          "cardId": "for_freedom",
+          "quantity": 2
+        },
+        {
+          "cardId": "tactical_withdrawal",
+          "quantity": 3
+        },
+        {
+          "cardId": "164th_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "duress",
+          "quantity": 3
+        },
+        {
+          "cardId": "humber_mk_ii",
+          "quantity": 4
+        },
+        {
+          "cardId": "supply_shipment",
+          "quantity": 4
+        },
+        {
+          "cardId": "usace",
+          "quantity": 4
+        },
+        {
+          "cardId": "gunship_mission",
+          "quantity": 4
+        },
+        {
+          "cardId": "land_of_the_free",
+          "quantity": 4
+        },
+        {
+          "cardId": "humber_mk_iv",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
