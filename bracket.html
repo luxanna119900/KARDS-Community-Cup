@@ -7,10 +7,10 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#080b09">
   <title>对战表 · KARDS Community Cup</title>
-  <link rel="icon" href="assets/img/favicon.svg?v=mxpv723x" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home-v2.css?v=mxpv723x">
-  <link rel="stylesheet" href="assets/css/archive-v2.css?v=mxpv723x">
-  <link rel="stylesheet" href="assets/css/bracket.css?v=mxpv723x">
+  <link rel="icon" href="assets/img/favicon.svg?v=mxpvfzj1" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/home-v2.css?v=mxpvfzj1">
+  <link rel="stylesheet" href="assets/css/archive-v2.css?v=mxpvfzj1">
+  <link rel="stylesheet" href="assets/css/bracket.css?v=mxpvfzj1">
 </head>
 <body class="v2-body" data-page="bracket">
   <a class="v2-skip-link" href="#main">跳到主要内容</a>
@@ -27,7 +27,7 @@
     <header class="v2-header">
       <div class="v2-container v2-nav">
         <a class="v2-brand" href="index.html" aria-label="KARDS Community Cup 首页">
-          <img src="assets/img/brand-mark.svg?v=mxpv723x" alt="" width="46" height="46">
+          <img src="assets/img/brand-mark.svg?v=mxpvfzj1" alt="" width="46" height="46">
           <span class="v2-brand__text"><strong>KARDS COMMUNITY CUP</strong><small>社区赛事 · 卡组档案</small></span>
         </a>
 
@@ -74,7 +74,7 @@
           <header class="bracket-hero">
             <p class="v2-eyebrow">TOURNAMENT BRACKET / 赛事对阵</p>
             <h1>双败淘汰赛<br>对战表</h1>
-            <p class="bracket-hero__lead">十人双败淘汰赛程：第一轮 10 人全部出战、两两分成 5 场；从第二轮开始，5 人签位会出现轮空。先看自己的首场对手，再往下查看胜者组、败者组与总决赛晋级路线。当前赛果尚未填写时，后续对阵会显示为待定。</p>
+            <p class="bracket-hero__lead">十人双败淘汰赛程：第一轮 10 人全部出战、两两分成 5 场；5 名胜者进入胜者组，5 名败者进入瑞士轮资格赛，积分前 2 晋级败者淘汰赛。淘汰赛阶段败者组不设轮空位。当前赛果尚未填写时，后续对阵会显示为待定。</p>
             <div class="bracket-meta">
               <span class="bracket-badge">DOUBLE ELIMINATION</span>
               <span id="bracket-seeding-note">正在读取签位说明……</span>
@@ -111,14 +111,27 @@
         </div>
       </section>
 
+      <section class="bracket-section" id="swiss-qualifier">
+        <div class="v2-container">
+          <header class="bracket-section__head">
+            <div>
+              <p class="v2-eyebrow">SWISS QUALIFIER / 败者组资格赛</p>
+              <h2>败者组资格赛 · 瑞士轮</h2>
+            </div>
+            <p>首轮 5 名败者打瑞士轮，积分前 2 晋级败者淘汰赛。</p>
+          </header>
+          <div id="bracket-swiss" aria-live="polite"></div>
+        </div>
+      </section>
+
       <section class="bracket-section" id="losers-bracket">
         <div class="v2-container">
           <header class="bracket-section__head">
             <div>
-              <p class="v2-eyebrow">LOSERS BRACKET / 败者组</p>
-              <h2>败者组</h2>
+              <p class="v2-eyebrow">LOSERS ELIMINATION / 败者淘汰赛</p>
+              <h2>败者淘汰赛</h2>
             </div>
-            <p>再败一场即淘汰；败者组冠军进入总决赛。</p>
+            <p>瑞士轮前二与胜者组掉入败者进行淘汰赛；不设轮空位，再败一场即淘汰。</p>
           </header>
           <p class="bracket-scroll__hint">移动端可左右滑动查看完整对阵表</p>
           <div id="bracket-losers" aria-live="polite"></div>
@@ -136,10 +149,10 @@
           </header>
           <div id="bracket-finals" aria-live="polite"></div>
           <div class="bracket-legend">
-            <span>赛制：双败淘汰 · 累计两败淘汰</span>
             <span>第一轮：5 场 · 10 人全部出战</span>
-            <span>第二轮起：5 人签位产生轮空</span>
-            <span>赛果更新后，后续对阵自动按签位显示</span>
+            <span>败者组资格赛：5 人瑞士轮 · 前 2 晋级</span>
+            <span>败者淘汰赛：6 人 · 无轮空位</span>
+            <span>总决赛：胜者组冠军 vs 败者淘汰赛冠军</span>
           </div>
         </div>
       </section>
@@ -149,7 +162,7 @@
       <div class="v2-container v2-footer__main">
         <div class="v2-footer__brand">
           <a class="v2-brand" href="index.html" aria-label="返回首页">
-            <img src="assets/img/brand-mark.svg?v=mxpv723x" alt="" width="42" height="42">
+            <img src="assets/img/brand-mark.svg?v=mxpvfzj1" alt="" width="42" height="42">
             <span class="v2-brand__text"><strong>KARDS COMMUNITY CUP</strong><small>社区赛事 · 卡组档案</small></span>
           </a>
           <p>把选手与卡组整理成一份可以被翻阅、讨论和记住的社区档案。</p>
@@ -175,7 +188,7 @@
   </div>
 
   <script>window.KCC_RELEASE = true;</script>
-  <script src="assets/js/archive-core.js?v=mxpv723x" defer></script>
-  <script src="assets/js/bracket.js?v=mxpv723x" defer></script>
+  <script src="assets/js/archive-core.js?v=mxpvfzj1" defer></script>
+  <script src="assets/js/bracket.js?v=mxpvfzj1" defer></script>
 </body>
 </html>

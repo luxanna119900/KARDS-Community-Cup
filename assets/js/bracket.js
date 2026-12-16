@@ -26,6 +26,9 @@
         if (!id) return { label: "种子 " + slot.seed, pending: true };
         return { label: playerName(id), playerId: id, seed: slot.seed };
       }
+      if (slot.kind === "swiss") {
+        return { label: "瑞士轮第 " + slot.rank, pending: true, swissRank: slot.rank };
+      }
       if (slot.kind === "source") {
         const match = matchesById.get(slot.matchId);
         if (!match) return { label: "待定", pending: true };
@@ -59,7 +62,7 @@
         const id = seedPlayerIds[String(slot.seed)];
         return id ? [id] : [];
       }
-      if (slot.kind === "bye") return [];
+      if (slot.kind === "bye" || slot.kind === "swiss") return [];
       if (slot.kind === "source") {
         const match = matchesById.get(slot.matchId);
         if (!match) return [];
@@ -126,6 +129,42 @@
         '</a>'
       );
     }).join("");
+  }
+
+  function renderSwiss(model, bracket) {
+    const container = document.getElementById("bracket-swiss");
+    const swiss = bracket.swiss;
+    if (!container || !swiss) return;
+    const entrants = Array.isArray(swiss.entrants) ? swiss.entrants : [];
+    const rows = entrants.map((slot, index) => {
+      const resolved = model.resolveSlot(slot);
+      let label = resolved.label;
+      if (resolved.pending) {
+        const names = unique(model.possiblePlayerIds(slot)).map(model.playerName);
+        if (names.length) label = "待定（" + names.join(" / ") + " 败者）";
+      }
+      return (
+        '<tr>' +
+          '<td>' + (index + 1) + '</td>' +
+          '<td class="swiss-table__name">' + KCC.esc(label) + '</td>' +
+          '<td>—</td>' +
+          '<td>—</td>' +
+          '<td><span class="swiss-status">待开赛</span></td>' +
+        '</tr>'
+      );
+    }).join("");
+    container.innerHTML =
+      '<div class="swiss-panel">' +
+        '<div class="swiss-panel__head">' +
+          '<div><p class="v2-eyebrow">SWISS QUALIFIER / 败者组资格赛</p><h3>' + KCC.esc(swiss.label || "败者组资格赛 · 瑞士轮") + '</h3></div>' +
+          '<span class="bracket-badge">前 ' + KCC.esc(String(swiss.qualifyCount || 2)) + ' 晋级</span>' +
+        '</div>' +
+        '<p class="swiss-panel__note">' + KCC.esc(swiss.pointsNote || "") + '</p>' +
+        '<div class="swiss-table-wrap"><table class="swiss-table">' +
+          '<thead><tr><th>签位</th><th>首轮败者</th><th>战绩</th><th>积分</th><th>状态</th></tr></thead>' +
+          '<tbody>' + rows + '</tbody>' +
+        '</table></div>' +
+      '</div>';
   }
 
   function statusText(match, a, b) {
@@ -203,6 +242,7 @@
       const model = createModel(playerFile.players, bracket);
       const rounds = bracket.rounds || {};
       renderOpponents(model, playerFile.players, bracket);
+      renderSwiss(model, bracket);
       renderSection("bracket-winners", rounds.winners, model);
       renderSection("bracket-losers", rounds.losers, model);
       renderSection("bracket-finals", rounds.finals, model);
