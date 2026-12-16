@@ -282,7 +282,8 @@
       "cardListComplete": true,
       "isPlaceholder": false,
       "cards": [],
-      "overviewImage": "assets/img/deck-placeholder.svg"
+      "overviewImage": "images/decks/deck-006-vertical-1797408376593.png",
+      "overviewImageVertical": "images/decks/deck-006-vertical-1797408376593.png"
     },
     {
       "id": "deck-007",
