@@ -47,6 +47,12 @@
 .swiss-table td { padding: 10px; border-bottom: 1px solid var(--v2-line-soft); color: var(--v2-text-2); }
 .swiss-table__name { color: var(--v2-text) !important; }
 .swiss-status { color: var(--v2-brass-light); font-family: var(--font-mono); font-size: 11px; }
+.swiss-schedule { display: grid; gap: 8px; margin-top: 16px; }
+.swiss-round { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.swiss-round__label { flex: 0 0 58px; color: var(--v2-muted); font-family: var(--font-mono); font-size: 10px; }
+.swiss-match { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border: 1px solid var(--v2-line-soft); background: rgba(16,23,17,.72); color: var(--v2-text-2); font-size: 12px; }
+.swiss-match b { color: var(--v2-brass); font-weight: 400; }
+.swiss-match--bye { color: var(--v2-muted); font-style: italic; }
 .bracket-legend { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--v2-line-soft); color: var(--v2-muted); font-size: 12px; }
 .bracket-empty { padding: 24px; border: 1px dashed var(--v2-line); color: var(--v2-muted); text-align: center; }
 @media (max-width: 760px) {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "format": "double_elimination_with_swiss_qualifier",
-  "formatName": "双败淘汰赛（败者组资格赛为瑞士轮）",
+  "format": "double_elimination_with_round_robin_qualifier",
+  "formatName": "双败淘汰赛（败者组资格赛为五人单循环）",
   "bracketSize": 10,
-  "updatedAt": "2026-12-16T16:31:13+08:00",
-  "seedingNote": "第一轮 10 人全部出战；5 名败者进入瑞士轮积分赛，积分前 2 晋级败者淘汰赛；败者淘汰赛不设轮空位。",
+  "updatedAt": "2026-12-16T16:41:50+08:00",
+  "seedingNote": "第一轮 10 人全部出战；5 名败者进入 5 人单循环积分赛，积分前 2 晋级败者淘汰赛；败者淘汰赛不设轮空位。",
   "resetNote": "总决赛中败者淘汰赛冠军获胜时，进行一场加赛（GF-2）。",
   "seedPlayerIds": {
     "1": "player-01",
@@ -19,35 +19,143 @@
     "10": "player-10"
   },
   "swiss": {
-    "label": "败者组资格赛 · 瑞士轮",
-    "roundCount": 3,
+    "label": "败者组资格赛 · 五人单循环",
+    "format": "round_robin",
+    "roundCount": 5,
     "qualifyCount": 2,
-    "pointsNote": "5 名首轮败者进行 3 轮瑞士轮积分赛（胜 1 分，轮空 1 分）；积分前 2 晋级败者淘汰赛，其余 3 人淘汰。",
+    "pointsNote": "首轮 5 名败者进行单循环积分赛：每人与其余 4 人各打一场，每人 1 轮轮空；胜 1 分、轮空 1 分；积分前 2 晋级败者淘汰赛，其余 3 人淘汰。同分按相互战绩或小分决定。",
     "entrants": [
       {
-        "kind": "source",
-        "matchId": "W1-1",
-        "outcome": "loser"
+        "code": "A",
+        "slot": {
+          "kind": "source",
+          "matchId": "W1-1",
+          "outcome": "loser"
+        }
       },
       {
-        "kind": "source",
-        "matchId": "W1-2",
-        "outcome": "loser"
+        "code": "B",
+        "slot": {
+          "kind": "source",
+          "matchId": "W1-2",
+          "outcome": "loser"
+        }
       },
       {
-        "kind": "source",
-        "matchId": "W1-3",
-        "outcome": "loser"
+        "code": "C",
+        "slot": {
+          "kind": "source",
+          "matchId": "W1-3",
+          "outcome": "loser"
+        }
       },
       {
-        "kind": "source",
-        "matchId": "W1-4",
-        "outcome": "loser"
+        "code": "D",
+        "slot": {
+          "kind": "source",
+          "matchId": "W1-4",
+          "outcome": "loser"
+        }
       },
       {
-        "kind": "source",
-        "matchId": "W1-5",
-        "outcome": "loser"
+        "code": "E",
+        "slot": {
+          "kind": "source",
+          "matchId": "W1-5",
+          "outcome": "loser"
+        }
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "label": "第 1 轮",
+        "matches": [
+          [
+            "A",
+            null
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "C",
+            "D"
+          ]
+        ]
+      },
+      {
+        "round": 2,
+        "label": "第 2 轮",
+        "matches": [
+          [
+            "A",
+            "E"
+          ],
+          [
+            null,
+            "D"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      {
+        "round": 3,
+        "label": "第 3 轮",
+        "matches": [
+          [
+            "A",
+            "D"
+          ],
+          [
+            "E",
+            "C"
+          ],
+          [
+            null,
+            "B"
+          ]
+        ]
+      },
+      {
+        "round": 4,
+        "label": "第 4 轮",
+        "matches": [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "D",
+            "B"
+          ],
+          [
+            "E",
+            null
+          ]
+        ]
+      },
+      {
+        "round": 5,
+        "label": "第 5 轮",
+        "matches": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            null,
+            "C"
+          ],
+          [
+            "D",
+            "E"
+          ]
+        ]
       }
     ]
   },
@@ -95,7 +203,7 @@
       {
         "round": 1,
         "label": "败者淘汰赛 第一轮",
-        "note": "瑞士轮前二 vs 胜者组掉入败者，2 场满额对阵",
+        "note": "单循环积分前二 vs 胜者组掉入败者，2 场满额对阵",
         "matches": [
           "L1-1",
           "L1-2"

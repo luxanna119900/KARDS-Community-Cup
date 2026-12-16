@@ -27,7 +27,7 @@
         return { label: playerName(id), playerId: id, seed: slot.seed };
       }
       if (slot.kind === "swiss") {
-        return { label: "瑞士轮第 " + slot.rank, pending: true, swissRank: slot.rank };
+        return { label: "单循环第 " + slot.rank, pending: true, swissRank: slot.rank };
       }
       if (slot.kind === "source") {
         const match = matchesById.get(slot.matchId);
@@ -136,7 +136,11 @@
     const swiss = bracket.swiss;
     if (!container || !swiss) return;
     const entrants = Array.isArray(swiss.entrants) ? swiss.entrants : [];
-    const rows = entrants.map((slot, index) => {
+    const byCode = new Map();
+    const rows = entrants.map((item, index) => {
+      const code = String(item.code || String.fromCharCode(65 + index));
+      const slot = item.slot || item;
+      byCode.set(code, slot);
       const resolved = model.resolveSlot(slot);
       let label = resolved.label;
       if (resolved.pending) {
@@ -145,7 +149,7 @@
       }
       return (
         '<tr>' +
-          '<td>' + (index + 1) + '</td>' +
+          '<td><strong>' + KCC.esc(code) + '</strong></td>' +
           '<td class="swiss-table__name">' + KCC.esc(label) + '</td>' +
           '<td>—</td>' +
           '<td>—</td>' +
@@ -153,17 +157,34 @@
         '</tr>'
       );
     }).join("");
+    function codeLabel(code) {
+      if (!code) return "轮空";
+      const slot = byCode.get(code);
+      if (!slot) return code;
+      const resolved = model.resolveSlot(slot);
+      return resolved && resolved.playerId ? resolved.label + "（" + code + "）" : code;
+    }
+    const schedule = (swiss.rounds || []).map((round) => {
+      const matches = (round.matches || []).map((pair) => {
+        const a = Array.isArray(pair) ? pair[0] : null;
+        const b = Array.isArray(pair) ? pair[1] : null;
+        if (!b) return '<span class="swiss-match swiss-match--bye">' + KCC.esc(codeLabel(a)) + ' 轮空</span>';
+        return '<span class="swiss-match">' + KCC.esc(codeLabel(a)) + ' <b>vs</b> ' + KCC.esc(codeLabel(b)) + '</span>';
+      }).join("");
+      return '<div class="swiss-round"><span class="swiss-round__label">' + KCC.esc(round.label || ("第 " + round.round + " 轮")) + '</span>' + matches + '</div>';
+    }).join("");
     container.innerHTML =
       '<div class="swiss-panel">' +
         '<div class="swiss-panel__head">' +
-          '<div><p class="v2-eyebrow">SWISS QUALIFIER / 败者组资格赛</p><h3>' + KCC.esc(swiss.label || "败者组资格赛 · 瑞士轮") + '</h3></div>' +
+          '<div><p class="v2-eyebrow">ROUND ROBIN QUALIFIER / 败者组资格赛</p><h3>' + KCC.esc(swiss.label || "败者组资格赛 · 五人单循环") + '</h3></div>' +
           '<span class="bracket-badge">前 ' + KCC.esc(String(swiss.qualifyCount || 2)) + ' 晋级</span>' +
         '</div>' +
         '<p class="swiss-panel__note">' + KCC.esc(swiss.pointsNote || "") + '</p>' +
         '<div class="swiss-table-wrap"><table class="swiss-table">' +
-          '<thead><tr><th>签位</th><th>首轮败者</th><th>战绩</th><th>积分</th><th>状态</th></tr></thead>' +
+          '<thead><tr><th>代号</th><th>首轮败者</th><th>战绩</th><th>积分</th><th>状态</th></tr></thead>' +
           '<tbody>' + rows + '</tbody>' +
         '</table></div>' +
+        '<div class="swiss-schedule">' + schedule + '</div>' +
       '</div>';
   }
 
