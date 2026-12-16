@@ -922,7 +922,7 @@
       "allyFaction": "poland",
       "description": "",
       "deckCode": "%%18|2Z;2StcwHxoxt;324pE5lO;Fdxpxqzi",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-024-vertical-1797408972045.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -989,7 +989,8 @@
           "cardId": "anders_army",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-024-vertical-1797408972045.png"
     }
   ]
 }
