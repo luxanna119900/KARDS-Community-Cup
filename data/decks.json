@@ -830,10 +830,11 @@
       "allyFaction": "germany",
       "description": "",
       "deckCode": "%%31|2Z5C6LmgoNp4p5rktCtOuEzs;2O5P627anIp9;q8;395Rmb",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-022-vertical-1797408758842.png",
       "cardListComplete": true,
       "isPlaceholder": true,
-      "cards": []
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-022-vertical-1797408758842.png"
     }
   ]
 }
