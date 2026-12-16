@@ -274,23 +274,14 @@
     {
       "id": "deck-006",
       "playerId": "player-04",
-      "name": "占位卡组 06",
-      "mainFaction": "usa",
-      "allyFaction": "britain",
+      "name": "英直伤",
+      "mainFaction": "britain",
+      "allyFaction": "germany",
       "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
-      "deckCode": "PLACEHOLDER-DECK-CODE-006",
-      "cardListComplete": false,
-      "isPlaceholder": true,
-      "cards": [
-        {
-          "cardId": "PLACEHOLDER-CARD-006-01",
-          "quantity": 1
-        },
-        {
-          "cardId": "PLACEHOLDER-CARD-006-02",
-          "quantity": 1
-        }
-      ],
+      "deckCode": "%%21|191D1xeFlUoopOpWtXyP;oNqYsRw8wb;2OeWpVq8yN;wc",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": [],
       "overviewImage": "assets/img/deck-placeholder.svg"
     },
     {
