@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "format": "double_elimination",
+  "formatName": "双败淘汰赛",
+  "bracketSize": 16,
+  "updatedAt": "2026-12-16T16:18:43+08:00",
+  "seedingNote": "按参赛编号 KCC-01 至 KCC-10 排位；前 6 号种子首轮轮空，7 对 10、8 对 9 进行首轮比赛。",
+  "resetNote": "总决赛中败者组冠军获胜时，进行一场加赛（GF-2）。",
+  "seedPlayerIds": {
+    "1": "player-01",
+    "2": "player-02",
+    "3": "player-03",
+    "4": "player-04",
+    "5": "player-05",
+    "6": "player-06",
+    "7": "player-07",
+    "8": "player-08",
+    "9": "player-09",
+    "10": "player-10"
+  },
+  "rounds": {
+    "winners": [
+      {
+        "round": 1,
+        "label": "胜者组 第一轮",
+        "matches": [
+          "W1-1",
+          "W1-2",
+          "W1-3",
+          "W1-4",
+          "W1-5",
+          "W1-6",
+          "W1-7",
+          "W1-8"
+        ]
+      },
+      {
+        "round": 2,
+        "label": "胜者组 第二轮",
+        "matches": [
+          "W2-1",
+          "W2-2",
+          "W2-3",
+          "W2-4"
+        ]
+      },
+      {
+        "round": 3,
+        "label": "胜者组 半决赛",
+        "matches": [
+          "W3-1",
+          "W3-2"
+        ]
+      },
+      {
+        "round": 4,
+        "label": "胜者组 决赛",
+        "matches": [
+          "W4-1"
+        ]
+      }
+    ],
+    "losers": [
+      {
+        "round": 1,
+        "label": "败者组 第一轮",
+        "matches": [
+          "L1-1",
+          "L1-2",
+          "L1-3",
+          "L1-4"
+        ]
+      },
+      {
+        "round": 2,
+        "label": "败者组 第二轮",
+        "matches": [
+          "L2-1",
+          "L2-2",
+          "L2-3",
+          "L2-4"
+        ]
+      },
+      {
+        "round": 3,
+        "label": "败者组 第三轮",
+        "matches": [
+          "L3-1",
+          "L3-2"
+        ]
+      },
+      {
+        "round": 4,
+        "label": "败者组 第四轮",
+        "matches": [
+          "L4-1",
+          "L4-2"
+        ]
+      },
+      {
+        "round": 5,
+        "label": "败者组 半决赛",
+        "matches": [
+          "L5-1"
+        ]
+      },
+      {
+        "round": 6,
+        "label": "败者组 决赛",
+        "matches": [
+          "L6-1"
+        ]
+      }
+    ],
+    "finals": [
+      {
+        "round": 1,
+        "label": "总决赛",
+        "matches": [
+          "GF-1"
+        ]
+      },
+      {
+        "round": 2,
+        "label": "总决赛加赛",
+        "matches": [
+          "GF-2"
+        ]
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "W1-1",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 1
+      },
+      "b": {
+        "kind": "bye"
+      },
+      "winner": "a",
+      "scoreA": null,
+      "scoreB": null,
+      "status": "bye"
+    },
+    {
+      "id": "W1-2",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 8
+      },
+      "b": {
+        "kind": "seed",
+        "seed": 9
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W1-3",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 5
+      },
+      "b": {
+        "kind": "bye"
+      },
+      "winner": "a",
+      "scoreA": null,
+      "scoreB": null,
+      "status": "bye"
+    },
+    {
+      "id": "W1-4",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 4
+      },
+      "b": {
+        "kind": "bye"
+      },
+      "winner": "a",
+      "scoreA": null,
+      "scoreB": null,
+      "status": "bye"
+    },
+    {
+      "id": "W1-5",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 3
+      },
+      "b": {
+        "kind": "bye"
+      },
+      "winner": "a",
+      "scoreA": null,
+      "scoreB": null,
+      "status": "bye"
+    },
+    {
+      "id": "W1-6",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 6
+      },
+      "b": {
+        "kind": "bye"
+      },
+      "winner": "a",
+      "scoreA": null,
+      "scoreB": null,
+      "status": "bye"
+    },
+    {
+      "id": "W1-7",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 7
+      },
+      "b": {
+        "kind": "seed",
+        "seed": 10
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W1-8",
+      "bracket": "winners",
+      "round": 1,
+      "a": {
+        "kind": "seed",
+        "seed": 2
+      },
+      "b": {
+        "kind": "bye"
+      },
+      "winner": "a",
+      "scoreA": null,
+      "scoreB": null,
+      "status": "bye"
+    },
+    {
+      "id": "W2-1",
+      "bracket": "winners",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-2",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W2-2",
+      "bracket": "winners",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-3",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-4",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W2-3",
+      "bracket": "winners",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-5",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-6",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W2-4",
+      "bracket": "winners",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-7",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-8",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W3-1",
+      "bracket": "winners",
+      "round": 3,
+      "a": {
+        "kind": "source",
+        "matchId": "W2-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W2-2",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W3-2",
+      "bracket": "winners",
+      "round": 3,
+      "a": {
+        "kind": "source",
+        "matchId": "W2-3",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W2-4",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "W4-1",
+      "bracket": "winners",
+      "round": 4,
+      "a": {
+        "kind": "source",
+        "matchId": "W3-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W3-2",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L1-1",
+      "bracket": "losers",
+      "round": 1,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-1",
+        "outcome": "loser"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-2",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L1-2",
+      "bracket": "losers",
+      "round": 1,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-3",
+        "outcome": "loser"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-4",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L1-3",
+      "bracket": "losers",
+      "round": 1,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-5",
+        "outcome": "loser"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-6",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L1-4",
+      "bracket": "losers",
+      "round": 1,
+      "a": {
+        "kind": "source",
+        "matchId": "W1-7",
+        "outcome": "loser"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W1-8",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L2-1",
+      "bracket": "losers",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "L1-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W2-1",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L2-2",
+      "bracket": "losers",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "L1-2",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W2-2",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L2-3",
+      "bracket": "losers",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "L1-3",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W2-3",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L2-4",
+      "bracket": "losers",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "L1-4",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W2-4",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L3-1",
+      "bracket": "losers",
+      "round": 3,
+      "a": {
+        "kind": "source",
+        "matchId": "L2-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "L2-2",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L3-2",
+      "bracket": "losers",
+      "round": 3,
+      "a": {
+        "kind": "source",
+        "matchId": "L2-3",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "L2-4",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L4-1",
+      "bracket": "losers",
+      "round": 4,
+      "a": {
+        "kind": "source",
+        "matchId": "L3-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W3-1",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L4-2",
+      "bracket": "losers",
+      "round": 4,
+      "a": {
+        "kind": "source",
+        "matchId": "L3-2",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W3-2",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L5-1",
+      "bracket": "losers",
+      "round": 5,
+      "a": {
+        "kind": "source",
+        "matchId": "L4-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "L4-2",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "L6-1",
+      "bracket": "losers",
+      "round": 6,
+      "a": {
+        "kind": "source",
+        "matchId": "L5-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "W4-1",
+        "outcome": "loser"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "GF-1",
+      "bracket": "finals",
+      "round": 1,
+      "a": {
+        "kind": "source",
+        "matchId": "W4-1",
+        "outcome": "winner"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "L6-1",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "pending"
+    },
+    {
+      "id": "GF-2",
+      "bracket": "finals",
+      "round": 2,
+      "a": {
+        "kind": "source",
+        "matchId": "GF-1",
+        "outcome": "loser"
+      },
+      "b": {
+        "kind": "source",
+        "matchId": "GF-1",
+        "outcome": "winner"
+      },
+      "winner": null,
+      "scoreA": null,
+      "scoreB": null,
+      "status": "conditional"
+    }
+  ]
+}

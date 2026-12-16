@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KARDS Community Cup 双败淘汰赛对战表：查看选手首场对手、胜者组与败者组晋级路线。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080b09">
+  <title>对战表 · KARDS Community Cup</title>
+  <link rel="icon" href="assets/img/favicon.svg?v=mxpv0nz6" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/home-v2.css?v=mxpv0nz6">
+  <link rel="stylesheet" href="assets/css/archive-v2.css?v=mxpv0nz6">
+  <link rel="stylesheet" href="assets/css/bracket.css?v=mxpv0nz6">
+</head>
+<body class="v2-body" data-page="bracket">
+  <a class="v2-skip-link" href="#main">跳到主要内容</a>
+  <noscript><div class="v2-noscript">本网站需要启用 JavaScript 才能读取赛事 JSON 数据并展示对战表。</div></noscript>
+
+  <div class="v2-frame">
+    <div class="v2-utility">
+      <div class="v2-container v2-utility__inner">
+        <p><span class="v2-signal" aria-hidden="true"></span> KCC ARCHIVE NETWORK <span class="v2-slash">/</span> <span id="utility-edition">VOL. 01</span></p>
+        <p class="v2-utility__meta">COMMUNITY OPERATIONS <span class="v2-slash">/</span> <span id="utility-status">正在读取档案…</span></p>
+      </div>
+    </div>
+
+    <header class="v2-header">
+      <div class="v2-container v2-nav">
+        <a class="v2-brand" href="index.html" aria-label="KARDS Community Cup 首页">
+          <img src="assets/img/brand-mark.svg?v=mxpv0nz6" alt="" width="46" height="46">
+          <span class="v2-brand__text"><strong>KARDS COMMUNITY CUP</strong><small>社区赛事 · 卡组档案</small></span>
+        </a>
+
+        <nav class="v2-nav__links" aria-label="主导航">
+          <a href="index.html#overview">赛事概览</a>
+          <a href="index.html#roster">十人名录</a>
+          <a href="bracket.html" class="is-active">对战表</a>
+          <a href="index.html#about">档案说明</a>
+        </nav>
+
+        <div class="v2-nav__actions">
+          <span class="v2-data-chip"><span class="v2-signal" aria-hidden="true"></span><span id="nav-data-chip-text">赛事数据</span></span>
+          <a class="v2-btn v2-btn--primary v2-btn--small v2-nav__cta" href="#my-opponent">查看我的对手 <span aria-hidden="true">→</span></a>
+          <button class="nav-toggle v2-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="v2-nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>菜单</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="v2-mobile-nav" id="mobile-nav" aria-label="移动端导航" hidden>
+        <a href="index.html#overview">赛事概览 <span aria-hidden="true">01</span></a>
+        <a href="index.html#roster">十人名录 <span aria-hidden="true">02</span></a>
+        <a href="bracket.html">对战表 <span aria-hidden="true">03</span></a>
+        <a href="index.html#about">档案说明 <span aria-hidden="true">04</span></a>
+        <p><span class="v2-signal" aria-hidden="true"></span> 双败淘汰赛 · 胜者组 / 败者组 / 总决赛</p>
+      </nav>
+    </header>
+
+    <div class="v2-container">
+      <div class="v2-alert" id="data-alert" role="alert" hidden>
+        <strong>对战表读取失败</strong>
+        <p id="data-alert-text">请检查 data/bracket.json 是否可读取。</p>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="bracket-page">
+        <div class="v2-container">
+          <nav class="archive-breadcrumbs" aria-label="面包屑">
+            <a href="index.html">首页</a><span aria-hidden="true">/</span>
+            <span aria-current="page">对战表</span>
+          </nav>
+          <header class="bracket-hero">
+            <p class="v2-eyebrow">TOURNAMENT BRACKET / 赛事对阵</p>
+            <h1>双败淘汰赛<br>对战表</h1>
+            <p class="bracket-hero__lead">十人双败淘汰赛程。先看自己的首场对手，再往下查看胜者组、败者组与总决赛晋级路线。当前赛果尚未填写时，后续对阵会显示为待定。</p>
+            <div class="bracket-meta">
+              <span class="bracket-badge">DOUBLE ELIMINATION</span>
+              <span id="bracket-seeding-note">正在读取签位说明……</span>
+              <span id="bracket-updated"></span>
+            </div>
+          </header>
+        </div>
+      </section>
+
+      <section class="bracket-section" id="my-opponent">
+        <div class="v2-container">
+          <header class="bracket-section__head">
+            <div>
+              <p class="v2-eyebrow">MY OPPONENT / 首场对手</p>
+              <h2>每位选手现在看对手</h2>
+            </div>
+            <p>按参赛编号种子排位 · 点击卡片查看选手档案</p>
+          </header>
+          <div class="opponent-grid" id="opponent-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="bracket-section" id="winners-bracket">
+        <div class="v2-container">
+          <header class="bracket-section__head">
+            <div>
+              <p class="v2-eyebrow">WINNERS BRACKET / 胜者组</p>
+              <h2>胜者组</h2>
+            </div>
+            <p>首轮轮空按 16 签位表处理；胜者继续晋级，败者掉入败者组。</p>
+          </header>
+          <p class="bracket-scroll__hint">移动端可左右滑动查看完整对阵表</p>
+          <div id="bracket-winners" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="bracket-section" id="losers-bracket">
+        <div class="v2-container">
+          <header class="bracket-section__head">
+            <div>
+              <p class="v2-eyebrow">LOSERS BRACKET / 败者组</p>
+              <h2>败者组</h2>
+            </div>
+            <p>再败一场即淘汰；败者组冠军进入总决赛。</p>
+          </header>
+          <p class="bracket-scroll__hint">移动端可左右滑动查看完整对阵表</p>
+          <div id="bracket-losers" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="bracket-section" id="grand-final">
+        <div class="v2-container">
+          <header class="bracket-section__head">
+            <div>
+              <p class="v2-eyebrow">GRAND FINAL / 总决赛</p>
+              <h2>总决赛</h2>
+            </div>
+            <p>胜者组冠军对阵败者组冠军；败者组冠军获胜则进行加赛。</p>
+          </header>
+          <div id="bracket-finals" aria-live="polite"></div>
+          <div class="bracket-legend">
+            <span>赛制：双败淘汰</span>
+            <span>首轮：7 对 10、8 对 9</span>
+            <span>轮空：前 6 号种子</span>
+            <span>赛果更新后，后续对阵自动按签位显示</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="v2-footer">
+      <div class="v2-container v2-footer__main">
+        <div class="v2-footer__brand">
+          <a class="v2-brand" href="index.html" aria-label="返回首页">
+            <img src="assets/img/brand-mark.svg?v=mxpv0nz6" alt="" width="42" height="42">
+            <span class="v2-brand__text"><strong>KARDS COMMUNITY CUP</strong><small>社区赛事 · 卡组档案</small></span>
+          </a>
+          <p>把选手与卡组整理成一份可以被翻阅、讨论和记住的社区档案。</p>
+        </div>
+        <div class="v2-footer__col">
+          <h3>档案导航</h3>
+          <a href="index.html#overview">赛事概览</a>
+          <a href="index.html#roster">十人名录</a>
+          <a href="bracket.html">对战表</a>
+          <a href="index.html#about">档案说明</a>
+        </div>
+        <div class="v2-footer__col">
+          <h3>当前阶段</h3>
+          <p class="v2-footer__status"><span class="v2-signal" aria-hidden="true"></span> 2.2 正式网站 · 双败淘汰赛</p>
+          <p class="v2-footer__small">双败淘汰赛对阵表与选手首场对手查询。</p>
+        </div>
+      </div>
+      <div class="v2-container v2-footer__bottom">
+        <p>© 2026 KARDS Community Cup · 非官方社区项目</p>
+        <p>与 KARDS 官方及 1939 Games 无隶属关系 · 官方美术版权归原权利人所有</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>window.KCC_RELEASE = true;</script>
+  <script src="assets/js/archive-core.js?v=mxpv0nz6" defer></script>
+  <script src="assets/js/bracket.js?v=mxpv0nz6" defer></script>
+</body>
+</html>
