@@ -913,6 +913,83 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-023-vertical-1797408825191.png"
+    },
+    {
+      "id": "deck-024",
+      "playerId": "player-04",
+      "name": "Deborah",
+      "mainFaction": "germany",
+      "allyFaction": "poland",
+      "description": "",
+      "deckCode": "%%18|2Z;2StcwHxoxt;324pE5lO;Fdxpxqzi",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%18|2Z;2StcwHxoxt;324pE5lO;Fdxpxqzi",
+        "fetchedAt": "2026-12-16T08:15:05.973Z",
+        "importedAt": "2026-12-16T08:15:29.844Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "enigma",
+          "quantity": 1
+        },
+        {
+          "cardId": "blitzkrieg",
+          "quantity": 2
+        },
+        {
+          "cardId": "old_hares",
+          "quantity": 2
+        },
+        {
+          "cardId": "74_panzergrenadier",
+          "quantity": 2
+        },
+        {
+          "cardId": "panzer_ia",
+          "quantity": 2
+        },
+        {
+          "cardId": "12th_uan",
+          "quantity": 2
+        },
+        {
+          "cardId": "iron_from_the_north",
+          "quantity": 3
+        },
+        {
+          "cardId": "panzer_35t",
+          "quantity": 3
+        },
+        {
+          "cardId": "28th_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "support_column",
+          "quantity": 3
+        },
+        {
+          "cardId": "tactical_maneuvers",
+          "quantity": 4
+        },
+        {
+          "cardId": "30_infantry_regiment",
+          "quantity": 4
+        },
+        {
+          "cardId": "18_infantry_regiment",
+          "quantity": 4
+        },
+        {
+          "cardId": "anders_army",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
