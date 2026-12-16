@@ -807,6 +807,19 @@
       "isPlaceholder": true,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-020-vertical-1797346965167.png"
+    },
+    {
+      "id": "deck-021",
+      "playerId": "player-04",
+      "name": "苏德极限",
+      "mainFaction": "soviet",
+      "allyFaction": "germany",
+      "description": "",
+      "deckCode": "%%41|2Z4G94nUqH;;2S4p;327H7O8NiQiXjt",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": []
     }
   ]
 }
