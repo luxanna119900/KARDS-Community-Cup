@@ -1405,7 +1405,7 @@
       "allyFaction": "usa",
       "description": "",
       "deckCode": "%%25|040F1Dn4oh;080nbPox;0b0i0obObudl;pMsU",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-029-vertical-1797502148876.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1484,7 +1484,8 @@
           "cardId": "buffs",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-029-vertical-1797502148876.png"
     }
   ]
 }
