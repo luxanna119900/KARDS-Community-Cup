@@ -1177,6 +1177,119 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-026-vertical-1797501775312.png"
+    },
+    {
+      "id": "deck-027",
+      "playerId": "player-06",
+      "name": "日波",
+      "mainFaction": "japan",
+      "allyFaction": "poland",
+      "description": "",
+      "deckCode": "%%38|62666BihimpirktCtKu2uy;5Z6L6xiDmap4phtyzm;qCtG;pg",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%38|62666BihimpirktCtKu2uy;5Z6L6xiDmap4phtyzm;qCtG;pg",
+        "fetchedAt": "2026-12-17T10:03:18.742Z",
+        "importedAt": "2026-12-17T10:03:48.405Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "tora_tora_tora",
+          "quantity": 1
+        },
+        {
+          "cardId": "scouting_party",
+          "quantity": 1
+        },
+        {
+          "cardId": "2nd_raiding_brigade",
+          "quantity": 1
+        },
+        {
+          "cardId": "redeployment",
+          "quantity": 1
+        },
+        {
+          "cardId": "kikka",
+          "quantity": 1
+        },
+        {
+          "cardId": "lublin_rxiii",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki30_ann",
+          "quantity": 1
+        },
+        {
+          "cardId": "10th_recon",
+          "quantity": 1
+        },
+        {
+          "cardId": "yokosuka_e14y",
+          "quantity": 1
+        },
+        {
+          "cardId": "orp_general_haller",
+          "quantity": 1
+        },
+        {
+          "cardId": "thunder_division",
+          "quantity": 1
+        },
+        {
+          "cardId": "expansion",
+          "quantity": 2
+        },
+        {
+          "cardId": "akita_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "15th_cavalry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "16th_tarnow_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "island_defense",
+          "quantity": 2
+        },
+        {
+          "cardId": "commit_the_reserves",
+          "quantity": 2
+        },
+        {
+          "cardId": "punish",
+          "quantity": 2
+        },
+        {
+          "cardId": "15th_wolves_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "cruiser_scouts",
+          "quantity": 2
+        },
+        {
+          "cardId": "58th_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "kyoto_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "stretch_the_line",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
