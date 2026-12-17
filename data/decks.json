@@ -1722,6 +1722,79 @@
       "isPlaceholder": false,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-032-vertical-1797502449755.png"
+    },
+    {
+      "id": "deck-033",
+      "playerId": "player-10",
+      "name": "试验飞行",
+      "mainFaction": "japan",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%35|5C5x7b;;747678gL;6D6PbGbVgKp3",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%35|5C5x7b;;747678gL;6D6PbGbVgKp3",
+        "fetchedAt": "2026-12-17T10:13:57.412Z",
+        "importedAt": "2026-12-17T10:14:37.887Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "desperate_measures",
+          "quantity": 1
+        },
+        {
+          "cardId": "bombing_raid",
+          "quantity": 1
+        },
+        {
+          "cardId": "n1kj_shiden",
+          "quantity": 1
+        },
+        {
+          "cardId": "b5n_kate",
+          "quantity": 3
+        },
+        {
+          "cardId": "p1y_ginga",
+          "quantity": 3
+        },
+        {
+          "cardId": "ki21_sally",
+          "quantity": 3
+        },
+        {
+          "cardId": "bolster_the_ranks",
+          "quantity": 3
+        },
+        {
+          "cardId": "34th_infantry_regiment",
+          "quantity": 4
+        },
+        {
+          "cardId": "g4m1_betty",
+          "quantity": 4
+        },
+        {
+          "cardId": "supply_chain",
+          "quantity": 4
+        },
+        {
+          "cardId": "special_delivery",
+          "quantity": 4
+        },
+        {
+          "cardId": "experimental_flight",
+          "quantity": 4
+        },
+        {
+          "cardId": "grand_plans",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
