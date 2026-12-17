@@ -1464,6 +1464,143 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-029-vertical-1797502148876.png"
+    },
+    {
+      "id": "deck-030",
+      "playerId": "player-10",
+      "name": "嘿嘿嘿嘿",
+      "mainFaction": "soviet",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%46|7Z8C8e8T8YDZgJiPjWo5pkppqLqTrjrTt3vewqyX;2h2l7S8Uthvfxmz0;2i;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%46|7Z8C8e8T8YDZgJiPjWo5pkppqLqTrjrTt3vewqyX;2h2l7S8Uthvfxmz0;2i;",
+        "fetchedAt": "2026-12-17T10:10:00.798Z",
+        "importedAt": "2026-12-17T10:10:34.674Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "parade",
+          "quantity": 1
+        },
+        {
+          "cardId": "329th_engineer_battalion",
+          "quantity": 1
+        },
+        {
+          "cardId": "zhukov",
+          "quantity": 1
+        },
+        {
+          "cardId": "83rd_naval_brigade",
+          "quantity": 1
+        },
+        {
+          "cardId": "1st_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "75th_rifle_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 1
+        },
+        {
+          "cardId": "road_to_berlin",
+          "quantity": 1
+        },
+        {
+          "cardId": "monastyr",
+          "quantity": 1
+        },
+        {
+          "cardId": "depths_of_winter",
+          "quantity": 1
+        },
+        {
+          "cardId": "strategic_focus",
+          "quantity": 1
+        },
+        {
+          "cardId": "97th_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "front_formation",
+          "quantity": 1
+        },
+        {
+          "cardId": "4th_guards_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "t3485_1945",
+          "quantity": 1
+        },
+        {
+          "cardId": "5e_cuirassiers",
+          "quantity": 1
+        },
+        {
+          "cardId": "336th_guards_naval",
+          "quantity": 1
+        },
+        {
+          "cardId": "ilyushin_il10",
+          "quantity": 1
+        },
+        {
+          "cardId": "289th_gatchina",
+          "quantity": 1
+        },
+        {
+          "cardId": "soviet_military_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "arming_the_resistance",
+          "quantity": 2
+        },
+        {
+          "cardId": "liberation",
+          "quantity": 2
+        },
+        {
+          "cardId": "mobile_defense",
+          "quantity": 2
+        },
+        {
+          "cardId": "845th_rifles",
+          "quantity": 2
+        },
+        {
+          "cardId": "extended_barrage",
+          "quantity": 2
+        },
+        {
+          "cardId": "little_cobra",
+          "quantity": 2
+        },
+        {
+          "cardId": "55th_rifles",
+          "quantity": 2
+        },
+        {
+          "cardId": "216th_guards",
+          "quantity": 2
+        },
+        {
+          "cardId": "call_to_the_colonies",
+          "quantity": 3
+        }
+      ]
     }
   ]
 }
