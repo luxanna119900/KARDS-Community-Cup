@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:15:25.079Z",
+  "generatedAt": "2026-12-17T10:16:16.233Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2059,7 +2059,7 @@
     {
       "path": "bracket.html",
       "bytes": 8875,
-      "sha256": "393c991160e9395e823abf277534c7f215f3e6fd6d6bf65509da846e1b0d6356"
+      "sha256": "96dff429ef06d22df127fb375fd4419cfa97d8749715255c690d1b98583fe0b4"
     },
     {
       "path": "data/bracket.json",
@@ -2222,9 +2222,14 @@
       "sha256": "99ff567b1f56398c3969944e745999e816befc7d4154fe852fb64c59a16a9b4b"
     },
     {
+      "path": "data/deck-cards/deck-034.json",
+      "bytes": 33,
+      "sha256": "2935cb263b3c7413fa3f466a0ee110df92fa843b5fff0db89a437e6de90c534f"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 44450,
-      "sha256": "a2fe5aaf1dc612cadb78818d7c144fcce31fe253fe0f3dff0592ba471ca6e14f"
+      "bytes": 44839,
+      "sha256": "997626de3d166807e747c376651a7e19b129132836bba8522643a063a5361832"
     },
     {
       "path": "data/players.json",
@@ -2239,7 +2244,7 @@
     {
       "path": "deck.html",
       "bytes": 7131,
-      "sha256": "f1f10901db115e84da53480230abacadbf695461dfc51ac7d4d24f502f165b1d"
+      "sha256": "32993bafd97eefdc09cc3bcabe86eda0bc83c02dd579b0d269698685003e5f9a"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -2379,12 +2384,12 @@
     {
       "path": "index.html",
       "bytes": 10702,
-      "sha256": "7b67ea965dd0a8edab2fb88648c7fb9a0d567b07a7fe268656dcd5a864e222ed"
+      "sha256": "38471d80b07f2eca2aa8fece9067bc9497d1c643b99efd4052ccc158822aa47b"
     },
     {
       "path": "player.html",
       "bytes": 7022,
-      "sha256": "0832e6bbca8dfd4c640fa3453e194a1606c6099d4a5112f9293bb61dba654d3b"
+      "sha256": "e2dd949431433680ef8bdf680f5efaba875bbf940e82f9d6c5286b93a3aaabf3"
     }
   ]
 }

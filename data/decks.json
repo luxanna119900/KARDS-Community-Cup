@@ -1796,6 +1796,19 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-033-vertical-1797502510365.png"
+    },
+    {
+      "id": "deck-034",
+      "playerId": "player-10",
+      "name": "美贤",
+      "mainFaction": "usa",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%5a|bBbEcVdltYv6v7vRvYxAy2zx;bqohxcy9;dvsGvSxXxY;yt",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": []
     }
   ]
 }
