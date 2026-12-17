@@ -1473,7 +1473,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%46|7Z8C8e8T8YDZgJiPjWo5pkppqLqTrjrTt3vewqyX;2h2l7S8Uthvfxmz0;2i;",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-030-vertical-1797502282916.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1600,7 +1600,8 @@
           "cardId": "call_to_the_colonies",
           "quantity": 3
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-030-vertical-1797502282916.png"
     }
   ]
 }
