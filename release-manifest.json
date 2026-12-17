@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:00:40.524Z",
+  "generatedAt": "2026-12-17T10:01:34.263Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -1514,7 +1514,7 @@
     {
       "path": "bracket.html",
       "bytes": 8875,
-      "sha256": "b068cb3a76d72a897d77e2529086bdc1fe33e6438517572ebfb3d83f6d28c78f"
+      "sha256": "f6f38a4d728d38136aca64d7e53fd118faeb7300542466471758a06c8cb9518a"
     },
     {
       "path": "data/bracket.json",
@@ -1648,8 +1648,8 @@
     },
     {
       "path": "data/decks.json",
-      "bytes": 28382,
-      "sha256": "8732bae094f31fa156df869fa4da899a6c645b294fdd8a904178d3ab9744cbe0"
+      "bytes": 28482,
+      "sha256": "8749948db5a8d3ab378ec87d93acbe6507a072d21a5805b862dc706f26c84370"
     },
     {
       "path": "data/players.json",
@@ -1664,7 +1664,7 @@
     {
       "path": "deck.html",
       "bytes": 7131,
-      "sha256": "3c4566dc75e0b7333c60545f345c08c3776be3e73b58105d5478666fd27db586"
+      "sha256": "4c57a91ca7210359227bb814cd92f9fefadf9d3a59a8b08918a7e06b7ce7b75d"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -1762,14 +1762,19 @@
       "sha256": "cea9116f549f4a756249954ea78269f298d7f5f2425d3ef7d3fa88629fce1cf7"
     },
     {
+      "path": "images/decks/deck-025-vertical-1797501681754.png",
+      "bytes": 1446614,
+      "sha256": "5e9fbebabac508848410da32fb0d7d669f45b98ea2932233737099a31ff23ea0"
+    },
+    {
       "path": "index.html",
       "bytes": 10702,
-      "sha256": "fa2815999b282d3a00931bdd69e3694c0989803841b4ec425afc56909c674669"
+      "sha256": "646271a8aba685a7abb0a205f4a9891735e16698d92fa51e6b38fe9e34101320"
     },
     {
       "path": "player.html",
       "bytes": 7022,
-      "sha256": "2c16ef539446edd2479c3f2677c11f7b4369a8f884cb12ff8306e9c67cf16fda"
+      "sha256": "3b403b838d9ad163399ad955823d57121c19efd871ecff2a504c7114a4cad92c"
     }
   ]
 }

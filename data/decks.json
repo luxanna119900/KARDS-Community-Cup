@@ -1000,7 +1000,7 @@
       "allyFaction": "usa",
       "description": "",
       "deckCode": "%%15|2L2Q2Z3m4f4mdfnsofoKq9wF;393f3XnwoPoXq8qdtv;bKbPmI;",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-025-vertical-1797501681754.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1107,7 +1107,8 @@
           "cardId": "asw_patrol",
           "quantity": 3
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-025-vertical-1797501681754.png"
     }
   ]
 }
