@@ -1396,6 +1396,95 @@
           "quantity": 3
         }
       ]
+    },
+    {
+      "id": "deck-029",
+      "playerId": "player-06",
+      "name": "英国",
+      "mainFaction": "britain",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%25|040F1Dn4oh;080nbPox;0b0i0obObudl;pMsU",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%25|040F1Dn4oh;080nbPox;0b0i0obObudl;pMsU",
+        "fetchedAt": "2026-12-17T10:08:04.090Z",
+        "importedAt": "2026-12-17T10:08:44.216Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "atlantic_convoy",
+          "quantity": 1
+        },
+        {
+          "cardId": "his_majestys_chosen",
+          "quantity": 1
+        },
+        {
+          "cardId": "p40_kittyhawk",
+          "quantity": 1
+        },
+        {
+          "cardId": "cobelligerents",
+          "quantity": 1
+        },
+        {
+          "cardId": "duress",
+          "quantity": 1
+        },
+        {
+          "cardId": "convoy_hx_175",
+          "quantity": 2
+        },
+        {
+          "cardId": "national_fire_service",
+          "quantity": 2
+        },
+        {
+          "cardId": "war_bonds",
+          "quantity": 2
+        },
+        {
+          "cardId": "no_9_commando",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_desert_rats",
+          "quantity": 3
+        },
+        {
+          "cardId": "interception",
+          "quantity": 3
+        },
+        {
+          "cardId": "naval_power",
+          "quantity": 3
+        },
+        {
+          "cardId": "usace",
+          "quantity": 3
+        },
+        {
+          "cardId": "land_of_the_free",
+          "quantity": 3
+        },
+        {
+          "cardId": "164th_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "kangaroo_transport",
+          "quantity": 4
+        },
+        {
+          "cardId": "buffs",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
