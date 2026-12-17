@@ -1096,7 +1096,7 @@
       "allyFaction": "soviet",
       "description": "",
       "deckCode": "%%54|cOdfmK;bnd4o6odr9st;bKk5qWr4rbrcrgtl;",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-026-vertical-1797501775312.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1175,7 +1175,8 @@
           "cardId": "rush",
           "quantity": 3
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-026-vertical-1797501775312.png"
     }
   ]
 }
