@@ -1602,6 +1602,111 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-030-vertical-1797502282916.png"
+    },
+    {
+      "id": "deck-031",
+      "playerId": "player-10",
+      "name": "战斗爽",
+      "mainFaction": "germany",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%15|2Q3nbpE1FcFPjgz6zbzf;bPFjoPvhxp;45F8Figgoh;qh",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%15|2Q3nbpE1FcFPjgz6zbzf;bPFjoPvhxp;45F8Figgoh;qh",
+        "fetchedAt": "2026-12-17T10:11:42.427Z",
+        "importedAt": "2026-12-17T10:11:57.570Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "km_bismarck",
+          "quantity": 1
+        },
+        {
+          "cardId": "root_out_the_enemy",
+          "quantity": 1
+        },
+        {
+          "cardId": "enemy_spotted",
+          "quantity": 1
+        },
+        {
+          "cardId": "panther_a_zimmerit",
+          "quantity": 1
+        },
+        {
+          "cardId": "set_up_to_fall",
+          "quantity": 1
+        },
+        {
+          "cardId": "125_border_defense",
+          "quantity": 1
+        },
+        {
+          "cardId": "envelop",
+          "quantity": 1
+        },
+        {
+          "cardId": "windhund_division",
+          "quantity": 1
+        },
+        {
+          "cardId": "182_landwehr",
+          "quantity": 1
+        },
+        {
+          "cardId": "counterattack",
+          "quantity": 1
+        },
+        {
+          "cardId": "war_bonds",
+          "quantity": 2
+        },
+        {
+          "cardId": "90_grenadier",
+          "quantity": 2
+        },
+        {
+          "cardId": "blitz_doctrine",
+          "quantity": 2
+        },
+        {
+          "cardId": "henschel_hs_129",
+          "quantity": 2
+        },
+        {
+          "cardId": "30_infantry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "heinkel_he_219",
+          "quantity": 3
+        },
+        {
+          "cardId": "brandenburgers",
+          "quantity": 3
+        },
+        {
+          "cardId": "580_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "overcast",
+          "quantity": 3
+        },
+        {
+          "cardId": "duress",
+          "quantity": 3
+        },
+        {
+          "cardId": "113_schtzen",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
