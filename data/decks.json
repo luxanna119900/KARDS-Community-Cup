@@ -1087,6 +1087,95 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-025-vertical-1797501681754.png"
+    },
+    {
+      "id": "deck-026",
+      "playerId": "player-06",
+      "name": "美国",
+      "mainFaction": "usa",
+      "allyFaction": "soviet",
+      "description": "",
+      "deckCode": "%%54|cOdfmK;bnd4o6odr9st;bKk5qWr4rbrcrgtl;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%54|cOdfmK;bnd4o6odr9st;bKk5qWr4rbrcrgtl;",
+        "fetchedAt": "2026-12-17T10:02:10.569Z",
+        "importedAt": "2026-12-17T10:02:40.579Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "b26_marauder",
+          "quantity": 1
+        },
+        {
+          "cardId": "p51_mustang",
+          "quantity": 1
+        },
+        {
+          "cardId": "p51_b",
+          "quantity": 1
+        },
+        {
+          "cardId": "death_from_above",
+          "quantity": 2
+        },
+        {
+          "cardId": "m4_sherman",
+          "quantity": 2
+        },
+        {
+          "cardId": "m10a1",
+          "quantity": 2
+        },
+        {
+          "cardId": "vicious_salvo",
+          "quantity": 2
+        },
+        {
+          "cardId": "cyclone_division",
+          "quantity": 2
+        },
+        {
+          "cardId": "175th_infantry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_war_machine",
+          "quantity": 3
+        },
+        {
+          "cardId": "m4a2",
+          "quantity": 3
+        },
+        {
+          "cardId": "pontoon_bridge",
+          "quantity": 3
+        },
+        {
+          "cardId": "62nd_armored_infantry",
+          "quantity": 3
+        },
+        {
+          "cardId": "l4_grasshopper",
+          "quantity": 3
+        },
+        {
+          "cardId": "calliope",
+          "quantity": 3
+        },
+        {
+          "cardId": "12th_guards_mechanised",
+          "quantity": 3
+        },
+        {
+          "cardId": "rush",
+          "quantity": 3
+        }
+      ]
     }
   ]
 }
