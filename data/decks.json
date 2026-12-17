@@ -1731,7 +1731,7 @@
       "allyFaction": "usa",
       "description": "",
       "deckCode": "%%35|5C5x7b;;747678gL;6D6PbGbVgKp3",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-033-vertical-1797502510365.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1794,7 +1794,8 @@
           "cardId": "grand_plans",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-033-vertical-1797502510365.png"
     }
   ]
 }
