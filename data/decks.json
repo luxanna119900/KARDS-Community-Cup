@@ -1708,6 +1708,19 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-031-vertical-1797502361602.png"
+    },
+    {
+      "id": "deck-032",
+      "playerId": "player-10",
+      "name": "英澳",
+      "mainFaction": "britain",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%2a|0j0m0w0zDSgFgvhDjejzlroopOpWq0sRsTtUv8w7wbyJ;0s1d1VmUqYycyd;y7;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": []
     }
   ]
 }
