@@ -991,6 +991,123 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-024-vertical-1797408972045.png"
+    },
+    {
+      "id": "deck-025",
+      "playerId": "player-06",
+      "name": "德国",
+      "mainFaction": "germany",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%15|2L2Q2Z3m4f4mdfnsofoKq9wF;393f3XnwoPoXq8qdtv;bKbPmI;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%15|2L2Q2Z3m4f4mdfnsofoKq9wF;393f3XnwoPoXq8qdtv;bKbPmI;",
+        "fetchedAt": "2026-12-17T09:59:59.489Z",
+        "importedAt": "2026-12-17T10:00:25.285Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "km_admiral_hipper",
+          "quantity": 1
+        },
+        {
+          "cardId": "km_bismarck",
+          "quantity": 1
+        },
+        {
+          "cardId": "enigma",
+          "quantity": 1
+        },
+        {
+          "cardId": "afrika_korps",
+          "quantity": 1
+        },
+        {
+          "cardId": "me_262a_schwalbe",
+          "quantity": 1
+        },
+        {
+          "cardId": "panther_a",
+          "quantity": 1
+        },
+        {
+          "cardId": "p51_mustang",
+          "quantity": 1
+        },
+        {
+          "cardId": "panther_d",
+          "quantity": 1
+        },
+        {
+          "cardId": "production_order",
+          "quantity": 1
+        },
+        {
+          "cardId": "shifting_attack",
+          "quantity": 1
+        },
+        {
+          "cardId": "crossfire",
+          "quantity": 1
+        },
+        {
+          "cardId": "ace_of_spades",
+          "quantity": 1
+        },
+        {
+          "cardId": "retaliation",
+          "quantity": 2
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 2
+        },
+        {
+          "cardId": "arado_ar_196",
+          "quantity": 2
+        },
+        {
+          "cardId": "20_panzergrenadier",
+          "quantity": 2
+        },
+        {
+          "cardId": "blitz_doctrine",
+          "quantity": 2
+        },
+        {
+          "cardId": "15_aufklrung",
+          "quantity": 2
+        },
+        {
+          "cardId": "buzz_bomb",
+          "quantity": 2
+        },
+        {
+          "cardId": "panzer_ivh",
+          "quantity": 2
+        },
+        {
+          "cardId": "108_panzergrenadier",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_war_machine",
+          "quantity": 3
+        },
+        {
+          "cardId": "war_bonds",
+          "quantity": 3
+        },
+        {
+          "cardId": "asw_patrol",
+          "quantity": 3
+        }
+      ]
     }
   ]
 }
