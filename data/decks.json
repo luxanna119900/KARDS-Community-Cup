@@ -1291,6 +1291,111 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-027-vertical-1797501876834.png"
+    },
+    {
+      "id": "deck-028",
+      "playerId": "player-06",
+      "name": "苏联",
+      "mainFaction": "soviet",
+      "allyFaction": "poland",
+      "description": "",
+      "deckCode": "%%48|7N8c8g8S949k9xmk;7P8U999eiJiLjpml;7H9m9tgbiX;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%48|7N8c8g8S949k9xmk;7P8U999eiJiLjpml;7H9m9tgbiX;",
+        "fetchedAt": "2026-12-17T10:05:11.973Z",
+        "importedAt": "2026-12-17T10:05:51.116Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "critical_hit",
+          "quantity": 1
+        },
+        {
+          "cardId": "winter_warfare",
+          "quantity": 1
+        },
+        {
+          "cardId": "heroes_of_the_soviet_union",
+          "quantity": 1
+        },
+        {
+          "cardId": "76_mm_howitzer_1939",
+          "quantity": 1
+        },
+        {
+          "cardId": "4th_kuban_cossacks",
+          "quantity": 1
+        },
+        {
+          "cardId": "shturmovik_il2m",
+          "quantity": 1
+        },
+        {
+          "cardId": "yak_9",
+          "quantity": 1
+        },
+        {
+          "cardId": "yak_9_pl",
+          "quantity": 1
+        },
+        {
+          "cardId": "from_the_people",
+          "quantity": 2
+        },
+        {
+          "cardId": "845th_rifles",
+          "quantity": 2
+        },
+        {
+          "cardId": "katyusha",
+          "quantity": 2
+        },
+        {
+          "cardId": "37_mm_antiaircraft_gun",
+          "quantity": 2
+        },
+        {
+          "cardId": "il2m_pl",
+          "quantity": 2
+        },
+        {
+          "cardId": "t34_76_pl",
+          "quantity": 2
+        },
+        {
+          "cardId": "74th_silesian_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "35th_infantry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "bloody_sickle",
+          "quantity": 3
+        },
+        {
+          "cardId": "su76m",
+          "quantity": 3
+        },
+        {
+          "cardId": "t70",
+          "quantity": 3
+        },
+        {
+          "cardId": "456th_rifle_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "2nd_marines_battalion",
+          "quantity": 3
+        }
+      ]
     }
   ]
 }
