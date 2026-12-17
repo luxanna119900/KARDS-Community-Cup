@@ -1186,7 +1186,7 @@
       "allyFaction": "poland",
       "description": "",
       "deckCode": "%%38|62666BihimpirktCtKu2uy;5Z6L6xiDmap4phtyzm;qCtG;pg",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-027-vertical-1797501876834.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1289,7 +1289,8 @@
           "cardId": "stretch_the_line",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-027-vertical-1797501876834.png"
     }
   ]
 }
