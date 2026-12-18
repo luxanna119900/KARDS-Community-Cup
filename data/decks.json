@@ -2205,7 +2205,7 @@
       "allyFaction": "usa",
       "description": "",
       "deckCode": "%%45|7Z818C8g8Y91E0iPiSiTiWjWlmo0o5ppqLqTrjthvevfwqwx;of;bPg8mI;bK",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-039-vertical-1797566066423.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2332,7 +2332,8 @@
           "cardId": "the_war_machine",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-039-vertical-1797566066423.png"
     }
   ]
 }
