@@ -2343,7 +2343,7 @@
       "allyFaction": "germany",
       "description": "",
       "deckCode": "%%21|0m2Sw7;080E32lOpWtctTwE;pVuxwbyN;1nyH",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-040-vertical-1797566430772.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2422,7 +2422,8 @@
           "cardId": "no_46_commando",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-040-vertical-1797566430772.png"
     }
   ]
 }
