@@ -1902,6 +1902,111 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-035-vertical-1797565781941.png"
+    },
+    {
+      "id": "deck-036",
+      "playerId": "player-05",
+      "name": "精准与否 是屠宰与手术的区别",
+      "mainFaction": "usa",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%56|bEbQdvhaj8jytYv6vcvYxA;bqcFEbgJv7;xcxj;dlrVvS",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%56|bEbQdvhaj8jytYv6vcvYxA;bqcFEbgJv7;xcxj;dlrVvS",
+        "fetchedAt": "2026-12-18T03:50:14.132Z",
+        "importedAt": "2026-12-18T03:50:30.818Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "strategic_bombing",
+          "quantity": 1
+        },
+        {
+          "cardId": "we_can_do_it",
+          "quantity": 1
+        },
+        {
+          "cardId": "m2a4",
+          "quantity": 1
+        },
+        {
+          "cardId": "bloch_mb_152",
+          "quantity": 1
+        },
+        {
+          "cardId": "507th_pir",
+          "quantity": 1
+        },
+        {
+          "cardId": "red_devils",
+          "quantity": 1
+        },
+        {
+          "cardId": "uss_missouri",
+          "quantity": 1
+        },
+        {
+          "cardId": "tigercat",
+          "quantity": 1
+        },
+        {
+          "cardId": "sally",
+          "quantity": 1
+        },
+        {
+          "cardId": "thunderbolt",
+          "quantity": 1
+        },
+        {
+          "cardId": "15th_engineers",
+          "quantity": 1
+        },
+        {
+          "cardId": "for_freedom",
+          "quantity": 2
+        },
+        {
+          "cardId": "99th_infantry_battalion",
+          "quantity": 2
+        },
+        {
+          "cardId": "116th_infantry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 2
+        },
+        {
+          "cardId": "seahawk",
+          "quantity": 2
+        },
+        {
+          "cardId": "1st_defense_battalion",
+          "quantity": 3
+        },
+        {
+          "cardId": "maginot_line",
+          "quantity": 3
+        },
+        {
+          "cardId": "164th_infantry_regiment",
+          "quantity": 4
+        },
+        {
+          "cardId": "13e_dragons",
+          "quantity": 4
+        },
+        {
+          "cardId": "uss_the_sullivans",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
