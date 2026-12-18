@@ -2424,6 +2424,111 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-040-vertical-1797566430772.png"
+    },
+    {
+      "id": "deck-041",
+      "playerId": "player-08",
+      "name": "醇香老阿姨",
+      "mainFaction": "germany",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%16|2Z3O3X3YgJgQoKxr;323f3Qi7oUqbrSvcxy;rVxjxq;ux",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%16|2Z3O3X3YgJgQoKxr;323f3Qi7oUqbrSvcxy;rVxjxq;ux",
+        "fetchedAt": "2026-12-18T04:00:49.294Z",
+        "importedAt": "2026-12-18T04:01:01.356Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "enigma",
+          "quantity": 1
+        },
+        {
+          "cardId": "15_cm_autokanone",
+          "quantity": 1
+        },
+        {
+          "cardId": "arado_ar_196",
+          "quantity": 1
+        },
+        {
+          "cardId": "komet",
+          "quantity": 1
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 1
+        },
+        {
+          "cardId": "defend_in_depth",
+          "quantity": 1
+        },
+        {
+          "cardId": "shifting_attack",
+          "quantity": 1
+        },
+        {
+          "cardId": "conquest",
+          "quantity": 1
+        },
+        {
+          "cardId": "iron_from_the_north",
+          "quantity": 2
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 2
+        },
+        {
+          "cardId": "22_infantry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "bf_109e7_trop",
+          "quantity": 2
+        },
+        {
+          "cardId": "738_jger_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "aunt_frieda",
+          "quantity": 2
+        },
+        {
+          "cardId": "somua_s35",
+          "quantity": 2
+        },
+        {
+          "cardId": "sally",
+          "quantity": 2
+        },
+        {
+          "cardId": "36_kradschtzen",
+          "quantity": 2
+        },
+        {
+          "cardId": "13e_dragons",
+          "quantity": 3
+        },
+        {
+          "cardId": "maginot_line",
+          "quantity": 3
+        },
+        {
+          "cardId": "18_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "sd_kfz_10_pak_38",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
