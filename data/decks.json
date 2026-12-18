@@ -308,28 +308,6 @@
       "overviewImage": "assets/img/deck-placeholder.svg"
     },
     {
-      "id": "deck-010",
-      "playerId": "player-08",
-      "name": "占位卡组 10",
-      "mainFaction": "britain",
-      "allyFaction": "italy",
-      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
-      "deckCode": "PLACEHOLDER-DECK-CODE-010",
-      "cardListComplete": false,
-      "isPlaceholder": true,
-      "cards": [
-        {
-          "cardId": "PLACEHOLDER-CARD-010-01",
-          "quantity": 1
-        },
-        {
-          "cardId": "PLACEHOLDER-CARD-010-02",
-          "quantity": 1
-        }
-      ],
-      "overviewImage": "assets/img/deck-placeholder.svg"
-    },
-    {
       "id": "deck-013",
       "playerId": "player-01",
       "name": "朝不保夕",
