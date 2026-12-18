@@ -1911,7 +1911,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%56|bEbQdvhaj8jytYv6vcvYxA;bqcFEbgJv7;xcxj;dlrVvS",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-036-vertical-1797565856921.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2006,7 +2006,8 @@
           "cardId": "uss_the_sullivans",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-036-vertical-1797565856921.png"
     }
   ]
 }
