@@ -2644,6 +2644,135 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-042-vertical-1797566591025.png"
+    },
+    {
+      "id": "deck-043",
+      "playerId": "player-08",
+      "name": "美空",
+      "mainFaction": "soviet",
+      "allyFaction": "britain",
+      "description": "",
+      "deckCode": "%%42|0d8C91F7frh3iSjWpxt3tmwqwxyXz2z5;1d1H1VDQDRE0wtwwxmz0;wo;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%42|0d8C91F7frh3iSjWpxt3tmwqwxyXz2z5;1d1H1VDQDRE0wtwwxmz0;wo;",
+        "fetchedAt": "2026-12-18T04:03:31.179Z",
+        "importedAt": "2026-12-18T04:03:45.867Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "fortification",
+          "quantity": 1
+        },
+        {
+          "cardId": "329th_engineer_battalion",
+          "quantity": 1
+        },
+        {
+          "cardId": "bp43_armored_train",
+          "quantity": 1
+        },
+        {
+          "cardId": "debrecen_division",
+          "quantity": 1
+        },
+        {
+          "cardId": "by_the_sword",
+          "quantity": 1
+        },
+        {
+          "cardId": "winter_offensive",
+          "quantity": 1
+        },
+        {
+          "cardId": "five_year_plan",
+          "quantity": 1
+        },
+        {
+          "cardId": "monastyr",
+          "quantity": 1
+        },
+        {
+          "cardId": "su100",
+          "quantity": 1
+        },
+        {
+          "cardId": "336th_guards_naval",
+          "quantity": 1
+        },
+        {
+          "cardId": "victory_banners",
+          "quantity": 1
+        },
+        {
+          "cardId": "289th_gatchina",
+          "quantity": 1
+        },
+        {
+          "cardId": "61st_kirkenes",
+          "quantity": 1
+        },
+        {
+          "cardId": "soviet_military_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "641st_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "909th_roslavl",
+          "quantity": 1
+        },
+        {
+          "cardId": "black_watch",
+          "quantity": 2
+        },
+        {
+          "cardId": "royal_west_kents",
+          "quantity": 2
+        },
+        {
+          "cardId": "m3a3_honey",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_holy_boys",
+          "quantity": 2
+        },
+        {
+          "cardId": "2nd_west_africa",
+          "quantity": 2
+        },
+        {
+          "cardId": "stz5_katyusha",
+          "quantity": 2
+        },
+        {
+          "cardId": "kv1s",
+          "quantity": 2
+        },
+        {
+          "cardId": "44th_silesia",
+          "quantity": 2
+        },
+        {
+          "cardId": "55th_rifles",
+          "quantity": 2
+        },
+        {
+          "cardId": "216th_guards",
+          "quantity": 2
+        },
+        {
+          "cardId": "178th_guard_rifles",
+          "quantity": 3
+        }
+      ]
     }
   ]
 }
