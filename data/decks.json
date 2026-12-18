@@ -2017,7 +2017,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%16|2S303d3Wq8wC;2Z3X4AE4gJ;3f4voUrVxp;lOux",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-037-vertical-1797565931560.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2100,7 +2100,8 @@
           "cardId": "sd_kfz_10_pak_38",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-037-vertical-1797565931560.png"
     }
   ]
 }
