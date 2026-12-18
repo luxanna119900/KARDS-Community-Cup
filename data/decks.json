@@ -1788,6 +1788,119 @@
       "isPlaceholder": false,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-034-vertical-1797502590613.png"
+    },
+    {
+      "id": "deck-035",
+      "playerId": "player-05",
+      "name": "这一切比梦还美好，而且还是真的",
+      "mainFaction": "britain",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%26|0d0m0n0z191mgvjzlroosTvcyEyJ;0s1V2lqYw8;wb;nroxyH",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%26|0d0m0n0z191mgvjzlroosTvcyEyJ;0s1V2lqYw8;wb;nroxyH",
+        "fetchedAt": "2026-12-18T03:48:32.795Z",
+        "importedAt": "2026-12-18T03:48:50.826Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "fortification",
+          "quantity": 1
+        },
+        {
+          "cardId": "monty",
+          "quantity": 1
+        },
+        {
+          "cardId": "national_fire_service",
+          "quantity": 1
+        },
+        {
+          "cardId": "the_commonwealth",
+          "quantity": 1
+        },
+        {
+          "cardId": "85_pioneer_company",
+          "quantity": 1
+        },
+        {
+          "cardId": "crusader_mk_ii",
+          "quantity": 1
+        },
+        {
+          "cardId": "royal_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "monsoon_rot",
+          "quantity": 1
+        },
+        {
+          "cardId": "sincerely_yours",
+          "quantity": 1
+        },
+        {
+          "cardId": "wave_after_wave",
+          "quantity": 1
+        },
+        {
+          "cardId": "gordon_highlanders",
+          "quantity": 1
+        },
+        {
+          "cardId": "sally",
+          "quantity": 1
+        },
+        {
+          "cardId": "universal_carrier",
+          "quantity": 1
+        },
+        {
+          "cardId": "meteor",
+          "quantity": 1
+        },
+        {
+          "cardId": "raid",
+          "quantity": 2
+        },
+        {
+          "cardId": "m3a3_honey",
+          "quantity": 2
+        },
+        {
+          "cardId": "liberation",
+          "quantity": 2
+        },
+        {
+          "cardId": "forward_observers",
+          "quantity": 2
+        },
+        {
+          "cardId": "middlesex_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_land_girls",
+          "quantity": 3
+        },
+        {
+          "cardId": "honor_and_loyalty",
+          "quantity": 4
+        },
+        {
+          "cardId": "no_9_commando",
+          "quantity": 4
+        },
+        {
+          "cardId": "no_46_commando",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:48:27.682Z",
+  "generatedAt": "2026-12-18T03:49:06.593Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -522,6 +522,11 @@
       "sha256": "47c667ba9c2bdcb25e5bdb72f11de6ddeb9642c499a17f661147e6565ac5c3e0"
     },
     {
+      "path": "assets/img/kards/cards/crusader_mk_ii.avif",
+      "bytes": 22159,
+      "sha256": "4380d82e6dd4e5da50bb240455f2987b054a40d250344d4f01e87a0230160886"
+    },
+    {
       "path": "assets/img/kards/cards/cyclone_division.avif",
       "bytes": 32829,
       "sha256": "e1c71c1b34830356e1c0b175309de7bd01e4854eaecf089cf9dec43bbc78d263"
@@ -637,6 +642,11 @@
       "sha256": "9f6e4f6add32768d8c04ab059a92ec3c79a9945e5b481592be224979afe460ea"
     },
     {
+      "path": "assets/img/kards/cards/forward_observers.avif",
+      "bytes": 38420,
+      "sha256": "8198e431cd61972ace578cb91455bdbd5b74ecf8ca63ae5ed52effb1e784a49c"
+    },
+    {
       "path": "assets/img/kards/cards/from_the_people.avif",
       "bytes": 26937,
       "sha256": "70f624cfd3b6a9b27940c3d7e0f2b72256c40ab54aeafd5dd946139395d2550b"
@@ -660,6 +670,11 @@
       "path": "assets/img/kards/cards/gebirgspionier_95.avif",
       "bytes": 28055,
       "sha256": "76dae3f67d0f08a19c19da62a9dd2228c0f286fd61edea42006d9bd24955ef81"
+    },
+    {
+      "path": "assets/img/kards/cards/gordon_highlanders.avif",
+      "bytes": 36296,
+      "sha256": "a597af8a2a10a388cb98e8be6f3a7d6cb38500bab6e627ed3f0ca442dc2b2d82"
     },
     {
       "path": "assets/img/kards/cards/grand_plans.avif",
@@ -700,6 +715,11 @@
       "path": "assets/img/kards/cards/hms_illustrious.avif",
       "bytes": 36462,
       "sha256": "8adca29a2376777da8afd88a8b9d84bfbff638112c666f5fce281e3905c6cb38"
+    },
+    {
+      "path": "assets/img/kards/cards/honor_and_loyalty.avif",
+      "bytes": 33890,
+      "sha256": "34fce1c7448daab9292d8bfc59a3faf2c94b0d30094427b1ba2ababfebf7772f"
     },
     {
       "path": "assets/img/kards/cards/honorable_death.avif",
@@ -867,6 +887,11 @@
       "sha256": "ce411bae552df284a5102540d411e9d02efae2359cd66dc5928c4f7b42421c68"
     },
     {
+      "path": "assets/img/kards/cards/m3a3_honey.avif",
+      "bytes": 32497,
+      "sha256": "af537ecbc2707ca0bd06037ae623f0958fb031cf556d04e36d35b16a3419b140"
+    },
+    {
       "path": "assets/img/kards/cards/m4_sherman.avif",
       "bytes": 36104,
       "sha256": "1b1e5361b03ee9506a1f3e612bd42b36ced4bf0d2cdacb955f163b9e6151f307"
@@ -907,6 +932,11 @@
       "sha256": "cc5b3706bff1e14b5d5d90e0785dd4dfb22617e0d03d4000a70b3de0041065bf"
     },
     {
+      "path": "assets/img/kards/cards/middlesex_regiment.avif",
+      "bytes": 24153,
+      "sha256": "5013737bca4c40dc59850b0c4b3d3c514f57bfdf124c16b9e1d660454f60bd83"
+    },
+    {
       "path": "assets/img/kards/cards/mobile_defense.avif",
       "bytes": 35695,
       "sha256": "77f11d843c2285795ee3290c0f0141fe314a17a0c761288cf222a8b73d73c3e8"
@@ -915,6 +945,11 @@
       "path": "assets/img/kards/cards/monastyr.avif",
       "bytes": 36351,
       "sha256": "f70c309097d9d32a85470fdf36785cd822b668e5600737bc57e1df2af75b4b8a"
+    },
+    {
+      "path": "assets/img/kards/cards/monsoon_rot.avif",
+      "bytes": 55405,
+      "sha256": "b4107057ff440e49589dc2db790bb1182ca5f151290af3ae13b386249dd49fc9"
     },
     {
       "path": "assets/img/kards/cards/monty.avif",
@@ -945,6 +980,11 @@
       "path": "assets/img/kards/cards/naval_power.avif",
       "bytes": 16911,
       "sha256": "7eb2fa8101bd3ccf29272c337f01304d34bb98247ab18baf2350a6b698573812"
+    },
+    {
+      "path": "assets/img/kards/cards/no_46_commando.avif",
+      "bytes": 31392,
+      "sha256": "82aab184ded99b5ede1a89bf52f2cf5a33749f84c6af9d0e7376ba7fb24c4107"
     },
     {
       "path": "assets/img/kards/cards/no_9_commando.avif",
@@ -1062,6 +1102,11 @@
       "sha256": "d54fededf0d4cf5f351345d6c095ee89e676ceae513501a6a4e8021c731f8540"
     },
     {
+      "path": "assets/img/kards/cards/raid.avif",
+      "bytes": 47306,
+      "sha256": "39e9fd616f26ae1d94da8fa83f65bdec8f644697c8da844344671f344ccc8e0a"
+    },
+    {
       "path": "assets/img/kards/cards/redeployment.avif",
       "bytes": 33546,
       "sha256": "969a822d258235e201d6413bfefe10ca0fce7030b0c51e42645eeaa685d71c38"
@@ -1090,6 +1135,11 @@
       "path": "assets/img/kards/cards/rush.avif",
       "bytes": 38279,
       "sha256": "24a65949610fa3c891208cc0fd33cea14c399c51a45ef78bc237dd481c410025"
+    },
+    {
+      "path": "assets/img/kards/cards/sally.avif",
+      "bytes": 24615,
+      "sha256": "b8d240d37f28c9ed507eaac785c20a4ec2a2c6b188920541026cd13ed178db62"
     },
     {
       "path": "assets/img/kards/cards/scouting_party.avif",
@@ -1242,9 +1292,19 @@
       "sha256": "aeb40e4ee9105cc5b12fe7a82d186340e8f7fd6500fb625baecba4bd2ad650c9"
     },
     {
+      "path": "assets/img/kards/cards/the_commonwealth.avif",
+      "bytes": 34738,
+      "sha256": "cb0613869dfd41a32cc7b40d94b62523ad8896f22fc4c7ad72f8cb49d4796e96"
+    },
+    {
       "path": "assets/img/kards/cards/the_desert_rats.avif",
       "bytes": 25202,
       "sha256": "1c0730d806ff4279217374534f7556a19144aba30c7f437048f6ea1a869d3277"
+    },
+    {
+      "path": "assets/img/kards/cards/the_land_girls.avif",
+      "bytes": 25529,
+      "sha256": "f02bdad559153000aee7607dadfef7cf19a059721723942cfb130f8a9e45996e"
     },
     {
       "path": "assets/img/kards/cards/the_merchant_navy.avif",
@@ -1842,6 +1902,11 @@
       "sha256": "8c999bb940709d857b6f289dc12cbbf55ccfe04b385b97d32168bff776b37944"
     },
     {
+      "path": "assets/img/kards/cards/universal_carrier.avif",
+      "bytes": 31314,
+      "sha256": "78395a92444d659fa558d0296650361c0ac80285b37e43d104178bb0afa76ab6"
+    },
+    {
       "path": "assets/img/kards/cards/us_military_research.avif",
       "bytes": 34026,
       "sha256": "59c37600646f8d6d12864efa97bb51bfc1cf689403e7ed216188c45b82d2afb4"
@@ -1880,6 +1945,11 @@
       "path": "assets/img/kards/cards/war_bonds.avif",
       "bytes": 24237,
       "sha256": "3f7d26746244f40f35af89d5cb0c6da33448866efecf10181a93ab0f05752ba6"
+    },
+    {
+      "path": "assets/img/kards/cards/wave_after_wave.avif",
+      "bytes": 34562,
+      "sha256": "3d3d2810195494534d7861363eab512afbf48169078dfb175a721b6c3b8c4f06"
     },
     {
       "path": "assets/img/kards/cards/windhund_division.avif",
@@ -2059,7 +2129,7 @@
     {
       "path": "bracket.html",
       "bytes": 8875,
-      "sha256": "ff6daf25cd02c5653c343095b349bffed1e137c9447e09ba10e560d5d2eb2f2f"
+      "sha256": "6cd0b7713be40d747e3bc16b523fa497fd72b3fcb67f66d4b48a8d1461fca016"
     },
     {
       "path": "data/bracket.json",
@@ -2068,8 +2138,8 @@
     },
     {
       "path": "data/cards.json",
-      "bytes": 1190651,
-      "sha256": "4987ec9f96ef1265ac9281bb8431e64ef626e8046129a0601ed4941d9a4ac71d"
+      "bytes": 1189447,
+      "sha256": "1379317a1b80b2ca21a9283176732afa2d02c2da485e83da0c059d3e4f4db28d"
     },
     {
       "path": "data/deck-cards/deck-001.json",
@@ -2222,9 +2292,14 @@
       "sha256": "2935cb263b3c7413fa3f466a0ee110df92fa843b5fff0db89a437e6de90c534f"
     },
     {
+      "path": "data/deck-cards/deck-035.json",
+      "bytes": 10712,
+      "sha256": "9876ccfff554dd21dbc167f7c64403bd263bc56906065a44714ec074067e378e"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 44286,
-      "sha256": "8bbe81054c76821c1230f83763019068801c71a1527f6344c32c666fb9763fc8"
+      "bytes": 46871,
+      "sha256": "87ad0242d201e9498f740d7e4479cc132fc31266feaf0d2eba5d2890ba04e003"
     },
     {
       "path": "data/players.json",
@@ -2239,7 +2314,7 @@
     {
       "path": "deck.html",
       "bytes": 7131,
-      "sha256": "af28d0b17e8d200df863847c7664f63811e3117e99f13c54a3294e9d08fea586"
+      "sha256": "7e2dddd1af290cccb99e8d7c41896765c21f489a2ab59642763cfa3431844b41"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -2384,12 +2459,12 @@
     {
       "path": "index.html",
       "bytes": 10702,
-      "sha256": "73fb20a0ad2398fbcae810c365ef66bcddc8f463dc940cc5869c70b4f485611b"
+      "sha256": "016e9ed26aa0e741a264570dc194a39f96cefaa6ce40da63c3f3aa056cc7c09d"
     },
     {
       "path": "player.html",
       "bytes": 7022,
-      "sha256": "3bd8d1ff2106803a697e60bfde42c2fe2194019fd603d5a26c8da93a4fd9dba3"
+      "sha256": "99b9a7e998a021664451b3193fca0390daef87543b64326c8060fc02e0974f60"
     }
   ]
 }
