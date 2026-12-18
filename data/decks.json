@@ -2653,7 +2653,7 @@
       "allyFaction": "britain",
       "description": "",
       "deckCode": "%%42|0d8C91F7frh3iSjWpxt3tmwqwxyXz2z5;1d1H1VDQDRE0wtwwxmz0;wo;",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-043-vertical-1797566651150.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2772,7 +2772,8 @@
           "cardId": "178th_guard_rifles",
           "quantity": 3
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-043-vertical-1797566651150.png"
     }
   ]
 }
