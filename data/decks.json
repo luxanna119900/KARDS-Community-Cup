@@ -2008,6 +2008,99 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-036-vertical-1797565856921.png"
+    },
+    {
+      "id": "deck-037",
+      "playerId": "player-05",
+      "name": "永恒燃烧的羽翼 带我脱离凡间的沉沦",
+      "mainFaction": "germany",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%16|2S303d3Wq8wC;2Z3X4AE4gJ;3f4voUrVxp;lOux",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%16|2S303d3Wq8wC;2Z3X4AE4gJ;3f4voUrVxp;lOux",
+        "fetchedAt": "2026-12-18T03:51:30.571Z",
+        "importedAt": "2026-12-18T03:51:46.251Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "blitzkrieg",
+          "quantity": 1
+        },
+        {
+          "cardId": "fast_heinz",
+          "quantity": 1
+        },
+        {
+          "cardId": "stranglehold",
+          "quantity": 1
+        },
+        {
+          "cardId": "greif",
+          "quantity": 1
+        },
+        {
+          "cardId": "buzz_bomb",
+          "quantity": 1
+        },
+        {
+          "cardId": "front_and_homeland",
+          "quantity": 1
+        },
+        {
+          "cardId": "enigma",
+          "quantity": 2
+        },
+        {
+          "cardId": "arado_ar_196",
+          "quantity": 2
+        },
+        {
+          "cardId": "sd_kfz_222",
+          "quantity": 2
+        },
+        {
+          "cardId": "tank_wedge",
+          "quantity": 2
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 2
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 3
+        },
+        {
+          "cardId": "panzer_iia",
+          "quantity": 3
+        },
+        {
+          "cardId": "738_jger_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "13e_dragons",
+          "quantity": 3
+        },
+        {
+          "cardId": "30_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "support_column",
+          "quantity": 4
+        },
+        {
+          "cardId": "sd_kfz_10_pak_38",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
