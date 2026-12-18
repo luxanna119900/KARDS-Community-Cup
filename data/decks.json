@@ -2752,6 +2752,103 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-043-vertical-1797566651150.png"
+    },
+    {
+      "id": "deck-044",
+      "playerId": "player-08",
+      "name": "美空",
+      "mainFaction": "usa",
+      "allyFaction": "germany",
+      "description": "",
+      "deckCode": "%%51|2Z3Xpav6xb;bqrcv7vhvOvVyuz9zd;3fddggyt;vS",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%51|2Z3Xpav6xb;bqrcv7vhvOvVyuz9zd;3fddggyt;vS",
+        "fetchedAt": "2026-12-18T04:05:29.184Z",
+        "importedAt": "2026-12-18T04:05:43.308Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "enigma",
+          "quantity": 1
+        },
+        {
+          "cardId": "arado_ar_196",
+          "quantity": 1
+        },
+        {
+          "cardId": "grumman_goose",
+          "quantity": 1
+        },
+        {
+          "cardId": "tigercat",
+          "quantity": 1
+        },
+        {
+          "cardId": "surging_power",
+          "quantity": 1
+        },
+        {
+          "cardId": "for_freedom",
+          "quantity": 2
+        },
+        {
+          "cardId": "calliope",
+          "quantity": 2
+        },
+        {
+          "cardId": "seahawk",
+          "quantity": 2
+        },
+        {
+          "cardId": "henschel_hs_129",
+          "quantity": 2
+        },
+        {
+          "cardId": "p38h_lightning",
+          "quantity": 2
+        },
+        {
+          "cardId": "f6f5_hellcat",
+          "quantity": 2
+        },
+        {
+          "cardId": "kingfisher",
+          "quantity": 2
+        },
+        {
+          "cardId": "fw_ta_152",
+          "quantity": 2
+        },
+        {
+          "cardId": "blue_legion",
+          "quantity": 2
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 3
+        },
+        {
+          "cardId": "p40_warhawk",
+          "quantity": 3
+        },
+        {
+          "cardId": "overcast",
+          "quantity": 3
+        },
+        {
+          "cardId": "duck",
+          "quantity": 3
+        },
+        {
+          "cardId": "uss_the_sullivans",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
