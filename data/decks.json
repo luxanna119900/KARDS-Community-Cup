@@ -2196,6 +2196,143 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-038-vertical-1797565994321.png"
+    },
+    {
+      "id": "deck-039",
+      "playerId": "player-05",
+      "name": "真正的大师 永远怀着一颗学徒的心",
+      "mainFaction": "soviet",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%45|7Z818C8g8Y91E0iPiSiTiWjWlmo0o5ppqLqTrjthvevfwqwx;of;bPg8mI;bK",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%45|7Z818C8g8Y91E0iPiSiTiWjWlmo0o5ppqLqTrjthvevfwqwx;of;bPg8mI;bK",
+        "fetchedAt": "2026-12-18T03:53:39.190Z",
+        "importedAt": "2026-12-18T03:54:06.755Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "parade",
+          "quantity": 1
+        },
+        {
+          "cardId": "great_patriotic_war",
+          "quantity": 1
+        },
+        {
+          "cardId": "329th_engineer_battalion",
+          "quantity": 1
+        },
+        {
+          "cardId": "heroes_of_the_soviet_union",
+          "quantity": 1
+        },
+        {
+          "cardId": "1st_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "bp43_armored_train",
+          "quantity": 1
+        },
+        {
+          "cardId": "stz5_katyusha",
+          "quantity": 1
+        },
+        {
+          "cardId": "road_to_berlin",
+          "quantity": 1
+        },
+        {
+          "cardId": "five_year_plan",
+          "quantity": 1
+        },
+        {
+          "cardId": "partisans",
+          "quantity": 1
+        },
+        {
+          "cardId": "272nd_guards",
+          "quantity": 1
+        },
+        {
+          "cardId": "monastyr",
+          "quantity": 1
+        },
+        {
+          "cardId": "39th_rifle_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "122nd_korsun",
+          "quantity": 1
+        },
+        {
+          "cardId": "depths_of_winter",
+          "quantity": 1
+        },
+        {
+          "cardId": "97th_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "front_formation",
+          "quantity": 1
+        },
+        {
+          "cardId": "4th_guards_rifles",
+          "quantity": 1
+        },
+        {
+          "cardId": "t3485_1945",
+          "quantity": 1
+        },
+        {
+          "cardId": "extended_barrage",
+          "quantity": 1
+        },
+        {
+          "cardId": "ilyushin_il10",
+          "quantity": 1
+        },
+        {
+          "cardId": "little_cobra",
+          "quantity": 1
+        },
+        {
+          "cardId": "289th_gatchina",
+          "quantity": 1
+        },
+        {
+          "cardId": "61st_kirkenes",
+          "quantity": 1
+        },
+        {
+          "cardId": "production_order",
+          "quantity": 2
+        },
+        {
+          "cardId": "war_bonds",
+          "quantity": 3
+        },
+        {
+          "cardId": "spy_ring",
+          "quantity": 3
+        },
+        {
+          "cardId": "asw_patrol",
+          "quantity": 3
+        },
+        {
+          "cardId": "the_war_machine",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
