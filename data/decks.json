@@ -2539,7 +2539,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%36|2h5U5x5z6BE7gJhHp4p9rkwXzn;2B2lEaFLjOmawj;;2p7ag3",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-042-vertical-1797566591025.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2642,7 +2642,8 @@
           "cardId": "utsunomiya_regiment",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-042-vertical-1797566591025.png"
     }
   ]
 }
