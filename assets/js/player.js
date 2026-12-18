@@ -29,9 +29,9 @@
 
     const name = player.displayName || "未命名选手";
     const participantNo = player.participantNo || (Number.isFinite(Number(player.seat)) ? String(player.seat).padStart(2, "0") : "—");
-    const status = player.status || "待录入";
-    const bio = player.bio || "选手个人介绍待补充。";
-    const isPlaceholder = player.isPlaceholder === true;
+    const rawStatus = player.status || "";
+    const status = (!rawStatus || rawStatus === "待录入") ? "参赛选手" : rawStatus;
+    const bio = player.bio || "KARDS Community Cup 参赛选手。";
     const avatar = player.avatar || "assets/img/players/player-01.svg";
 
     const mainFactions = [];
@@ -40,24 +40,15 @@
     });
     const primaryFaction = mainFactions[0] || "neutral";
     const primaryMeta = KCC.factionMeta(primaryFaction);
-    const hasRealDeck = decks.some((deck) => deck.isPlaceholder !== true);
-    let factionText = "未登记";
-    if (decks.length) {
-      if (!hasRealDeck) factionText = "待统计";
-      else factionText = mainFactions.map((code) => KCC.factionMeta(code).label).join(" / ") || "待统计";
-    }
-    const allDecksPlaceholder = decks.length > 0 && decks.every((deck) => deck.isPlaceholder === true);
-    const deckCountText = decks.length + " 套" + (allDecksPlaceholder ? "（结构占位）" : "");
-
-    const placeholderNote = isPlaceholder
-      ? '<p class="archive-note">当前为占位档案：昵称已确认；头像、个人介绍等待补充，主国与卡组统计待管理员录入真实资料后更新。</p>'
-      : "";
+    const factionText = mainFactions.length ? mainFactions.map((code) => KCC.factionMeta(code).label).join(" / ") : "未登记";
+    const deckCountText = decks.length + " 套参赛卡组";
+    const placeholderNote = "";
 
     profile.innerHTML =
       '<article class="archive-profile__card" data-faction="' + KCC.esc(KCC.factionKey(primaryFaction)) + '">' +
         '<div class="archive-profile__portrait">' +
           '<div class="archive-profile__frame">' +
-            '<img src="' + KCC.esc(avatar) + '" alt="' + KCC.esc(name + (isPlaceholder ? ' 的占位头像' : ' 的头像')) + '" width="480" height="560">' +
+            '<img src="' + KCC.esc(avatar) + '" alt="' + KCC.esc(name + ' 的头像') + '" width="480" height="560">' +
             '<span class="archive-profile__badge" aria-hidden="true">' + KCC.esc(primaryMeta.code) + '</span>' +
           '</div>' +
           '<div class="archive-profile__fileline"><span>PLAYER FILE</span><span>NO. ' + KCC.esc(participantNo) + '</span></div>' +
@@ -95,16 +86,15 @@
     grid.replaceChildren();
 
     if (note) {
-      const placeholderCount = decks.filter((deck) => deck.isPlaceholder === true).length;
       note.textContent = decks.length
-        ? "共 " + decks.length + " 套" + (placeholderCount === decks.length ? "结构占位卡组" : "参赛卡组") + (decks.length > 1 ? " · 支持一人多套" : "") + "。"
+        ? "共 " + decks.length + " 套参赛卡组" + (decks.length > 1 ? " · 支持一人多套" : "") + "。"
         : "该选手尚未登记卡组。";
     }
 
     if (!decks.length) {
       const empty = document.createElement("div");
       empty.className = "archive-empty";
-      empty.innerHTML = '<p class="v2-eyebrow">NO DECK FILES</p><h2>这名选手暂时没有登记卡组</h2><p>真实卡组统计完成后会在此展示。</p>';
+      empty.innerHTML = '<p class="v2-eyebrow">NO DECK FILES</p><h2>这名选手暂时没有登记卡组</h2><p>卡组资料录入后会在此展示。</p>';
       grid.appendChild(empty);
       return;
     }
@@ -115,19 +105,21 @@
       const cover = deck.overviewImage || "assets/img/deck-placeholder.svg";
       const totalCards = KCC.deckCardCount(deck);
       const isPlaceholder = deck.isPlaceholder === true;
+      const rawDeckName = deck.name || "未命名卡组";
+      const deckName = rawDeckName.replace(/^占位卡组\s*/, "卡组档案 ");
       const href = "deck.html?deckId=" + encodeURIComponent(deck.id || "");
-      const desc = deck.description || "卡组简介待补充。";
-      const listStatus = deck.cardListComplete === true ? "完整卡表" : "卡表待补全";
+      const desc = deck.description || "卡组构筑简介待整理。";
+      const listStatus = deck.cardListComplete === true ? "完整卡表" : "卡表整理中";
       return (
-        '<a class="deck-tile" href="' + KCC.esc(href) + '" data-faction="' + KCC.esc(KCC.factionKey(deck.mainFaction)) + '" aria-label="查看卡组 ' + KCC.esc(deck.name || '未命名卡组') + ' 详情">' +
+        '<a class="deck-tile" href="' + KCC.esc(href) + '" data-faction="' + KCC.esc(KCC.factionKey(deck.mainFaction)) + '" aria-label="查看卡组 ' + KCC.esc(deckName) + ' 详情">' +
           '<span class="deck-tile__cover">' +
-            '<img src="' + KCC.esc(posterVariant(cover)) + '" data-fallback="' + KCC.esc(cover) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-fallback\')" alt="' + KCC.esc((deck.name || '卡组') + ' 概览图') + '" loading="lazy" decoding="async" width="1200" height="675">' +
-            '<span class="deck-tile__badge">' + (isPlaceholder ? '占位卡组' : '参赛卡组') + '</span>' +
+            '<img src="' + KCC.esc(posterVariant(cover)) + '" data-fallback="' + KCC.esc(cover) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-fallback\')" alt="' + KCC.esc(deckName + ' 概览图') + '" loading="lazy" decoding="async" width="1200" height="675">' +
+            '<span class="deck-tile__badge">' + (isPlaceholder ? '资料整理中' : '参赛卡组') + '</span>' +
             '<span class="deck-tile__total">' + totalCards + ' 张卡牌</span>' +
           '</span>' +
           '<span class="deck-tile__body">' +
             '<span class="deck-tile__number">DECKFILE / ' + KCC.esc(number) + '</span>' +
-            '<span class="deck-tile__heading"><h3>' + KCC.esc(deck.name || '未命名卡组') + '</h3><span class="deck-tile__arrow" aria-hidden="true">→</span></span>' +
+            '<span class="deck-tile__heading"><h3>' + KCC.esc(deckName) + '</h3><span class="deck-tile__arrow" aria-hidden="true">→</span></span>' +
             '<span class="deck-tile__factions">' + factionBadges(deck.mainFaction, deck.allyFaction) + '</span>' +
             '<span class="deck-tile__desc">' + KCC.esc(desc) + '</span>' +
             '<span class="deck-tile__footer"><span>查看卡组详情</span><span>' + KCC.esc(listStatus) + '</span></span>' +

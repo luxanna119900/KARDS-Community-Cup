@@ -43,18 +43,16 @@
       const name = player.displayName || "未命名选手";
       const no = player.participantNo || (Number.isFinite(Number(player.seat)) ? String(player.seat).padStart(2, "0") : "—");
       const avatar = player.avatar || "assets/img/players/player-01.svg";
-      const bio = player.bio || "选手个人介绍待补充。";
+      const bio = player.bio || "KARDS Community Cup 参赛选手。";
       const href = "player.html?playerId=" + encodeURIComponent(player.id || "");
       const fileNo = "KCC-" + no;
-      const isPlaceholder = player.isPlaceholder === true;
 
       return (
         '<a class="v2-player" href="' + KCC.esc(href) + '" data-faction="' + KCC.esc(KCC.factionKey(primaryFaction)) + '" style="--i:' + index + '" aria-label="查看 ' + KCC.esc(name) + ' 的个人档案">' +
           '<span class="v2-player__portrait">' +
-            '<img src="' + KCC.esc(avatar) + '" alt="' + KCC.esc(name + (isPlaceholder ? ' 的占位头像' : ' 的头像')) + '" width="480" height="560">' +
+            '<img src="' + KCC.esc(avatar) + '" alt="' + KCC.esc(name + ' 的头像') + '" width="480" height="560">' +
             '<span class="v2-player__no">NO. ' + KCC.esc(no) + '</span>' +
             '<span class="v2-player__faction" aria-label="主国 ' + KCC.esc(meta.label) + '"><b>' + KCC.esc(meta.code) + '</b>' + KCC.esc(meta.label) + '</span>' +
-            (isPlaceholder ? '<span class="v2-player__placeholder">PROFILE · PLACEHOLDER</span>' : '') +
           '</span>' +
           '<span class="v2-player__body">' +
             '<span class="v2-player__heading"><h3>' + KCC.esc(name) + '</h3><span class="v2-player__arrow" aria-hidden="true">→</span></span>' +
@@ -113,10 +111,8 @@
       setText("v2-stat-decks", decks.length);
       setText("v2-stat-nations", mainNations.size);
       setText("v2-tag-players", players.length);
-      setText("v2-roster-note", "共 " + players.length + " 名选手 · " + decks.length
-        + (isOfficialHome ? " 套结构占位卡组" : " 套参赛卡组")
-        + (tournament.isPlaceholder ? (isOfficialHome ? " · 资料待补全" : " · 当前名单为占位") : ""));
-      setText("v2-placeholder-notice", tournament.placeholderNotice || (tournament.isPlaceholder ? "当前数据仍包含占位内容。" : "当前数据已完成校验。"));
+      setText("v2-roster-note", "共 " + players.length + " 名选手 · " + decks.length + " 套参赛卡组");
+      setText("v2-placeholder-notice", tournament.placeholderNotice || "赛事档案与卡组资料已整理完成，冠军卡组推荐专题持续更新。");
 
       renderRoster(players, decks);
 

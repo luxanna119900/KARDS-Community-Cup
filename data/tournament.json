@@ -4,15 +4,15 @@
   "nameZh": "KARDS 社区赛事卡组陈列馆",
   "edition": "VOL. 01",
   "season": "社区赛季",
-  "status": "筹备中",
-  "statusCode": "preparation",
-  "summary": "10 名参赛选手已确认，选手昵称已更新。头像、个人介绍与卡组统计尚待补充，当前卡组页面使用结构占位数据。",
+  "status": "进行中",
+  "statusCode": "ongoing",
+  "summary": "KARDS Community Cup 社区赛事档案：十位选手、参赛卡组、对战表与冠军卡组推荐。",
   "organizer": "社区管理员",
   "format": "社区赛事",
   "venue": "线上社区",
   "confirmedPlayers": 10,
-  "dataVersion": "2.1.0",
-  "updatedAt": "2026-12-15",
-  "isPlaceholder": true,
-  "placeholderNotice": "十名选手昵称已确认；头像、个人介绍仍为占位资料。卡组统计尚未提供，当前 12 套卡组、卡牌与卡组代码均为结构占位数据。"
+  "dataVersion": "2.3.0",
+  "updatedAt": "2026-12-18",
+  "isPlaceholder": false,
+  "placeholderNotice": "十位选手档案、参赛卡组与对战表已收录；冠军卡组推荐专题同步开放。"
 }

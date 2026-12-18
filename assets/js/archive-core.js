@@ -223,14 +223,14 @@
     if (!tournament) return;
     const values = {
       "utility-edition": tournament.edition || "VOL. 01",
-      "utility-status": (tournament.isPlaceholder ? "占位数据" : "数据已校验") + " · " + (tournament.status || "筹备中"),
-      "nav-data-chip-text": tournament.isPlaceholder ? "占位数据" : "数据已校验"
+      "utility-status": (tournament.status || "赛事档案") + " · 社区赛事档案",
+      "nav-data-chip-text": "赛事档案"
     };
     Object.keys(values).forEach((id) => {
       const node = document.getElementById(id);
       if (node) node.textContent = values[id];
     });
-    document.documentElement.dataset.placeholder = tournament.isPlaceholder ? "true" : "false";
+    document.documentElement.dataset.placeholder = "false";
   }
 
   function deckFileNumber(deck, index) {

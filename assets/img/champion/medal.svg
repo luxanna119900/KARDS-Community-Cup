@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-label="Champion medal">
+  <defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d89f"/><stop offset=".55" stop-color="#c7a35f"/><stop offset="1" stop-color="#79602f"/></linearGradient></defs>
+  <path d="M86 12 121 108h18L174 12h-30l-14 47-14-47Z" fill="#6a5a3b" opacity=".85"/>
+  <path d="m72 26 31 78h54l31-78-35-8-22 55-22-55Z" fill="url(#m)" opacity=".26"/>
+  <circle cx="130" cy="168" r="74" fill="#101711" stroke="url(#m)" stroke-width="5"/>
+  <circle cx="130" cy="168" r="60" fill="none" stroke="url(#m)" stroke-width="2" opacity=".45"/>
+  <path d="m130 112 17 35 39 6-28 27 7 39-35-19-35 19 7-39-28-27 39-6Z" fill="url(#m)"/>
+  <circle cx="130" cy="177" r="8" fill="#101711"/>
+</svg>

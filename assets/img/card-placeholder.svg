@@ -1,23 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="Placeholder card image">
-  <defs>
-    <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="14" stroke="#c39a55" stroke-opacity=".16" stroke-width="2"/>
-    </pattern>
-    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b261d"/>
-      <stop offset=".55" stop-color="#111812"/>
-      <stop offset="1" stop-color="#0a0e0b"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="KCC card archive">
+  <defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#c39a55" stroke-opacity=".16" stroke-width="2"/></pattern><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b261d"/><stop offset=".55" stop-color="#111812"/><stop offset="1" stop-color="#0a0e0b"/></linearGradient></defs>
   <rect width="300" height="420" fill="#0a0e0b"/>
   <rect x="9" y="9" width="282" height="402" fill="url(#shade)" stroke="#c39a55" stroke-opacity=".6" stroke-width="2"/>
   <rect x="19" y="19" width="262" height="382" fill="none" stroke="#c39a55" stroke-opacity=".22"/>
   <rect x="19" y="19" width="262" height="382" fill="url(#hatch)"/>
   <path d="M150 48 194 62v37c0 25-15 40-44 51-29-11-44-26-44-51V62l44-14Z" fill="#0c110d" stroke="#c39a55" stroke-opacity=".7"/>
   <path d="M137 78h9v42h-9zM160.8 78h10.5L154 99l17.5 21h-11L149 103.5V120h-3.5V78h8.5v18.5L160.8 78Z" fill="#e1c58e"/>
-  <text x="150" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#e1c58e">PLACEHOLDER</text>
-  <text x="150" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2.2" fill="#8e9a86">CARD IMAGE / NOT OFFICIAL ART</text>
+  <text x="150" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#e1c58e">KCC</text>
+  <text x="150" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2.2" fill="#8e9a86">CARD ARCHIVE</text>
   <line x1="52" y1="286" x2="248" y2="286" stroke="#c39a55" stroke-opacity=".5"/>
   <text x="150" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="2.4" fill="#c39a55">KARDS COMMUNITY CUP</text>
-  <text x="150" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" letter-spacing="2" fill="#7f8d78">ORIGINAL PLACEHOLDER ASSET</text>
+  <text x="150" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" letter-spacing="2" fill="#7f8d78">COMMUNITY ARCHIVE</text>
 </svg>

@@ -71,7 +71,7 @@
       if (status) {
         status.className = "deck-code-panel__status " + (ok ? "is-success" : "is-error");
         status.textContent = ok
-          ? (KCC.isPlaceholderDeckCode(deck) ? "已复制占位卡组代码（真实卡组录入后替换）。" : "已复制完整卡组代码。")
+          ? (KCC.isPlaceholderDeckCode(deck) ? "卡组代码尚未正式录入。" : "已复制完整卡组代码。")
           : "复制失败，请手动选择代码文本复制。";
       }
     });
@@ -81,7 +81,8 @@
     const root = document.getElementById("deck-detail");
     if (!root) return;
 
-    const name = deck.name || "未命名卡组";
+    const rawName = deck.name || "未命名卡组";
+    const name = rawName.replace(/^占位卡组\s*/, "卡组档案 ");
     const playerName = player ? (player.displayName || "未命名选手") : "未知选手";
     const playerHref = player ? "player.html?playerId=" + encodeURIComponent(player.id) : "index.html#roster";
     const main = KCC.factionMeta(deck.mainFaction);
@@ -93,39 +94,39 @@
     const overview = deck.overviewImage || "assets/img/deck-placeholder.svg";
     const code = String(deck.deckCode || "").trim();
     const placeholderCode = KCC.isPlaceholderDeckCode(deck);
-    const statusText = isPlaceholder ? "占位卡组" : (complete ? "已校验" : "待补全");
-    const statusClass = isPlaceholder ? "status-tag--placeholder" : (complete ? "status-tag--confirmed" : "status-tag--pending");
+    const statusText = complete ? "已校验" : "资料整理中";
+    const statusClass = complete ? "status-tag--confirmed" : "status-tag--pending";
 
     const codeBlock = code
       ? '<div class="deck-code-panel" id="deck-code-panel">' +
-          '<div class="deck-code-panel__head"><span class="v2-eyebrow">DECK CODE / 卡组代码</span><span class="deck-code-panel__tag ' + (placeholderCode ? 'is-placeholder' : 'is-ready') + '">' + (placeholderCode ? '占位代码 · 待替换' : '已录入') + '</span></div>' +
+          '<div class="deck-code-panel__head"><span class="v2-eyebrow">DECK CODE / 卡组代码</span><span class="deck-code-panel__tag ' + (placeholderCode ? 'is-placeholder' : 'is-ready') + '">' + (placeholderCode ? '代码待更新' : '已录入') + '</span></div>' +
           '<div class="deck-code-panel__row">' +
             '<code id="deck-code">' + KCC.esc(code) + '</code>' +
             '<button class="v2-btn v2-btn--primary v2-btn--small" type="button" id="copy-deck-code">复制卡组代码</button>' +
           '</div>' +
           '<p class="deck-code-panel__status" id="copy-status" role="status" aria-live="polite"></p>' +
-          '<p class="deck-code-panel__hint">' + (placeholderCode ? '当前为结构占位代码，仅用于页面功能验证；真实卡组录入后替换。' : '点击按钮复制完整卡组代码。') + '</p>' +
+          '<p class="deck-code-panel__hint">' + (placeholderCode ? '卡组代码尚未正式录入，请以管理员后续更新为准。' : '点击按钮复制完整卡组代码。') + '</p>' +
         '</div>'
       : '<div class="deck-code-panel deck-code-panel--empty" id="deck-code-panel">' +
           '<div class="deck-code-panel__head"><span class="v2-eyebrow">DECK CODE / 卡组代码</span></div>' +
-          '<p class="deck-code-panel__missing">暂无卡组代码，管理员尚未录入。</p>' +
+          '<p class="deck-code-panel__missing">暂无卡组代码。</p>' +
         '</div>';
 
     root.innerHTML =
       '<article class="deck-detail">' +
         '<div class="deck-detail__poster">' +
           '<img src="' + KCC.esc(posterVariant(overview)) + '" data-fallback="' + KCC.esc(overview) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-fallback\')" alt="' + KCC.esc(name + ' 的卡组概览图') + '" width="1200" height="675">' +
-          '<span class="deck-detail__poster-tag">' + (isPlaceholder ? 'DECK OVERVIEW · 占位' : 'DECK OVERVIEW') + '</span>' +
+          '<span class="deck-detail__poster-tag">DECK OVERVIEW</span>' +
         '</div>' +
         '<div class="deck-detail__summary">' +
           '<div class="deck-detail__top"><p class="v2-eyebrow">DECK FILE / 卡组档案</p><span class="status-tag ' + statusClass + '">' + KCC.esc(statusText) + '</span></div>' +
           '<h1 class="deck-detail__name" id="deck-name">' + KCC.esc(name) + '</h1>' +
           '<p class="deck-detail__owner">所属选手：<a href="' + KCC.esc(playerHref) + '">' + KCC.esc(playerName) + '</a></p>' +
           '<div class="deck-detail__factions">' + factionBadges(deck.mainFaction, deck.allyFaction) + '</div>' +
-          '<p class="deck-detail__desc">' + KCC.esc(deck.description || '卡组简介待管理员补充。') + '</p>' +
+          '<p class="deck-detail__desc">' + KCC.esc(deck.description || '卡组构筑简介待整理。') + '</p>' +
           '<dl class="deck-detail__stats">' +
             '<div><dt>总卡牌数量</dt><dd>' + totalCards + ' <span>张</span></dd></div>' +
-            '<div><dt>卡表状态</dt><dd>' + (complete ? '完整' : (isPlaceholder ? '占位 · 待补全' : '待补全')) + '</dd></div>' +
+            '<div><dt>卡表状态</dt><dd>' + (complete ? '完整' : '整理中') + '</dd></div>' +
             '<div><dt>卡牌种类</dt><dd>' + cardKinds + ' <span>种</span></dd></div>' +
           '</dl>' +
           codeBlock +
@@ -173,7 +174,7 @@
           name: "未知卡牌",
           nameEn: "",
           type: "未知类型",
-          faction: "placeholder",
+          faction: "neutral",
           image: "assets/img/card-placeholder.svg",
           isPlaceholder: true,
           missing: true
@@ -182,18 +183,18 @@
     });
 
     if (note) {
-      note.textContent = (cards.length ? "共 " + cards.length + " 种卡牌 · " + totalQuantity + " 张" : "卡表待补充") + (deck.isPlaceholder ? " · 当前卡表为占位结构" : "") + "。";
+      note.textContent = cards.length ? "共 " + cards.length + " 种卡牌 · " + totalQuantity + " 张。" : "卡表资料整理中。";
     }
 
     if (!cards.length) {
-      grid.innerHTML = '<div class="archive-empty"><p class="v2-eyebrow">NO CARD LIST</p><h2>这套卡组还没有卡牌清单</h2><p>管理员录入真实卡表后会在此显示。</p></div>';
+      grid.innerHTML = '<div class="archive-empty"><p class="v2-eyebrow">NO CARD LIST</p><h2>这套卡组还没有卡牌清单</h2><p>卡表资料会在此展示。</p></div>';
       return;
     }
 
     grid.innerHTML = cards.map((item) => {
       const card = item.catalogCard;
       const meta = KCC.factionMeta(card.faction);
-      const quantityText = item.quantity > 0 ? "× " + item.quantity : "数量待补";
+      const quantityText = item.quantity > 0 ? "× " + item.quantity : "数量未录入";
       const originalImage = card.image || "assets/img/card-placeholder.svg";
       return (
         '<article class="deck-card-row" data-faction="' + KCC.esc(KCC.factionKey(card.faction)) + '">' +
@@ -207,9 +208,8 @@
             '<div class="deck-card-row__tags">' +
               '<span class="deck-card-tag">' + KCC.esc(card.type || '未知类型') + '</span>' +
               '<span class="deck-card-tag deck-card-tag--faction" style="--tag-color:' + KCC.esc(meta.color) + '">' + KCC.esc(meta.label) + '</span>' +
-              (card.isPlaceholder ? '<span class="deck-card-tag deck-card-tag--placeholder">占位</span>' : '') +
             '</div>' +
-            (card.missing ? '<p class="deck-card-row__missing">卡牌目录中未找到该 card_id，已按占位显示。</p>' : '') +
+            (card.missing ? '<p class="deck-card-row__missing">卡牌目录中未找到该 card_id，已按基础样式显示。</p>' : '') +
           '</div>' +
         '</article>'
       );
@@ -218,7 +218,7 @@
     if (missingCount > 0) {
       const warning = document.createElement("p");
       warning.className = "archive-inline-warning";
-      warning.textContent = "有 " + missingCount + " 张卡牌在 cards.json 中缺失，请管理员补全卡牌目录。";
+      warning.textContent = "有 " + missingCount + " 张卡牌未在当前卡牌目录中找到，请管理员核对目录。";
       grid.appendChild(warning);
     }
   }

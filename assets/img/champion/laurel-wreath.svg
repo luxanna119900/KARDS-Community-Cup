@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="Champion laurel wreath">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d89f"/>
+      <stop offset="0.5" stop-color="#c7a35f"/>
+      <stop offset="1" stop-color="#7e612f"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 372C101 346 50 252 70 151 94 36 209 24 210 24" stroke-width="3" opacity=".8"/>
+    <path d="M210 372c109-26 160-120 140-221C326 36 211 24 210 24" stroke-width="3" opacity=".8"/>
+    <g stroke-width="2.5">
+      <path d="M92 322c-35-4-49-24-48-55 30 2 49 19 48 55Z"/><path d="M112 286c-34-12-42-34-32-63 28 9 41 30 32 63Z"/>
+      <path d="M137 250c-27-19-29-42-12-67 23 15 30 39 12 67Z"/><path d="M166 222c-17-27-12-49 11-67 15 22 14 46-11 67Z"/>
+      <path d="M194 204c-2-31 12-49 40-56 5 27-8 46-40 56Z"/>
+      <path d="M328 322c35-4 49-24 48-55-30 2-49 19-48 55Z"/><path d="M308 286c34-12 42-34 32-63-28 9-41 30-32 63Z"/>
+      <path d="M283 250c27-19 29-42 12-67-23 15-30 39-12 67Z"/><path d="M254 222c17-27 12-49-11-67-15 22-14 46 11 67Z"/>
+      <path d="M226 204c2-31-12-49-40-56-5 27 8 46 40 56Z"/>
+    </g>
+  </g>
+  <g transform="translate(210 176)">
+    <circle r="42" fill="none" stroke="url(#g)" stroke-width="3"/>
+    <path d="M0-28 8-8 29-6 13 7 18 28 0 17-18 28-13 7-29-6-8-8Z" fill="url(#g)" opacity=".92"/>
+    <circle r="6" fill="#0a0f0b"/>
+  </g>
+  <g fill="url(#g)" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" text-anchor="middle">
+    <text x="210" y="397">CHAMPION</text>
+  </g>
+</svg>
