@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:16:45.471Z",
+  "generatedAt": "2026-12-18T03:48:05.267Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2059,7 +2059,7 @@
     {
       "path": "bracket.html",
       "bytes": 8875,
-      "sha256": "63b3063544902c04c138ecca9c5ba228081ef04568fcb11430fc520c20560217"
+      "sha256": "23a7d782b9a39972367a396979651789a6ef6584d1e383ffc5b96b9b821086c5"
     },
     {
       "path": "data/bracket.json",
@@ -2233,8 +2233,8 @@
     },
     {
       "path": "data/players.json",
-      "bytes": 3463,
-      "sha256": "c7239fd0803920fe53b8d629bda4cdfdc3be640293be0bc25e215d15c516b1d6"
+      "bytes": 3435,
+      "sha256": "6a06260c8bc9ab5cd02af5d9fcac5bda58e3a0d2846815c5dfb30773880043bb"
     },
     {
       "path": "data/tournament.json",
@@ -2244,7 +2244,7 @@
     {
       "path": "deck.html",
       "bytes": 7131,
-      "sha256": "368d552194dcdde1a0a02960b810217fba2b8f42e3705efdf4c2bd89b3e6094e"
+      "sha256": "4be4eaf80ddc1f9e35ccbde35d3db9941f56db54248504705497a9b20f64495e"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -2389,12 +2389,12 @@
     {
       "path": "index.html",
       "bytes": 10702,
-      "sha256": "2f4c362419690c64e1d918a5eadeebdaabc0d424d516fe6bd81e8d500f06c673"
+      "sha256": "815980d72ea74824790af286c7a591eae67214a308aa03deb72de6d624a99761"
     },
     {
       "path": "player.html",
       "bytes": 7022,
-      "sha256": "94cfaa0a9671aa9384ef75279556204eba22d446818fcd1d074561f8fcf50ea2"
+      "sha256": "1b43534df8d5eff4b0e40ee44c7deb6a69978c24def4d48f084be52709a8fd49"
     }
   ]
 }
