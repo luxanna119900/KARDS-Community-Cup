@@ -1797,7 +1797,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%26|0d0m0n0z191mgvjzlroosTvcyEyJ;0s1V2lqYw8;wb;nroxyH",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-035-vertical-1797565781941.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -1900,7 +1900,8 @@
           "cardId": "no_46_commando",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-035-vertical-1797565781941.png"
     }
   ]
 }
