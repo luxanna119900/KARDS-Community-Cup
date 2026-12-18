@@ -2761,7 +2761,7 @@
       "allyFaction": "germany",
       "description": "",
       "deckCode": "%%51|2Z3Xpav6xb;bqrcv7vhvOvVyuz9zd;3fddggyt;vS",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-044-vertical-1797566786590.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2848,7 +2848,8 @@
           "cardId": "uss_the_sullivans",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-044-vertical-1797566786590.png"
     }
   ]
 }
