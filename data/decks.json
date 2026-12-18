@@ -2850,6 +2850,103 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-044-vertical-1797566786590.png"
+    },
+    {
+      "id": "deck-045",
+      "playerId": "player-01",
+      "name": "别四别死",
+      "mainFaction": "soviet",
+      "allyFaction": "japan",
+      "description": "",
+      "deckCode": "%%43|5RFNfrmwo2o5thwXx8;858bjOma;7Eg5;7H7Wu4uz",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%43|5RFNfrmwo2o5thwXx8;858bjOma;7Eg5;7H7Wu4uz",
+        "fetchedAt": "2026-12-18T09:41:21.345Z",
+        "importedAt": "2026-12-18T09:41:44.337Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "imperial_strength",
+          "quantity": 1
+        },
+        {
+          "cardId": "abcd_encirclement",
+          "quantity": 1
+        },
+        {
+          "cardId": "by_the_sword",
+          "quantity": 1
+        },
+        {
+          "cardId": "beriev_be4",
+          "quantity": 1
+        },
+        {
+          "cardId": "snowstorm",
+          "quantity": 1
+        },
+        {
+          "cardId": "depths_of_winter",
+          "quantity": 1
+        },
+        {
+          "cardId": "extended_barrage",
+          "quantity": 1
+        },
+        {
+          "cardId": "overpower",
+          "quantity": 1
+        },
+        {
+          "cardId": "kanazawa_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "scorched_earth",
+          "quantity": 2
+        },
+        {
+          "cardId": "war_production",
+          "quantity": 2
+        },
+        {
+          "cardId": "southern_plan",
+          "quantity": 2
+        },
+        {
+          "cardId": "island_defense",
+          "quantity": 2
+        },
+        {
+          "cardId": "arctic_convoy",
+          "quantity": 3
+        },
+        {
+          "cardId": "lesser_of_two_evils",
+          "quantity": 3
+        },
+        {
+          "cardId": "bloody_sickle",
+          "quantity": 4
+        },
+        {
+          "cardId": "no_retreat",
+          "quantity": 4
+        },
+        {
+          "cardId": "surveil",
+          "quantity": 4
+        },
+        {
+          "cardId": "ijn_mikura",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
