@@ -2111,7 +2111,7 @@
       "allyFaction": "soviet",
       "description": "",
       "deckCode": "%%34|5C636Bp9qDqtrk;6HjYnIp4pu;5Zp8;aXpnpvqC",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-038-vertical-1797565994321.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2194,7 +2194,8 @@
           "cardId": "58th_infantry_regiment",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-038-vertical-1797565994321.png"
     }
   ]
 }
