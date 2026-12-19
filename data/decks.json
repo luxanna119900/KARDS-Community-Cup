@@ -3534,6 +3534,107 @@
       "cardListComplete": false,
       "isPlaceholder": true,
       "cards": []
+    },
+    {
+      "id": "deck-061",
+      "playerId": "player-02",
+      "name": "德波快攻",
+      "mainFaction": "germany",
+      "allyFaction": "poland",
+      "description": "",
+      "deckCode": "%%18|2Z303f3NE1lKs0tcu0xy;2Su5xqzd;4pE5xo;uxxpzi",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%18|2Z303f3NE1lKs0tcu0xy;2Su5xqzd;4pE5xo;uxxpzi",
+        "fetchedAt": "2026-12-19T13:12:20.673Z",
+        "importedAt": "2026-12-19T13:12:51.765Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "enigma",
+          "quantity": 1
+        },
+        {
+          "cardId": "fast_heinz",
+          "quantity": 1
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 1
+        },
+        {
+          "cardId": "158_nachschub",
+          "quantity": 1
+        },
+        {
+          "cardId": "panther_a_zimmerit",
+          "quantity": 1
+        },
+        {
+          "cardId": "rout",
+          "quantity": 1
+        },
+        {
+          "cardId": "danuta",
+          "quantity": 1
+        },
+        {
+          "cardId": "old_hares",
+          "quantity": 1
+        },
+        {
+          "cardId": "km_tirpitz",
+          "quantity": 1
+        },
+        {
+          "cardId": "36_kradschtzen",
+          "quantity": 1
+        },
+        {
+          "cardId": "blitzkrieg",
+          "quantity": 2
+        },
+        {
+          "cardId": "3rd_carpathian",
+          "quantity": 2
+        },
+        {
+          "cardId": "18_infantry_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "blue_legion",
+          "quantity": 2
+        },
+        {
+          "cardId": "panzer_35t",
+          "quantity": 3
+        },
+        {
+          "cardId": "28th_infantry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "panzer_ia",
+          "quantity": 3
+        },
+        {
+          "cardId": "sd_kfz_10_pak_38",
+          "quantity": 4
+        },
+        {
+          "cardId": "30_infantry_regiment",
+          "quantity": 4
+        },
+        {
+          "cardId": "anders_army",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
