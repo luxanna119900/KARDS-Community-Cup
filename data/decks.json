@@ -3505,10 +3505,11 @@
       "allyFaction": "finland",
       "description": "",
       "deckCode": "%%3a|5C5G5S5x636BDJimjjlfnPqDqtrktCx9znzv;7sE7jOx0x3ycyd;ma;y9",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-058-vertical-1797686450820.png",
       "cardListComplete": false,
       "isPlaceholder": true,
-      "cards": []
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-058-vertical-1797686450820.png"
     },
     {
       "id": "deck-059",
