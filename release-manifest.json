@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:21:39.465Z",
+  "generatedAt": "2026-12-19T05:22:41.929Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2660,12 +2660,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "61984fc8d6292253696479e4854b8fea5ef480485f4ffb15a7b43f887c69a5d6"
+      "sha256": "c29c1372d0a507e9146bbc7cf3124b3e106d0106e87be055277b9991606e5a90"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "b610fbc8e64425bc5ddbdc8fddf6e6e08197f0278433543c4828d8fb66815f37"
+      "sha256": "913cfe33dc847df67856a3afe444e76642c91748e07d579b9006c7b20676e89b"
     },
     {
       "path": "data/bracket.json",
@@ -2883,9 +2883,14 @@
       "sha256": "bdaf5286a8bcfea86acb83618ec819a25e7ab91cd97ceb777f6a61911a84a54c"
     },
     {
+      "path": "data/deck-cards/deck-048.json",
+      "bytes": 33,
+      "sha256": "762176eceb9dad091d011a208d4cd686b95f91f51084357d0ebf21237bf2d5ea"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 71670,
-      "sha256": "8dc4973f71468fa7e726bdde9dccb13448a715235d2aa3699a8c94ec4a40b418"
+      "bytes": 72059,
+      "sha256": "0685a88bcaf370558e18b70787b65832c4d9f3a964e412bd69e31c32dc96415d"
     },
     {
       "path": "data/players.json",
@@ -2900,7 +2905,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "0608dfcfb7b3aee8973a1f45224970bd3fea8d3b39730f08d8fad50c4289ad31"
+      "sha256": "1843fbad9baef4a8ac0290a80b1041bf8903bab24f9e04621e5e300f90a0968b"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3105,12 +3110,12 @@
     {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "2739b04cb0d7ac01e81f01dfb71e33df88022207a00c30855a1f9a4e8bd2386f"
+      "sha256": "e42fa8336ab2a91901c8fd584c4d6244e00024189fb8b2747b99b13f6b0c3efe"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "4f304951a18d5c86d7c8971bef4f0e5064d0985fbf6091f68564e4f393cf0cc2"
+      "sha256": "80bc199c1097ecd8da7a0a0b6721314dcebd507d93fdcbe73cc0fb791b1d3ed7"
     }
   ]
 }

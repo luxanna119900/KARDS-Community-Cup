@@ -2967,6 +2967,19 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-047-vertical-1797657671387.png"
+    },
+    {
+      "id": "deck-048",
+      "playerId": "player-07",
+      "name": "美澳快攻",
+      "mainFaction": "usa",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%5a|bEcYv7xAy4ytywzx;bIbqDHohxWy8;xc;bOdvvSxX",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": []
     }
   ]
 }
