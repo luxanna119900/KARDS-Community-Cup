@@ -3519,10 +3519,11 @@
       "allyFaction": "italy",
       "description": "",
       "deckCode": "%%47|8C8e8Y9a9bDZfrh3iPjWo5pkppqLqTrjt3vevfwqwyyX;7H85jMmToYth;fX;",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-056-vertical-1797681567774.png",
       "cardListComplete": true,
       "isPlaceholder": false,
-      "cards": []
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-056-vertical-1797681567774.png"
     }
   ]
 }
