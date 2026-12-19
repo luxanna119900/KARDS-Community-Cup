@@ -3482,6 +3482,19 @@
       "isPlaceholder": false,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-056-vertical-1797681567774.png"
+    },
+    {
+      "id": "deck-057",
+      "playerId": "player-02",
+      "name": "英澳流星",
+      "mainFaction": "britain",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%2a|0m191dDJeFgvoosQsTyJ;DRouqYsRwbycyd;1VDToxy9yH",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": []
     }
   ]
 }
