@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:23:16.320Z",
+  "generatedAt": "2026-12-19T05:23:45.716Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -1023,6 +1023,11 @@
       "sha256": "8adca29a2376777da8afd88a8b9d84bfbff638112c666f5fce281e3905c6cb38"
     },
     {
+      "path": "assets/img/kards/cards/home_guard.avif",
+      "bytes": 27336,
+      "sha256": "fa1d878f8ad46caaaf85141125c31cbac18caccf4d8b06f62a6408190c72e9c5"
+    },
+    {
       "path": "assets/img/kards/cards/honor_and_loyalty.avif",
       "bytes": 33890,
       "sha256": "34fce1c7448daab9292d8bfc59a3faf2c94b0d30094427b1ba2ababfebf7772f"
@@ -1373,6 +1378,11 @@
       "sha256": "daa20098f9620c77f93f47b61e170de9790e3a6f9e218cb1eada7ad4ac351f12"
     },
     {
+      "path": "assets/img/kards/cards/observer_corps.avif",
+      "bytes": 20708,
+      "sha256": "3b0fbd443bc3ca35f7bfd2be681d980cd38b0d5f1b8740d6545ba565330bd4e6"
+    },
+    {
       "path": "assets/img/kards/cards/old_hares.avif",
       "bytes": 51856,
       "sha256": "d9242fa8fc0cfd460e36cd6f3d0939cf7cfe08b4fb593c02e1b0524b4383ded8"
@@ -1496,6 +1506,11 @@
       "path": "assets/img/kards/cards/pontoon_bridge.avif",
       "bytes": 44221,
       "sha256": "9ba1ea9f29fbaaf7c3b8e6be04c836b33511ce5412f63c70317ac707de3892dc"
+    },
+    {
+      "path": "assets/img/kards/cards/pound.avif",
+      "bytes": 43035,
+      "sha256": "5edd616ae644ccc3a8f92beb102c12905ea458a62df8b05322662bf0df9541d0"
     },
     {
       "path": "assets/img/kards/cards/production_order.avif",
@@ -2690,12 +2705,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "ab31055e776095891bc7898c9713387232653f3cbb011030a690877a1feb7718"
+      "sha256": "be6770fe5cfab2bffaa27b43533a09b6f8e6f74d1a8d45f9d904d27b9cdf8f55"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "e52c1d05ec18a66f465d031257ac0a545af8e76c4f58978306fae4749fdf4a34"
+      "sha256": "98029329fa47b0679582398e3d3b51453b2647fd2a6c9c9d208bcc8371ae231a"
     },
     {
       "path": "data/bracket.json",
@@ -2704,8 +2719,8 @@
     },
     {
       "path": "data/cards.json",
-      "bytes": 1180675,
-      "sha256": "41eec385f4119a56e2b4ee2c2d1744b7861bdfc072bb2127ae8aef98f2885793"
+      "bytes": 1179901,
+      "sha256": "cbfd5140e7e5eb7f46aec660a65d163d609bc6681acbd759e8cfc5ab82f6cc2e"
     },
     {
       "path": "data/champion.json",
@@ -2918,9 +2933,14 @@
       "sha256": "762176eceb9dad091d011a208d4cd686b95f91f51084357d0ebf21237bf2d5ea"
     },
     {
+      "path": "data/deck-cards/deck-049.json",
+      "bytes": 7869,
+      "sha256": "acd2c38789fb5d5a0cb2f15db35e68b4ce78ba971bb2b8c49ac7d3b59d867b85"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 72159,
-      "sha256": "389ea18e84ba72e769e4472cb7f74d725b3c8ee842345a8e96dba9e30d7c9f48"
+      "bytes": 74186,
+      "sha256": "4c055044f6e0da0f6e953e35428a07abe6ba8d763a33e1b0c570ef85aeb5bc96"
     },
     {
       "path": "data/players.json",
@@ -2935,7 +2955,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "74fef62e47c2db7cc2c78869dd54ac30d9b58b089228a8ac69464b574177ed1d"
+      "sha256": "14a38fd6cb678d4f873b13b338ec1bbf2035161bf641c6c34af1a572b7e03243"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3150,12 +3170,12 @@
     {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "e2d90e796df37eb4a06f4e0813b02c05f631df4bd58000671849be94cb03ea0c"
+      "sha256": "060521dd08243f6a6f153226750650488a29986fbcd8d34faeb5fe46b5fe1e46"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "92a9edcbae7a84ab5654162680fcf2ec07c20639a44c64c24c4de0536c44b333"
+      "sha256": "50efc29e8ecfbaba5c9517c34dd5605b876a4d588fd9af0360e8de440e59f468"
     }
   ]
 }

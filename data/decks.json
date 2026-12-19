@@ -2981,6 +2981,95 @@
       "isPlaceholder": false,
       "cards": [],
       "overviewImageVertical": "images/decks/deck-048-vertical-1797657779284.png"
+    },
+    {
+      "id": "deck-049",
+      "playerId": "player-07",
+      "name": "未命名卡组",
+      "mainFaction": "britain",
+      "allyFaction": "japan",
+      "description": "",
+      "deckCode": "%%23|0m0o1B1m5Rw5;gYoupM;09hMjAvawc;p3sCtT",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%23|0m0o1B1m5Rw5;gYoupM;09hMjAvawc;p3sCtT",
+        "fetchedAt": "2026-12-19T05:22:49.734Z",
+        "importedAt": "2026-12-19T05:23:19.045Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "monty",
+          "quantity": 1
+        },
+        {
+          "cardId": "naval_power",
+          "quantity": 1
+        },
+        {
+          "cardId": "no_43_commando",
+          "quantity": 1
+        },
+        {
+          "cardId": "crusader_mk_ii",
+          "quantity": 1
+        },
+        {
+          "cardId": "imperial_strength",
+          "quantity": 1
+        },
+        {
+          "cardId": "national_service",
+          "quantity": 1
+        },
+        {
+          "cardId": "reorganize",
+          "quantity": 2
+        },
+        {
+          "cardId": "baker_street_irregulars",
+          "quantity": 2
+        },
+        {
+          "cardId": "kangaroo_transport",
+          "quantity": 2
+        },
+        {
+          "cardId": "cup_of_tea",
+          "quantity": 3
+        },
+        {
+          "cardId": "resourcefulness",
+          "quantity": 3
+        },
+        {
+          "cardId": "observer_corps",
+          "quantity": 3
+        },
+        {
+          "cardId": "pound",
+          "quantity": 3
+        },
+        {
+          "cardId": "home_guard",
+          "quantity": 3
+        },
+        {
+          "cardId": "grand_plans",
+          "quantity": 4
+        },
+        {
+          "cardId": "dilemma",
+          "quantity": 4
+        },
+        {
+          "cardId": "protected_convoy",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
