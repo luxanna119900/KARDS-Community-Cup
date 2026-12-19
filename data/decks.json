@@ -3495,6 +3495,19 @@
       "cardListComplete": false,
       "isPlaceholder": true,
       "cards": []
+    },
+    {
+      "id": "deck-058",
+      "playerId": "player-02",
+      "name": "日澳快攻",
+      "mainFaction": "japan",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%3a|5C5G5S5x636BDJimjjlfnPqDqtrktCx9znzv;7sE7jOx0x3ycyd;ma;y9",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": []
     }
   ]
 }
