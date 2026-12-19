@@ -2990,7 +2990,7 @@
       "allyFaction": "japan",
       "description": "",
       "deckCode": "%%23|0m0o1B1m5Rw5;gYoupM;09hMjAvawc;p3sCtT",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-049-vertical-1797657827138.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -3068,6 +3068,148 @@
         {
           "cardId": "protected_convoy",
           "quantity": 4
+        }
+      ],
+      "overviewImageVertical": "images/decks/deck-049-vertical-1797657827138.png"
+    },
+    {
+      "id": "deck-050",
+      "playerId": "player-07",
+      "name": "未命名卡组",
+      "mainFaction": "germany",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%15|2L2Q343k3n3N3O3Y4f4zbPeYFPgUianDnsoKq9qftgu0;bKggj1nwofoPvh;mI;",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%15|2L2Q343k3n3N3O3Y4f4zbPeYFPgUianDnsoKq9qftgu0;bKggj1nwofoPvh;mI;",
+        "fetchedAt": "2026-12-19T05:24:05.845Z",
+        "importedAt": "2026-12-19T05:24:18.141Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "km_admiral_hipper",
+          "quantity": 1
+        },
+        {
+          "cardId": "km_bismarck",
+          "quantity": 1
+        },
+        {
+          "cardId": "kriegsmarine",
+          "quantity": 1
+        },
+        {
+          "cardId": "exploit_the_gap",
+          "quantity": 1
+        },
+        {
+          "cardId": "root_out_the_enemy",
+          "quantity": 1
+        },
+        {
+          "cardId": "158_nachschub",
+          "quantity": 1
+        },
+        {
+          "cardId": "15_cm_autokanone",
+          "quantity": 1
+        },
+        {
+          "cardId": "komet",
+          "quantity": 1
+        },
+        {
+          "cardId": "me_262a_schwalbe",
+          "quantity": 1
+        },
+        {
+          "cardId": "leopold",
+          "quantity": 1
+        },
+        {
+          "cardId": "war_bonds",
+          "quantity": 1
+        },
+        {
+          "cardId": "reich_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "125_border_defense",
+          "quantity": 1
+        },
+        {
+          "cardId": "fw_190_jagdbomber",
+          "quantity": 1
+        },
+        {
+          "cardId": "heinkel_he_115",
+          "quantity": 1
+        },
+        {
+          "cardId": "alpenfestung",
+          "quantity": 1
+        },
+        {
+          "cardId": "panther_d",
+          "quantity": 1
+        },
+        {
+          "cardId": "shifting_attack",
+          "quantity": 1
+        },
+        {
+          "cardId": "crossfire",
+          "quantity": 1
+        },
+        {
+          "cardId": "maus",
+          "quantity": 1
+        },
+        {
+          "cardId": "capitulation",
+          "quantity": 1
+        },
+        {
+          "cardId": "km_tirpitz",
+          "quantity": 1
+        },
+        {
+          "cardId": "the_war_machine",
+          "quantity": 2
+        },
+        {
+          "cardId": "overcast",
+          "quantity": 2
+        },
+        {
+          "cardId": "in_hour_of_need",
+          "quantity": 2
+        },
+        {
+          "cardId": "20_panzergrenadier",
+          "quantity": 2
+        },
+        {
+          "cardId": "production_order",
+          "quantity": 2
+        },
+        {
+          "cardId": "blitz_doctrine",
+          "quantity": 2
+        },
+        {
+          "cardId": "henschel_hs_129",
+          "quantity": 2
+        },
+        {
+          "cardId": "asw_patrol",
+          "quantity": 3
         }
       ]
     }
