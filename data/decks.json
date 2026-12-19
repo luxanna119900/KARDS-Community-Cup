@@ -3518,10 +3518,11 @@
       "allyFaction": "usa",
       "description": "",
       "deckCode": "%%45|8C91papHpkpuqTrjvf;7HfrpKpmpsth;pApF;pnptpv",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-059-vertical-1797686247153.png",
       "cardListComplete": false,
       "isPlaceholder": true,
-      "cards": []
+      "cards": [],
+      "overviewImageVertical": "images/decks/deck-059-vertical-1797686247153.png"
     },
     {
       "id": "deck-060",

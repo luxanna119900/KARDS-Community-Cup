@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:14:47.966Z",
+  "generatedAt": "2026-12-19T13:17:47.996Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2855,12 +2855,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "b891474811935c2504c8911a6bc69e41f791fffb961c8ee8e0897fd3294a1cbc"
+      "sha256": "37736972c1f7ba9f3c0990316d916aa36d50655f61b96ccc186cdb9d6842d278"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "c1ddbbcddc429facb0c33cee9ecece798691bffe2c5eaec3d4c63964c404d128"
+      "sha256": "0f783f661706ef266a28a3fd0ecad49dbb563a419b6113f7fb29a9dd1a9598e6"
     },
     {
       "path": "data/bracket.json",
@@ -3129,8 +3129,8 @@
     },
     {
       "path": "data/decks.json",
-      "bytes": 87819,
-      "sha256": "72186adda648b8a2ac6ffab2b47347f667973f59bc6f9e69fc73a161b3df9904"
+      "bytes": 87919,
+      "sha256": "f4c32ff8c982bd744e7efcd2e4ae264c10311c092517cf9ebc14475f24f8f375"
     },
     {
       "path": "data/players.json",
@@ -3145,7 +3145,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "e3462e2c68ebc7c410c99169eeccd4dcd4df6f1413d626bab7e2c0474be4070b"
+      "sha256": "94cfd7af38dd9647a3a25b47658cdc26bd28a1ac9e6a271322140cfa0a2c5fae"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3403,14 +3403,19 @@
       "sha256": "e842a7a0717176a1b83b645f1d8ce6c099a4f3fcc2de878d72876e83b60fc750"
     },
     {
+      "path": "images/decks/deck-059-vertical-1797686247153.png",
+      "bytes": 1296198,
+      "sha256": "5a2441d85aa3960c9eed4889f4e7bb2dbe6f09aa053b4069105b69df4eafa456"
+    },
+    {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "46c9336a820cb9d219bf790e0a9cc7f138bf351866ad5d3bb0b5f88bfd63091e"
+      "sha256": "057ceb71ab16db061bf9c52ba65567b3f712711805bfd40ffa8c008adbc4070a"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "b7a297f6f966c15db4fd287c32f2c05e230fbab2946fc106e13ac6806590eaed"
+      "sha256": "187976ac07d74eecbe974715483390886feef29613d3bb54cfe442237ac59ebd"
     }
   ]
 }
