@@ -3315,7 +3315,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%36|5I6B6yDVE7hHrktC;EPnIt1tFtJtM;6x7lEQFLtQ;5Z",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-052-vertical-1797681256046.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -3406,7 +3406,8 @@
           "cardId": "expansion",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-052-vertical-1797681256046.png"
     }
   ]
 }
