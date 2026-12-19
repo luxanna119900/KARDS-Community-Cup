@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:56:18.476Z",
+  "generatedAt": "2026-12-19T11:59:00.604Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2830,12 +2830,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "a24124f55d79b5d1f8bf9d8ab5f12c74bd1cfa5fadb885ba9db44bf1b07407ef"
+      "sha256": "aa12dd1cfa5b53373253e773f1d2073ecd5baa840ed4920236601dbb1c54765b"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "941e7efedf7054f2b59f1e3560d6a046db6bd9f5ae1bc3b71749fc734ccab4bb"
+      "sha256": "183e0a7ea583c13400334ca4964cf320809606a5062149c42eb8411c4394f528"
     },
     {
       "path": "data/bracket.json",
@@ -3083,9 +3083,14 @@
       "sha256": "0806808979d3b73e2803f371a4624feb43da97fc8e587dc7648b4e1cbf0a7399"
     },
     {
+      "path": "data/deck-cards/deck-056.json",
+      "bytes": 33,
+      "sha256": "cb5ef63fa5ad83b50895541eb06f324713c9e411610baaa3ac8431307d7ae157"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 84453,
-      "sha256": "f1a195fc51f49d36f619ed38e2452978fb77560cee2bf3e737892f9a7e1bd8ce"
+      "bytes": 84857,
+      "sha256": "ea3834545942de4400f469577455c3e3a5722c36e4f93e26d5899191aa6f31b2"
     },
     {
       "path": "data/players.json",
@@ -3100,7 +3105,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "c71a1f961b7ab049f4e31f0ceec439d65576abf183b88b4e171ae411c3f33728"
+      "sha256": "fa4eb43bf291040cb96dbd1d42f0a34d4ff6e44e6c02a4930856e83191ccf6d7"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3340,12 +3345,12 @@
     {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "a62a0d92503441454031e6ed02aca12ea79ce36ce55ab05295ae905ce59521fa"
+      "sha256": "0a9eea761c1f619b8147d04e621f0ea2c145fbda15de90a9b50bd076a0646b11"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "b0b8a35fc6d84f8874c775d969b8c054fe9b195c6fc93ddf94c120fcea71b23f"
+      "sha256": "160b58c65cf0765c443f00cad6466b8ced4f76b363461030dc6f122b99b4879e"
     }
   ]
 }
