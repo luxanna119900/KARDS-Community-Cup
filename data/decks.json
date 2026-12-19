@@ -3521,6 +3521,19 @@
       "cardListComplete": false,
       "isPlaceholder": true,
       "cards": []
+    },
+    {
+      "id": "deck-060",
+      "playerId": "player-02",
+      "name": "美澳跳费",
+      "mainFaction": "usa",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%5a|bCbEbmcPcqDBdkEhEufGjvtYv6vYycyv;bPczEgEvofpDy7yd;y9;bK",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": []
     }
   ]
 }
