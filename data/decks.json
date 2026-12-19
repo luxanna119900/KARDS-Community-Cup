@@ -3508,6 +3508,19 @@
       "cardListComplete": false,
       "isPlaceholder": true,
       "cards": []
+    },
+    {
+      "id": "deck-059",
+      "playerId": "player-02",
+      "name": "苏美隐蔽",
+      "mainFaction": "soviet",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%45|8C91papHpkpuqTrjvf;7HfrpKpmpsth;pApF;pnptpv",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": false,
+      "isPlaceholder": true,
+      "cards": []
     }
   ]
 }
