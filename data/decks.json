@@ -2874,7 +2874,7 @@
       "allyFaction": "britain",
       "description": "",
       "deckCode": "%%32|6B6z7xeBlkrktCx1x3;6E6LnIpdzs;6x7e7ltG;DRqC",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-047-vertical-1797657671387.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -2965,7 +2965,8 @@
           "cardId": "58th_infantry_regiment",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-047-vertical-1797657671387.png"
     }
   ]
 }
