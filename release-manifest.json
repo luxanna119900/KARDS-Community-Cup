@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:24:35.148Z",
+  "generatedAt": "2026-12-19T05:25:16.227Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2740,12 +2740,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "7cd816bdcf6bf9aa17c41ea7afd341df37e2e3bffeb187e31d5fc622fb73193f"
+      "sha256": "0bae8ec050bc172b642b70063c82b589296a496789dcf98883a64a7237c0ab82"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "ce32525bc4b196aac139164672fa6c953c27c4d8771022748a28f056b44e5cc0"
+      "sha256": "e6d75337775caf23b9de4836cc8fcb8138743002b5af4ce42c7494e89c573221"
     },
     {
       "path": "data/bracket.json",
@@ -2979,8 +2979,8 @@
     },
     {
       "path": "data/decks.json",
-      "bytes": 77428,
-      "sha256": "bc92fceeea05cc2aa2b331aeecf3f6df58298810055916b4319d9218032a25f0"
+      "bytes": 77528,
+      "sha256": "133eb83bb7fab97fdcbb1c58a617bb7f88caaf64bc030bdb7f0376894c6dc376"
     },
     {
       "path": "data/players.json",
@@ -2995,7 +2995,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "efaadf732eac736f2d630825294735e12240134a772f73b541a8365bf95d482a"
+      "sha256": "feedb1c702c96080152742feeda76a9e5cdc36028dacdb669ca5639dc11536f0"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3213,14 +3213,19 @@
       "sha256": "f7d84ab700696eca0150e6037e1c4049640464e9aac662bd8081e83a27977250"
     },
     {
+      "path": "images/decks/deck-050-vertical-1797657899158.png",
+      "bytes": 1789874,
+      "sha256": "5cdc9a7769944a1124a8bd0c1c3a4385e07db6f3b9a0886d0b92836a95419f24"
+    },
+    {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "39b216bc002093a2a55b41f53b918f6ef8f2275d24fc69a774ba1ff6f7aa1743"
+      "sha256": "81a087503d8bdbf32de3db7cc699ab946be41948bc832834b2719b03622bec56"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "fbb93090e9862ba538697be8c686b6a2ebde8457e04ef2608d2780f2bdc8fe3a"
+      "sha256": "f5dc5b4c71697bdf197b0d2d9c2e9690fc3fab61088bfe6aacc9a36088767ef3"
     }
   ]
 }
