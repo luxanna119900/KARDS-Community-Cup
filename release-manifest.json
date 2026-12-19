@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:43:13.390Z",
+  "generatedAt": "2026-12-19T05:19:51.716Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2615,12 +2615,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "cae8011e6675fc8fd23e7080e9576fd64f8228feefc2fb13215ad0cbb5271e78"
+      "sha256": "149343fb1994423805ad9591f8f0ca325a37bea2569fc53347083d7ee9f59b9d"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "f0ef275c788255ab05d58710802b9848d11188bbd70fcaf8d967039ddbe173b8"
+      "sha256": "7af60a57bc18b65163c21f08b65322b2115e0fae602556799a68d6a01fce1301"
     },
     {
       "path": "data/bracket.json",
@@ -2833,9 +2833,14 @@
       "sha256": "6f5feb2323be7f41b2761e6a40981154ee72904f3512839d69d8ee71bb1c9e97"
     },
     {
+      "path": "data/deck-cards/deck-046.json",
+      "bytes": 33,
+      "sha256": "fdc7bce4a1e5e9e5a7cc8fdf1e053b261882f129c901ab3fb18b87936ebabb08"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 69545,
-      "sha256": "6ad21fd47c02e3066f6eaf5306b02b109f5438857d12086559fba49270cda11f"
+      "bytes": 69935,
+      "sha256": "4c5480445536f5c4486c98a7fa910f0548b5e8458fe17e2f8b2d4af4d1cd81c5"
     },
     {
       "path": "data/players.json",
@@ -2850,7 +2855,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "18ace5b5b7d0866d60d1344d1459010c08a42a435c41348b1887d96d3835989d"
+      "sha256": "5b2695e0edfb77e88cc13dbc2ef9bef6798369e99f8a015df6499ee9e9c773f3"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3050,12 +3055,12 @@
     {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "ad02c4f59dcfd6ba9a76824aa824d902f0da247dd74143b0d8b3332a7ca33656"
+      "sha256": "bd530340adb1e60f0aad517e7dca4a2861b5f5f3df61136852c4f5037894fb24"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "595cc81e847cdcdd99d9d78ca94c41e48efb5e5773cadba41e0707bbf06390e7"
+      "sha256": "ba02bdcc1feba18eff2a970b1a7c3aed5219426126941916b88d3262e2448918"
     }
   ]
 }

@@ -2874,6 +2874,19 @@
           "quantity": 4
         }
       ]
+    },
+    {
+      "id": "deck-046",
+      "playerId": "player-07",
+      "name": "苏联卡组 2",
+      "mainFaction": "soviet",
+      "allyFaction": "finland",
+      "description": "",
+      "deckCode": "%%4a|7K8jfxmpyazx;DGE0ETthvf;9m;8b8NxXy9z0",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "cards": []
     }
   ]
 }
