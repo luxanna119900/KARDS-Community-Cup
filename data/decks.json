@@ -2865,6 +2865,107 @@
       "cardListComplete": true,
       "isPlaceholder": false,
       "cards": []
+    },
+    {
+      "id": "deck-047",
+      "playerId": "player-07",
+      "name": "假装撤退",
+      "mainFaction": "japan",
+      "allyFaction": "britain",
+      "description": "",
+      "deckCode": "%%32|6B6z7xeBlkrktCx1x3;6E6LnIpdzs;6x7e7ltG;DRqC",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%32|6B6z7xeBlkrktCx1x3;6E6LnIpdzs;6x7e7ltG;DRqC",
+        "fetchedAt": "2026-12-19T05:20:24.142Z",
+        "importedAt": "2026-12-19T05:20:53.021Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "2nd_raiding_brigade",
+          "quantity": 1
+        },
+        {
+          "cardId": "1st_yokosuka",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki83",
+          "quantity": 1
+        },
+        {
+          "cardId": "feigned_retreat",
+          "quantity": 1
+        },
+        {
+          "cardId": "3rd_yokosuka",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki30_ann",
+          "quantity": 1
+        },
+        {
+          "cardId": "10th_recon",
+          "quantity": 1
+        },
+        {
+          "cardId": "211th_tokyo",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki61itei",
+          "quantity": 1
+        },
+        {
+          "cardId": "41st_bicycle_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "akita_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "type_94_tk_early",
+          "quantity": 2
+        },
+        {
+          "cardId": "51st_recon",
+          "quantity": 2
+        },
+        {
+          "cardId": "238th_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "15th_cavalry_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "type_94_tk",
+          "quantity": 3
+        },
+        {
+          "cardId": "type_93",
+          "quantity": 3
+        },
+        {
+          "cardId": "kyoto_regiment",
+          "quantity": 3
+        },
+        {
+          "cardId": "2nd_west_africa",
+          "quantity": 4
+        },
+        {
+          "cardId": "58th_infantry_regiment",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
