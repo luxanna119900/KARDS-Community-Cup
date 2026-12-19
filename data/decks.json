@@ -3421,6 +3421,95 @@
       "cardListComplete": true,
       "isPlaceholder": false,
       "cards": []
+    },
+    {
+      "id": "deck-055",
+      "playerId": "player-03",
+      "name": "吃操作吃手法吃思路的",
+      "mainFaction": "germany",
+      "allyFaction": "france",
+      "description": "",
+      "deckCode": "%%16|34i0u0wC;2l2Z3d3XgJhXoX;3feWq8;i3ljwj",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%16|34i0u0wC;2l2Z3d3XgJhXoX;3feWq8;i3ljwj",
+        "fetchedAt": "2026-12-19T11:55:30.461Z",
+        "importedAt": "2026-12-19T11:55:48.926Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "kriegsmarine",
+          "quantity": 1
+        },
+        {
+          "cardId": "ride_of_the_valkyries",
+          "quantity": 1
+        },
+        {
+          "cardId": "km_tirpitz",
+          "quantity": 1
+        },
+        {
+          "cardId": "front_and_homeland",
+          "quantity": 1
+        },
+        {
+          "cardId": "liberation",
+          "quantity": 2
+        },
+        {
+          "cardId": "enigma",
+          "quantity": 2
+        },
+        {
+          "cardId": "stranglehold",
+          "quantity": 2
+        },
+        {
+          "cardId": "arado_ar_196",
+          "quantity": 2
+        },
+        {
+          "cardId": "phoney_war",
+          "quantity": 2
+        },
+        {
+          "cardId": "cross_of_lorraine",
+          "quantity": 2
+        },
+        {
+          "cardId": "15_aufklrung",
+          "quantity": 2
+        },
+        {
+          "cardId": "suppression",
+          "quantity": 3
+        },
+        {
+          "cardId": "lightning_strike",
+          "quantity": 3
+        },
+        {
+          "cardId": "buzz_bomb",
+          "quantity": 3
+        },
+        {
+          "cardId": "propaganda",
+          "quantity": 4
+        },
+        {
+          "cardId": "scatter_tactics",
+          "quantity": 4
+        },
+        {
+          "cardId": "resistance_council",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
