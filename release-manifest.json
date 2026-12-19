@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:13:11.218Z",
+  "generatedAt": "2026-12-19T13:14:47.966Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2855,12 +2855,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "5c902ef17b91ba63b83d7b90570f031d2f60c78dd6547a34f88e8f1ba2928154"
+      "sha256": "b891474811935c2504c8911a6bc69e41f791fffb961c8ee8e0897fd3294a1cbc"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "8fe1c7d93239a85ec16b317a8945c1c1f6af079a0e4f988b19afa42d1607dd16"
+      "sha256": "c1ddbbcddc429facb0c33cee9ecece798691bffe2c5eaec3d4c63964c404d128"
     },
     {
       "path": "data/bracket.json",
@@ -3129,8 +3129,8 @@
     },
     {
       "path": "data/decks.json",
-      "bytes": 87719,
-      "sha256": "e2fb09cb6b9abd07f6ce751a69c09ebf67c008c293366ecd4ee09d5998f526f3"
+      "bytes": 87819,
+      "sha256": "72186adda648b8a2ac6ffab2b47347f667973f59bc6f9e69fc73a161b3df9904"
     },
     {
       "path": "data/players.json",
@@ -3145,7 +3145,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "f14f99af135391f1208517bb935bfa4a7f3504dc6d2d64ccb466377ce4e5d9de"
+      "sha256": "e3462e2c68ebc7c410c99169eeccd4dcd4df6f1413d626bab7e2c0474be4070b"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3398,14 +3398,19 @@
       "sha256": "59f28e5909d1f85d809b0d4d5a27dc9a6b73fe9bae6ab6d01518cf73405e496c"
     },
     {
+      "path": "images/decks/deck-057-vertical-1797686068683.png",
+      "bytes": 1449980,
+      "sha256": "e842a7a0717176a1b83b645f1d8ce6c099a4f3fcc2de878d72876e83b60fc750"
+    },
+    {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "5370772236f20a8b15d63077d282ebeb76ba2f00e493df43641f3099b5754398"
+      "sha256": "46c9336a820cb9d219bf790e0a9cc7f138bf351866ad5d3bb0b5f88bfd63091e"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "850d07637e1d1899b34494c5fa24d81a6a279716496d06cc03089e84e47649a3"
+      "sha256": "b7a297f6f966c15db4fd287c32f2c05e230fbab2946fc106e13ac6806590eaed"
     }
   ]
 }
