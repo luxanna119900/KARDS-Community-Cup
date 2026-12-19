@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:59:46.956Z",
+  "generatedAt": "2026-12-19T12:01:24.292Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -2830,12 +2830,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "4379f83487e62ec0709564f0b5f693b8c6921dc655efa5b93118599cfea9a5fc"
+      "sha256": "a14a5f1fb46caf4577ea796d3b750d73a78a40193a4d68c761ea81eb25b303d3"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "67f06b23c9a87e8d0e1354e5f59d44bfa573297cb56a296ba0d6d31a8080d470"
+      "sha256": "f0867be6b73b62730307a4cf253fc0e40603d2949dedaeb170efc38fb4ba7380"
     },
     {
       "path": "data/bracket.json",
@@ -3089,8 +3089,8 @@
     },
     {
       "path": "data/decks.json",
-      "bytes": 84957,
-      "sha256": "b0cb49f89a61fa2a4e731a8886103550c53920c8f2db75534189465f4e527e63"
+      "bytes": 85057,
+      "sha256": "e719fb0840bb154fb8d93660f26270696c80738f0a2f11fbd448eea412036933"
     },
     {
       "path": "data/players.json",
@@ -3105,7 +3105,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "fbc9d0b0f74cbe2cd24928a6069b5e47d47b0990f06a09bce1c738fbedead72c"
+      "sha256": "c94e1966158293fb6c7cbec5d3a052d45d992a1388e713432528b12ff5e3e011"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3343,6 +3343,11 @@
       "sha256": "d357610bb2492fa576f046b921c0f313b8d581bc78f7131b7f4ae3651fb6f9bf"
     },
     {
+      "path": "images/decks/deck-055-vertical-1797681667954.png",
+      "bytes": 1032796,
+      "sha256": "088868669e54e0c8a105ddce596a511c5691c6cc1801d84ee7ed64ab91567db3"
+    },
+    {
       "path": "images/decks/deck-056-vertical-1797681567774.png",
       "bytes": 1789468,
       "sha256": "59f28e5909d1f85d809b0d4d5a27dc9a6b73fe9bae6ab6d01518cf73405e496c"
@@ -3350,12 +3355,12 @@
     {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "ff44ab1c871306d95a49be46168eb5ded33f83879566b627c3769bb037307575"
+      "sha256": "4682f4d6ed586155bcafeaf1252017e58cb14141877c3803cbeb01537d7d5b81"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "53b3013a01cc686166f0a90cec018fc4bea4844f09c5e84d1a517166733c2d24"
+      "sha256": "2b6c56dc337228c9e1be149055f36622d7ba2fc94c10b054b9fabc71f4637f5b"
     }
   ]
 }

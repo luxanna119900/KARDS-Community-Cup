@@ -3430,7 +3430,7 @@
       "allyFaction": "france",
       "description": "",
       "deckCode": "%%16|34i0u0wC;2l2Z3d3XgJhXoX;3feWq8;i3ljwj",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-055-vertical-1797681667954.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -3509,7 +3509,8 @@
           "cardId": "resistance_council",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-055-vertical-1797681667954.png"
     },
     {
       "id": "deck-056",
