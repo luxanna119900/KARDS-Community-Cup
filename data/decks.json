@@ -133,28 +133,6 @@
       ]
     },
     {
-      "id": "deck-003",
-      "playerId": "player-02",
-      "name": "占位卡组 03",
-      "mainFaction": "britain",
-      "allyFaction": "poland",
-      "description": "占位卡组：卡组统计尚未提供，待管理员录入真实卡组思路与说明。",
-      "deckCode": "PLACEHOLDER-DECK-CODE-003",
-      "cardListComplete": false,
-      "isPlaceholder": true,
-      "cards": [
-        {
-          "cardId": "PLACEHOLDER-CARD-003-01",
-          "quantity": 1
-        },
-        {
-          "cardId": "PLACEHOLDER-CARD-003-02",
-          "quantity": 1
-        }
-      ],
-      "overviewImage": "assets/img/deck-placeholder.svg"
-    },
-    {
       "id": "deck-004",
       "playerId": "player-02",
       "name": "占位卡组 04",
