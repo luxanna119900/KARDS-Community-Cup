@@ -3439,7 +3439,7 @@
       "allyFaction": "usa",
       "description": "",
       "deckCode": "%%35|5t5x5y646BE7gLp9qDtCzn;5I5zbKEtjOpatKwXx3;FJFL;gg",
-      "overviewImage": "assets/img/deck-placeholder.svg",
+      "overviewImage": "images/decks/deck-065-vertical-1798040409284.png",
       "cardListComplete": true,
       "isPlaceholder": false,
       "source": {
@@ -3542,7 +3542,8 @@
           "cardId": "overcast",
           "quantity": 4
         }
-      ]
+      ],
+      "overviewImageVertical": "images/decks/deck-065-vertical-1798040409284.png"
     }
   ]
 }
