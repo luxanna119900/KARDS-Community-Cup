@@ -3560,6 +3560,103 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-063-vertical-1797954637817.png"
+    },
+    {
+      "id": "deck-064",
+      "playerId": "player-05",
+      "name": "未命名卡组",
+      "mainFaction": "japan",
+      "allyFaction": "poland",
+      "description": "",
+      "deckCode": "%%38|5C5E6yFHhHm6rk;5I7a7elknItF;5Z7lFLFX;FNzi",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%38|5C5E6yFHhHm6rk;5I7a7elknItF;5Z7lFLFX;FNzi",
+        "fetchedAt": "2026-12-23T15:32:52.609Z",
+        "importedAt": "2026-12-23T15:33:04.009Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "desperate_measures",
+          "quantity": 1
+        },
+        {
+          "cardId": "elusive_force",
+          "quantity": 1
+        },
+        {
+          "cardId": "1st_signal_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "road_to_rangoon",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki46_dinah_iii",
+          "quantity": 1
+        },
+        {
+          "cardId": "ijn_shinano",
+          "quantity": 1
+        },
+        {
+          "cardId": "ki30_ann",
+          "quantity": 1
+        },
+        {
+          "cardId": "for_the_emperor",
+          "quantity": 2
+        },
+        {
+          "cardId": "shibata_regiment",
+          "quantity": 2
+        },
+        {
+          "cardId": "type_94_tk",
+          "quantity": 2
+        },
+        {
+          "cardId": "3rd_yokosuka",
+          "quantity": 2
+        },
+        {
+          "cardId": "type_94_tk_early",
+          "quantity": 2
+        },
+        {
+          "cardId": "5th_sasebo_snlf",
+          "quantity": 2
+        },
+        {
+          "cardId": "expansion",
+          "quantity": 3
+        },
+        {
+          "cardId": "type_93",
+          "quantity": 3
+        },
+        {
+          "cardId": "final_attack",
+          "quantity": 3
+        },
+        {
+          "cardId": "28th_infantry_detachment",
+          "quantity": 3
+        },
+        {
+          "cardId": "abcd_encirclement",
+          "quantity": 4
+        },
+        {
+          "cardId": "anders_army",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }
