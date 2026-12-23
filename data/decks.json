@@ -3544,6 +3544,119 @@
         }
       ],
       "overviewImageVertical": "images/decks/deck-064-vertical-1798040094317.png"
+    },
+    {
+      "id": "deck-065",
+      "playerId": "player-08",
+      "name": "日本卡组",
+      "mainFaction": "japan",
+      "allyFaction": "usa",
+      "description": "",
+      "deckCode": "%%35|5t5x5y646BE7gLp9qDtCzn;5I5zbKEtjOpatKwXx3;FJFL;gg",
+      "overviewImage": "assets/img/deck-placeholder.svg",
+      "cardListComplete": true,
+      "isPlaceholder": false,
+      "source": {
+        "type": "code",
+        "deckCode": "%%35|5t5x5y646BE7gLp9qDtCzn;5I5zbKEtjOpatKwXx3;FJFL;gg",
+        "fetchedAt": "2026-12-23T15:35:20.123Z",
+        "importedAt": "2026-12-23T15:36:16.788Z",
+        "shareSlug": null
+      },
+      "cards": [
+        {
+          "cardId": "air_superiority",
+          "quantity": 1
+        },
+        {
+          "cardId": "bombing_raid",
+          "quantity": 1
+        },
+        {
+          "cardId": "burning_sun",
+          "quantity": 1
+        },
+        {
+          "cardId": "admiral_yamamoto",
+          "quantity": 1
+        },
+        {
+          "cardId": "2nd_raiding_brigade",
+          "quantity": 1
+        },
+        {
+          "cardId": "ferocious_assault",
+          "quantity": 1
+        },
+        {
+          "cardId": "bolster_the_ranks",
+          "quantity": 1
+        },
+        {
+          "cardId": "kurume_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "77th_regiment",
+          "quantity": 1
+        },
+        {
+          "cardId": "10th_recon",
+          "quantity": 1
+        },
+        {
+          "cardId": "imperial_research",
+          "quantity": 1
+        },
+        {
+          "cardId": "for_the_emperor",
+          "quantity": 2
+        },
+        {
+          "cardId": "burst_of_fire",
+          "quantity": 2
+        },
+        {
+          "cardId": "the_war_machine",
+          "quantity": 2
+        },
+        {
+          "cardId": "brotherhood_of_the_fbi",
+          "quantity": 2
+        },
+        {
+          "cardId": "southern_plan",
+          "quantity": 2
+        },
+        {
+          "cardId": "grumman_goose",
+          "quantity": 2
+        },
+        {
+          "cardId": "yokosuka_e14y",
+          "quantity": 2
+        },
+        {
+          "cardId": "overpower",
+          "quantity": 2
+        },
+        {
+          "cardId": "ki61itei",
+          "quantity": 2
+        },
+        {
+          "cardId": "battleship_row",
+          "quantity": 3
+        },
+        {
+          "cardId": "final_attack",
+          "quantity": 3
+        },
+        {
+          "cardId": "overcast",
+          "quantity": 4
+        }
+      ]
     }
   ]
 }

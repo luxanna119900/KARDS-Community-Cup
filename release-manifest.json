@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:35:13.446Z",
+  "generatedAt": "2026-12-23T15:36:36.836Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -543,6 +543,11 @@
       "sha256": "f09fa200900722323d2ad9f84d0d6fa07debb259f003f888451ea7d379d8318e"
     },
     {
+      "path": "assets/img/kards/cards/admiral_yamamoto.avif",
+      "bytes": 15975,
+      "sha256": "9409f1176b73f2fecbb58c080890cefad52ac6413bcbe829172d9dadcdb451bc"
+    },
+    {
       "path": "assets/img/kards/cards/afrika_korps.avif",
       "bytes": 37661,
       "sha256": "cf5734b2876bd77aa859bad2c89a070c3425d8f52c244c19e9f31ec0f31bc125"
@@ -551,6 +556,11 @@
       "path": "assets/img/kards/cards/air_corps_ferrying.avif",
       "bytes": 31604,
       "sha256": "b381e4786511bb3e6fd4457e52a7fef1a001c41824087abe50d8a530ca837ade"
+    },
+    {
+      "path": "assets/img/kards/cards/air_superiority.avif",
+      "bytes": 26224,
+      "sha256": "14e14de1d5598a0a8671cb663f12df83fce9ec2f166bc1931dd7393985181772"
     },
     {
       "path": "assets/img/kards/cards/akita_regiment.avif",
@@ -708,9 +718,19 @@
       "sha256": "8dd99f2b0f7c0311a6683dcdd8fbb7bf66123dd05a78298c63669916613ab1ff"
     },
     {
+      "path": "assets/img/kards/cards/brotherhood_of_the_fbi.avif",
+      "bytes": 35082,
+      "sha256": "516e904f5648a4a4f0d6ec09185d80d01226d4ba638f175bd97c6009985f8e72"
+    },
+    {
       "path": "assets/img/kards/cards/buffs.avif",
       "bytes": 33979,
       "sha256": "87001b11acb865ac1268502884d9cf16f9f8876bc9af238e8eb35ca890e13ca9"
+    },
+    {
+      "path": "assets/img/kards/cards/burning_sun.avif",
+      "bytes": 29812,
+      "sha256": "f82a25b6021c050d9adfd16876ec990898b3d22d394c19ff39f01afdfdbe943b"
     },
     {
       "path": "assets/img/kards/cards/burst_of_fire.avif",
@@ -2890,12 +2910,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "bf20ec635bf18fd17fb790ddcbdd052cf290c8ac841eabca001eff57728efbf0"
+      "sha256": "650deba4e5b8c71d167b15124c518c2b65161725b78973fc3aeb37b8be889913"
     },
     {
       "path": "champion.html",
       "bytes": 7205,
-      "sha256": "28fd43bbceb0d11a49b1a2d246310293afc58b48a034144bf9b68772a8d3ed26"
+      "sha256": "4a3637434f1ef9235c21d86e923297d9bfd21dc0300bf09869d4a80660935fce"
     },
     {
       "path": "data/bracket.json",
@@ -2904,8 +2924,8 @@
     },
     {
       "path": "data/cards.json",
-      "bytes": 1176891,
-      "sha256": "eb6b7d342219c7d816f062c683d81fc2b8436a08651c70073df1d268c58894a3"
+      "bytes": 1176547,
+      "sha256": "3303a82fe9139565a5fd83a292aa441a653d26a4e77f75e5e4852e86102e482d"
     },
     {
       "path": "data/champion.json",
@@ -3163,9 +3183,14 @@
       "sha256": "98409d08472e399b1231587cd775c016f08a215e8174a0b49c4aeb9145381013"
     },
     {
+      "path": "data/deck-cards/deck-065.json",
+      "bytes": 10743,
+      "sha256": "59288708379535112643d77d39ba2ba4f5f06b7487cb0c6807b0d6623c29463e"
+    },
+    {
       "path": "data/decks.json",
-      "bytes": 86135,
-      "sha256": "1bcc0680d872419b7c56c3439022e270e7d0bdfdb7e8d78b7f87d86a01326a3e"
+      "bytes": 88694,
+      "sha256": "ecc6ecb15c9d04c6eb0525f8d604f91f402ac20de5e887a6b0e3e1d9ad8ef87d"
     },
     {
       "path": "data/players.json",
@@ -3180,7 +3205,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "c735486fc4292c3eced9517eb82e51453bb35d9d414ee41b4f660b6c4c047f4c"
+      "sha256": "3afa727dabada3abe0c051927ee302aaf53847d8794ba418b75beca4cdb40235"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3475,12 +3500,12 @@
     {
       "path": "index.html",
       "bytes": 11653,
-      "sha256": "ba15276a54aa686a20f56df1979fc2fcaa6357cbbada84f505f570bf73a176aa"
+      "sha256": "bf7a3695ebb1e698d72f7d089093d668b0589266703d060044faca78ea5edf77"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "bbaf8630841a7bbe7d63e55354ebac24ba41e71397f25ddfa56e6370073c251f"
+      "sha256": "92c0c69da2777104cac55f25969a78c113dca6ae7b943d61ea76ce73e2099c84"
     }
   ]
 }
