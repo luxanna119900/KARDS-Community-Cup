@@ -418,3 +418,25 @@ ul, ol { padding: 0; list-style: none; }
 .v2-champion__copy h2 { margin: 4px 0 8px; font-family: var(--font-display); font-size: clamp(1.5rem, 3.2vw, 2.4rem); color: var(--v2-paper); }
 .v2-champion__copy p:not(.v2-eyebrow) { margin: 0 0 16px; max-width: 680px; color: var(--v2-text-2); font-size: 14px; }
 @media (max-width: 700px) { .v2-champion__inner { align-items: flex-start; flex-direction: column; gap: 14px; } .v2-champion__art { flex-basis: auto; } .v2-champion__art img { width: 96px; } }
+
+/* 2.4 site-wide champion celebration theme */
+body.champion-celebration {
+  background:
+    radial-gradient(900px 560px at 78% 8%, rgba(199,163,95,.20), transparent 68%),
+    radial-gradient(700px 500px at 8% 34%, rgba(169,75,60,.14), transparent 72%),
+    url("../img/champion/victory-backdrop.svg") center top / cover no-repeat fixed,
+    linear-gradient(180deg, #080b08 0%, #0d120c 48%, #070a08 100%);
+}
+.v2-champion-banner {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(232,202,146,.35);
+  background:
+    linear-gradient(90deg, rgba(65,42,13,.9), rgba(24,37,26,.9) 48%, rgba(65,42,13,.9)),
+    url("../img/champion/victory-backdrop.svg") center / cover no-repeat;
+}
+.v2-champion-banner__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 11px 0; }
+.v2-champion-banner__text { display: flex; align-items: center; gap: 10px; min-width: 0; color: #f5dfae; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; }
+.v2-champion-banner__text img { width: 24px; height: 24px; flex: none; }
+.v2-champion-banner__link { color: #f0d18e; font-size: 12px; text-decoration: none; white-space: nowrap; border-bottom: 1px solid rgba(232,202,146,.45); }
+@media (max-width: 620px) { .v2-champion-banner__inner { align-items: flex-start; } .v2-champion-banner__text { font-size: 10px; } }
