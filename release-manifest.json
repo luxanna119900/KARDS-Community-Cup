@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:40:29.184Z",
+  "generatedAt": "2026-12-26T09:22:06.457Z",
   "builder": "tools/admin/lib/release.js",
   "whitelist": [
     "index.html",
@@ -34,8 +34,8 @@
     },
     {
       "path": "assets/css/champion.css",
-      "bytes": 4961,
-      "sha256": "db9f49e337c7b178147649b60f380a317e08bcf68785857dbcc0dd5eaa5d166e"
+      "bytes": 7087,
+      "sha256": "19a058da2f191a2a0efae3f085abd3524e8e62ff9dcf558ea4fa141dc11a5112"
     },
     {
       "path": "assets/css/home-v2.css",
@@ -71,6 +71,11 @@
       "path": "assets/img/champion/medal.svg",
       "bytes": 804,
       "sha256": "85c13408592fbcd859ca251690e90b1599494a395b3d567bfa6c312c8daa556a"
+    },
+    {
+      "path": "assets/img/champion/victory-backdrop.svg",
+      "bytes": 2392,
+      "sha256": "24986820671378ed4fb0a96eeacacd14082d72e48f5b7821d9e6a4d8abdb771c"
     },
     {
       "path": "assets/img/deck-placeholder.svg",
@@ -2910,12 +2915,12 @@
     {
       "path": "bracket.html",
       "bytes": 9061,
-      "sha256": "7f5870dbf4b4c8d178635438beba4f9b23fb9813fd2cd8e124d24dd7de16bc3f"
+      "sha256": "6f8383ec7b10617ee83251c63d4ef8319dc2c900561537d8a0082f31ead92581"
     },
     {
       "path": "champion.html",
-      "bytes": 7205,
-      "sha256": "a47106863b875f00c5c632a2c389a73789c9acec34034a261af925274efb05a1"
+      "bytes": 7226,
+      "sha256": "5a68c10e8c33dcb3de0a879b983d4737255a080dbe57c7ac7857b3dcff350c4f"
     },
     {
       "path": "data/bracket.json",
@@ -2929,8 +2934,8 @@
     },
     {
       "path": "data/champion.json",
-      "bytes": 258,
-      "sha256": "b9e0a102e6ecb54c8d44c58dd1c40c1943892a45ead415c010426611bbcf1e2c"
+      "bytes": 651,
+      "sha256": "b844fbee99002e461e162ffe05cf05611f10ef2d93498dad699520885a706f20"
     },
     {
       "path": "data/deck-cards/deck-001.json",
@@ -3200,7 +3205,7 @@
     {
       "path": "deck.html",
       "bytes": 7297,
-      "sha256": "a141c6a949d86d1ef89ec191dc70000960709ade1f4fa0132dcf2b6a955cf9b7"
+      "sha256": "c026c90adb9a16eba2bb1a73a85faa0bdea72610546c3e675c8c139b9fc2136f"
     },
     {
       "path": "images/decks/.gitkeep",
@@ -3218,9 +3223,9 @@
       "sha256": "deaa2984b5b16697770991a9c318c80b7558d132a0b8e5bb293238a88b9e6455"
     },
     {
-      "path": "images/decks/deck-006-vertical-1797408376593.png",
-      "bytes": 1344942,
-      "sha256": "d5a17adae8959268ff2e6fb49266083c3d493276038efd354ae6f7e9781055ce"
+      "path": "images/decks/deck-006-vertical-1797408376593.webp",
+      "bytes": 51488,
+      "sha256": "499c453415a4aad68dee6fec4431ff4e64cc7d5df968b74865664df6d11fbd7a"
     },
     {
       "path": "images/decks/deck-013-poster.webp",
@@ -3268,244 +3273,244 @@
       "sha256": "1bf305f4a151efd41a7f7af7015aac5439a40ec8cf7cc09941d687913659bcf2"
     },
     {
-      "path": "images/decks/deck-021-vertical-1797408495127.png",
-      "bytes": 896032,
-      "sha256": "3a897781082b4e59fde194e7eaafbbfe9ce904dcf269672926c80fc57d01a606"
+      "path": "images/decks/deck-021-vertical-1797408495127.webp",
+      "bytes": 36022,
+      "sha256": "0defa577d78fbd28d78c1d000e8b03355df7c8a8c1fbeab3a37f861d985d6396"
     },
     {
-      "path": "images/decks/deck-021-vertical-1797408539731.png",
-      "bytes": 896032,
-      "sha256": "3a897781082b4e59fde194e7eaafbbfe9ce904dcf269672926c80fc57d01a606"
+      "path": "images/decks/deck-021-vertical-1797408539731.webp",
+      "bytes": 36022,
+      "sha256": "0defa577d78fbd28d78c1d000e8b03355df7c8a8c1fbeab3a37f861d985d6396"
     },
     {
-      "path": "images/decks/deck-022-vertical-1797408758842.png",
-      "bytes": 1368257,
-      "sha256": "e999f3a2d8f00d1b381361642eb94c2515328aef1c19012124bd0f0746bfb51a"
+      "path": "images/decks/deck-022-vertical-1797408758842.webp",
+      "bytes": 50796,
+      "sha256": "c51118437a92ee6ea6c9d16a903e7a6daeb103409a6426b56f63ba173867cce2"
     },
     {
-      "path": "images/decks/deck-023-horizontal-1797408811266.jpeg",
-      "bytes": 3502588,
-      "sha256": "3b95744aef2ba1027cd35e2eb2e22b8eaf506100bf29fcf0b191a69faa2ff21b"
+      "path": "images/decks/deck-023-horizontal-1797408811266.webp",
+      "bytes": 88354,
+      "sha256": "97d4ae99b5c8ef6a38538044e9e9a5004482aa98f0389c68616bec417a5f80d3"
     },
     {
-      "path": "images/decks/deck-023-vertical-1797408825191.png",
-      "bytes": 892156,
-      "sha256": "ffb8e8e82f6d9c4cc80036cf871d1add7a6a53bd1fb240b4cfe44187b685694f"
+      "path": "images/decks/deck-023-vertical-1797408825191.webp",
+      "bytes": 34040,
+      "sha256": "ef1db8aa4593cc5a10f92f2a0363a6a0443f4a6c66029294c1b8ad600466513f"
     },
     {
-      "path": "images/decks/deck-024-vertical-1797408972045.png",
-      "bytes": 857617,
-      "sha256": "cea9116f549f4a756249954ea78269f298d7f5f2425d3ef7d3fa88629fce1cf7"
+      "path": "images/decks/deck-024-vertical-1797408972045.webp",
+      "bytes": 33546,
+      "sha256": "655f53df74a8a4327000d689886c6bc768e485b64191e1c5b37dd268403e22ba"
     },
     {
-      "path": "images/decks/deck-025-vertical-1797501681754.png",
-      "bytes": 1446614,
-      "sha256": "5e9fbebabac508848410da32fb0d7d669f45b98ea2932233737099a31ff23ea0"
+      "path": "images/decks/deck-025-vertical-1797501681754.webp",
+      "bytes": 54278,
+      "sha256": "4d2f1f89ebbdf0282f8c2d882fc501e76bb7e08c08bf4350e28079a57a2c67de"
     },
     {
-      "path": "images/decks/deck-026-vertical-1797501775312.png",
-      "bytes": 1066341,
-      "sha256": "02063a9055505816d2edbea096f0580f664faa4fb7b371e89128e5ecfa77ef2b"
+      "path": "images/decks/deck-026-vertical-1797501775312.webp",
+      "bytes": 40090,
+      "sha256": "82e522e31a5a1aae1ce0548b1ae3b3dc3b96637c3c214d90bc23a7208afc2dd9"
     },
     {
-      "path": "images/decks/deck-027-vertical-1797501876834.png",
-      "bytes": 1478902,
-      "sha256": "9e24fb2575106a7e2fd2c6e89a399dbb5ffbcb5ab33b9e6d652a427c4d1d506c"
+      "path": "images/decks/deck-027-vertical-1797501876834.webp",
+      "bytes": 55176,
+      "sha256": "63898ba4e3a23e9e2dc95bc00234430874aa14714ecbc7a71476312fc8703f9d"
     },
     {
-      "path": "images/decks/deck-029-vertical-1797502148876.png",
-      "bytes": 1092720,
-      "sha256": "7b3899524234c9bdf8610146036d113a73e11f4b483472ec8f6d183c8337ecdc"
+      "path": "images/decks/deck-029-vertical-1797502148876.webp",
+      "bytes": 41284,
+      "sha256": "c6271b453920ccfbfb444a14534d708b23c860459c5231a0e2d47c29c5bf8c83"
     },
     {
-      "path": "images/decks/deck-030-vertical-1797502282916.png",
-      "bytes": 1813286,
-      "sha256": "314c17dcb70eb57d77756da6cac5e8c3904271e77469e5e546de9b1db0480c36"
+      "path": "images/decks/deck-030-vertical-1797502282916.webp",
+      "bytes": 71214,
+      "sha256": "d4dc5db10fc9b401f25d26c45885e08e5642c7fc1a126f1e378c300bafa47cf4"
     },
     {
-      "path": "images/decks/deck-031-vertical-1797502361602.png",
-      "bytes": 1258772,
-      "sha256": "7c80ccc9160ce9f51d5e2863a392fd6c4abb6b4a12864169ee521c2996311380"
+      "path": "images/decks/deck-031-vertical-1797502361602.webp",
+      "bytes": 47882,
+      "sha256": "b7285856eeb1c05b5ad5e9d8a8d1bb80f83175d4905e427d444dd4ad5f35c141"
     },
     {
-      "path": "images/decks/deck-032-vertical-1797502449755.png",
-      "bytes": 1931310,
-      "sha256": "27284788f9fd4da5c41e720d450d1bacd372d0c48ceec9cde3e763e74e5d47dc"
+      "path": "images/decks/deck-032-vertical-1797502449755.webp",
+      "bytes": 72940,
+      "sha256": "01e72f3315f5d859fc08282452e107dff466fa71720f24539116ab81aa6082e3"
     },
     {
-      "path": "images/decks/deck-033-vertical-1797502510365.png",
-      "bytes": 842541,
-      "sha256": "e2299068d532991b84cb93072de74da44f896167675265fb2f44c8223745dd0c"
+      "path": "images/decks/deck-033-vertical-1797502510365.webp",
+      "bytes": 32744,
+      "sha256": "9b5c3a7fdbad62acb19a34bf20b2056ccaa2a49324952ef82b19f04d86f6101c"
     },
     {
-      "path": "images/decks/deck-034-vertical-1797502590613.png",
-      "bytes": 1376212,
-      "sha256": "602304f5ef078a8df05665ea5d377a0e4d98d6c7d5dbff43e54128db8ea28142"
+      "path": "images/decks/deck-034-vertical-1797502590613.webp",
+      "bytes": 48752,
+      "sha256": "f72464c2a265f1e79fe4a639e927c813e1d8bc5f685a3e89e04877575583d78a"
     },
     {
-      "path": "images/decks/deck-035-vertical-1797565781941.png",
-      "bytes": 1469331,
-      "sha256": "afb278e57dbae200ea7fbf29c3d117a370b2fd8dd95565bf99868c3ffefc5c8a"
+      "path": "images/decks/deck-035-vertical-1797565781941.webp",
+      "bytes": 56012,
+      "sha256": "6d28355e7390000603d693e659bdf4f49f29b80acecb5de776d1ff97526f9c8b"
     },
     {
-      "path": "images/decks/deck-036-vertical-1797565856921.png",
-      "bytes": 1332668,
-      "sha256": "fd4a4a3af515ea965531974efd93bd272e7092be8e2c908e90f1878d2b1ad151"
+      "path": "images/decks/deck-036-vertical-1797565856921.webp",
+      "bytes": 48790,
+      "sha256": "284adda1aa83c4fa1eb3cc710827897834fa7db7ed3b5ff54ea719ab996185a5"
     },
     {
-      "path": "images/decks/deck-037-vertical-1797565931560.png",
-      "bytes": 1071147,
-      "sha256": "3974ffd5a1ded52f8f366230adb31ab4ff01bd7ba9a4446c5610647c33c4e798"
+      "path": "images/decks/deck-037-vertical-1797565931560.webp",
+      "bytes": 40216,
+      "sha256": "144a4601d264f42a5621f6e20b60b2ba1e4cc02eb3263b4a182fdad3067ec5c5"
     },
     {
-      "path": "images/decks/deck-038-vertical-1797565994321.png",
-      "bytes": 1166145,
-      "sha256": "6dd926dd97a3f1f3895a23323854981846eb5862fb26ccf75c47cc683d7679c3"
+      "path": "images/decks/deck-038-vertical-1797565994321.webp",
+      "bytes": 45276,
+      "sha256": "bae8a6f5449387ea900294fff56dd4a2489a5c8359e431911eaf018ceadd958f"
     },
     {
-      "path": "images/decks/deck-039-vertical-1797566066423.png",
-      "bytes": 1834150,
-      "sha256": "e4f624cafb724f6a7473576544acd2f039ce9ec6df3a29da9889f9ee101f4b89"
+      "path": "images/decks/deck-039-vertical-1797566066423.webp",
+      "bytes": 72220,
+      "sha256": "2d2ce6a01ff4e29aca88d66cd557fab2e4042790db4e92cf68ee3ae8bfb42881"
     },
     {
-      "path": "images/decks/deck-040-vertical-1797566430772.png",
-      "bytes": 1084063,
-      "sha256": "1fd8ab2eb881e5d938d8988d14add6f313e827e976f0a1d515b6535ba2e376d2"
+      "path": "images/decks/deck-040-vertical-1797566430772.webp",
+      "bytes": 41492,
+      "sha256": "844acaf00ad64f86d007dbc2f8f8bd3cec9c969bdf2a243510c0423ed30609f6"
     },
     {
-      "path": "images/decks/deck-041-vertical-1797566534397.png",
-      "bytes": 1291126,
-      "sha256": "be11995d97fc03403f0330fa23353dd254a88aa326a9359162d422efb92b9859"
+      "path": "images/decks/deck-041-vertical-1797566534397.webp",
+      "bytes": 47786,
+      "sha256": "7aef457664deda6fe0c4a056c65c3ef84db9a3d5d3b418d3e725389319a4e178"
     },
     {
-      "path": "images/decks/deck-042-vertical-1797566591025.png",
-      "bytes": 1426927,
-      "sha256": "580f4a80a1d75698e9c7fd3b2c8c52a59263980c5f763039588d9a85101f2690"
+      "path": "images/decks/deck-042-vertical-1797566591025.webp",
+      "bytes": 52708,
+      "sha256": "77d62760f55224b69847858a97eab00fbf61b32d5369361e08eee9e0eb595c7d"
     },
     {
-      "path": "images/decks/deck-043-vertical-1797566651150.png",
-      "bytes": 1718252,
-      "sha256": "30b31fc2c8c83afac0495aad096d7525e48922a9611adc96e36efab91bae9996"
+      "path": "images/decks/deck-043-vertical-1797566651150.webp",
+      "bytes": 69190,
+      "sha256": "14b82fc47302f40c21599cf985346c1a42e35432b2a92df2b934215ecf299dbd"
     },
     {
-      "path": "images/decks/deck-044-vertical-1797566786590.png",
-      "bytes": 1142988,
-      "sha256": "a0514de1972f92cd29e461841b30b442fdb70b42480cc54dc2c5db878ac26097"
+      "path": "images/decks/deck-044-vertical-1797566786590.webp",
+      "bytes": 41608,
+      "sha256": "c433d5906e7ac9901e227217fc40bdbf5b76e8c9e4f26473195e9d2898da0de7"
     },
     {
-      "path": "images/decks/deck-045-horizontal-1797586945073.jpeg",
-      "bytes": 3476206,
-      "sha256": "d96b257371f4760a0118e6565e359befd32729d90fcd0ce128c73566778a34e0"
+      "path": "images/decks/deck-045-horizontal-1797586945073.webp",
+      "bytes": 88408,
+      "sha256": "cc15d843bbf7bf6f5cb1e9fde01f0987a3e7266f8678ab37e2fbb9fe195ad7cb"
     },
     {
-      "path": "images/decks/deck-046-vertical-1797657777628.png",
-      "bytes": 1089992,
-      "sha256": "38b790ba7478d41a81f77669cf5e69ef5f2ff9f5ff38907c3182313d444369bb"
+      "path": "images/decks/deck-046-vertical-1797657777628.webp",
+      "bytes": 41616,
+      "sha256": "9fd44cf5c0e4ab74c8586cd9c93a663dd7727f01f1c9261295f13a2711abeec9"
     },
     {
-      "path": "images/decks/deck-046-vertical-1797658135474.png",
-      "bytes": 1089992,
-      "sha256": "38b790ba7478d41a81f77669cf5e69ef5f2ff9f5ff38907c3182313d444369bb"
+      "path": "images/decks/deck-046-vertical-1797658135474.webp",
+      "bytes": 41616,
+      "sha256": "9fd44cf5c0e4ab74c8586cd9c93a663dd7727f01f1c9261295f13a2711abeec9"
     },
     {
-      "path": "images/decks/deck-047-vertical-1797657671387.png",
-      "bytes": 1310070,
-      "sha256": "159e5c22f198e7cbe403ab74ef12908f4fffcf6b7bfe1c3734e0f41db7702d52"
+      "path": "images/decks/deck-047-vertical-1797657671387.webp",
+      "bytes": 51780,
+      "sha256": "37231a8b8c39a4b785952b81c76e1d85e890d2ca845a635722f8880b99fd9c21"
     },
     {
-      "path": "images/decks/deck-048-vertical-1797657779284.png",
-      "bytes": 1209930,
-      "sha256": "1cc39a15afffc9c3bbd86bcd84541397146f31faa48a1d16ec249705f8cd480f"
+      "path": "images/decks/deck-048-vertical-1797657779284.webp",
+      "bytes": 42694,
+      "sha256": "1da154ca0bae5ad57584f39ae61e4aa90f65143947d80489fe400d40f68b317c"
     },
     {
-      "path": "images/decks/deck-049-vertical-1797657827138.png",
-      "bytes": 1089819,
-      "sha256": "f7d84ab700696eca0150e6037e1c4049640464e9aac662bd8081e83a27977250"
+      "path": "images/decks/deck-049-vertical-1797657827138.webp",
+      "bytes": 41582,
+      "sha256": "fdd3bd859e304d4a40b2b6c4896838a1ea409a8b4443ab4516d6565486cc01e2"
     },
     {
-      "path": "images/decks/deck-050-vertical-1797657899158.png",
-      "bytes": 1789874,
-      "sha256": "5cdc9a7769944a1124a8bd0c1c3a4385e07db6f3b9a0886d0b92836a95419f24"
+      "path": "images/decks/deck-050-vertical-1797657899158.webp",
+      "bytes": 66120,
+      "sha256": "440881f42e38c0115a0af602c5b0d29ae6610c3a8c9a681caf119d7ea3c1603f"
     },
     {
-      "path": "images/decks/deck-051-vertical-1797681122647.png",
-      "bytes": 1487451,
-      "sha256": "389f5fa0747375445299595745a3be7399bafabd1df94f14807b459d11aab6fd"
+      "path": "images/decks/deck-051-vertical-1797681122647.webp",
+      "bytes": 55930,
+      "sha256": "475b862c2634ea4afc60941870aa49d14d895af1a52d2a9a13bcf8fd47004751"
     },
     {
-      "path": "images/decks/deck-052-vertical-1797681256046.png",
-      "bytes": 1283495,
-      "sha256": "d357610bb2492fa576f046b921c0f313b8d581bc78f7131b7f4ae3651fb6f9bf"
+      "path": "images/decks/deck-052-vertical-1797681256046.webp",
+      "bytes": 48700,
+      "sha256": "f24126d32defb7b2fc99b0f5f99d1d0c381af94839d809cb3421b2587836478e"
     },
     {
-      "path": "images/decks/deck-054-vertical-1797681731507.png",
-      "bytes": 1817433,
-      "sha256": "f44ebc5090d8d1e4df642a102353d488c39fb032758f5e6bc0a256505645c347"
+      "path": "images/decks/deck-054-vertical-1797681731507.webp",
+      "bytes": 64314,
+      "sha256": "a5095d48f429d45786302a4c6bc20dffd3150a09ecd7cd6c690cffe32b357357"
     },
     {
-      "path": "images/decks/deck-055-vertical-1797681667954.png",
-      "bytes": 1032796,
-      "sha256": "088868669e54e0c8a105ddce596a511c5691c6cc1801d84ee7ed64ab91567db3"
+      "path": "images/decks/deck-055-vertical-1797681667954.webp",
+      "bytes": 39034,
+      "sha256": "8c3e9324cb66b8f295890e3d28e14a745d9de2d9bc28f754aee1c13bbef14396"
     },
     {
-      "path": "images/decks/deck-056-vertical-1797681567774.png",
-      "bytes": 1789468,
-      "sha256": "59f28e5909d1f85d809b0d4d5a27dc9a6b73fe9bae6ab6d01518cf73405e496c"
+      "path": "images/decks/deck-056-vertical-1797681567774.webp",
+      "bytes": 70040,
+      "sha256": "9a28c829771ca9c6111dbb8669727a0aee2db1c0a83da1c0555f660252da918e"
     },
     {
-      "path": "images/decks/deck-057-vertical-1797686068683.png",
-      "bytes": 1449980,
-      "sha256": "e842a7a0717176a1b83b645f1d8ce6c099a4f3fcc2de878d72876e83b60fc750"
+      "path": "images/decks/deck-057-vertical-1797686068683.webp",
+      "bytes": 56156,
+      "sha256": "a7483ac06231870dc05fbeb5a7bfefa84c43f4ecf53092f40a05aa06c523fb45"
     },
     {
-      "path": "images/decks/deck-058-vertical-1797686450820.png",
-      "bytes": 1714906,
-      "sha256": "53125da997f24fa4b58fcda7a5fa356cbd52804231e869a8bdebab47ed6f6f31"
+      "path": "images/decks/deck-058-vertical-1797686450820.webp",
+      "bytes": 62220,
+      "sha256": "a001cd6964ab6da5f63488d12c07efbef7989830980c4ab7def8933c47f15501"
     },
     {
-      "path": "images/decks/deck-059-vertical-1797686247153.png",
-      "bytes": 1296198,
-      "sha256": "5a2441d85aa3960c9eed4889f4e7bb2dbe6f09aa053b4069105b69df4eafa456"
+      "path": "images/decks/deck-059-vertical-1797686247153.webp",
+      "bytes": 53896,
+      "sha256": "5e415376792e128912d7d1a9d2e266c9abb3d7c0d85c223ea91506149dc53dce"
     },
     {
-      "path": "images/decks/deck-060-vertical-1797686312231.png",
-      "bytes": 1646219,
-      "sha256": "1de845a561db216b38571bd53b5c6edabe4ff1c3acf0be1040e735e779f3d178"
+      "path": "images/decks/deck-060-vertical-1797686312231.webp",
+      "bytes": 59386,
+      "sha256": "5c352f2af5837088f0364b25a8c4b176a117090a500f39f0ee1de30f7123f5ca"
     },
     {
-      "path": "images/decks/deck-061-vertical-1797686533794.png",
-      "bytes": 1212999,
-      "sha256": "0d5e6f36a47831f6881cab987955623c15f9a0057b825e4dd45eaed55f77f665"
+      "path": "images/decks/deck-061-vertical-1797686533794.webp",
+      "bytes": 46226,
+      "sha256": "38342e1105136ae7a0482efa17dbb390da494d518dff44d8ba17ce136d2c6fd9"
     },
     {
-      "path": "images/decks/deck-062-vertical-1797686634569.png",
-      "bytes": 1559063,
-      "sha256": "a303d467745a053599978a5cc41ac8b3c5937928e83d7cbd54d1ddea9f4d08d6"
+      "path": "images/decks/deck-062-vertical-1797686634569.webp",
+      "bytes": 59538,
+      "sha256": "3b48535351667b374f1c12f85947113ff578bd2c9b21307a7aabc4c05e94fc6c"
     },
     {
-      "path": "images/decks/deck-063-vertical-1797954637817.png",
-      "bytes": 1452442,
-      "sha256": "54cb1978f2a767c4a88220dbe1a7bff00c6d44e8e07b2dee281c8736cc8c9370"
+      "path": "images/decks/deck-063-vertical-1797954637817.webp",
+      "bytes": 53298,
+      "sha256": "77ff222242319e3d2c2c1bae02bccc4b6a57b8e55ae7af278ca72cb3152cd7ee"
     },
     {
-      "path": "images/decks/deck-064-vertical-1798040094317.png",
-      "bytes": 1221421,
-      "sha256": "55c2ca5b9d9d87c264e1d88b610cb825d0eb43bceb3c6963fd8c658b9658658d"
+      "path": "images/decks/deck-064-vertical-1798040094317.webp",
+      "bytes": 45296,
+      "sha256": "f6535cbb645d5d96055cffb514b5024092dff8f16b27a45752281fc72117cc84"
     },
     {
-      "path": "images/decks/deck-065-vertical-1798040409284.png",
-      "bytes": 1414197,
-      "sha256": "9ebd93d8eda72c77ab6bace422a8f0056446b3817f419f3bd562395692521d5f"
+      "path": "images/decks/deck-065-vertical-1798040409284.webp",
+      "bytes": 51588,
+      "sha256": "0e139b9b819c875c70774091bce7b5b5a8a0137f8373188be39f7afb87dff866"
     },
     {
       "path": "index.html",
-      "bytes": 11653,
-      "sha256": "eeab9cfcc97d13b6f1d6e1fa1996383eadb076c5f55c811f8de018a36b6a8417"
+      "bytes": 12081,
+      "sha256": "24d1597b2eecd8b5427c148a8f24b3499a0af47143c4ec4b82024ed0a0d266d0"
     },
     {
       "path": "player.html",
       "bytes": 7173,
-      "sha256": "0e0263a2d2e1372695779e972a077d448055c241e459c5e2ae85fb1030a514ca"
+      "sha256": "4439084b81e5876fe383704a46f9b9e7f84a18a665631f4c9459ed7bff788c66"
     }
   ]
 }

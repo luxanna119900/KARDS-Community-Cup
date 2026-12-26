@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "championPlayerId": "",
-  "headline": "冠军卡组推荐",
-  "subheadline": "KARDS Community Cup · 冠军构筑档案",
-  "quote": "",
-  "buildThoughts": "",
-  "recommendedDeckIds": [],
-  "updatedAt": "2026-12-23T15:32:24.948Z"
+  "championPlayerId": "player-01",
+  "headline": "冠军加冕",
+  "subheadline": "每天都是暑假 · KARDS Community Cup 2026 冠军构筑档案",
+  "quote": "遇到我你们才是挑战者",
+  "buildThoughts": "从十人赛事中脱颖而出，每天都是暑假凭借稳定的构筑理解与临场判断，拿下 KARDS Community Cup 冠军。\n\n这里收录了他在本次赛事中的代表卡组，从节奏、控制到后期终结，供大家翻阅与参考。",
+  "recommendedDeckIds": [
+    "deck-013",
+    "deck-001",
+    "deck-014",
+    "deck-015",
+    "deck-045"
+  ],
+  "updatedAt": "2026-12-26T17:21:39+08:00"
 }
